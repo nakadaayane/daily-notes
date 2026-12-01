@@ -1,5 +1,242 @@
 window.LESSONS = [
 {
+"added": "2026-12-01T06:42",
+"addedAt": "2026-12-01T14:40",
+"cat": "manga",
+"gloss": {
+"and": "〜と",
+"appear": "出演する",
+"be": "〜される",
+"best": "最善・精一杯",
+"did": "した（doの過去形）",
+"director": "監督",
+"first": "初めての",
+"for": "〜のために・〜に対する",
+"for the first time": "初めて",
+"fukuda": "福田（人名）",
+"fukuda team": "福田組",
+"genius": "ジェーニアス（役名）",
+"happy": "うれしい",
+"he": "彼は",
+"he did": "彼はした",
+"he is happy": "彼はうれしい",
+"he is happy to": "彼は〜できてうれしい",
+"he will": "彼は〜する",
+"his": "彼の",
+"in": "〜に・〜で",
+"in the movie mashle": "映画『マッシュル』に",
+"in theaters": "劇場で",
+"is": "〜です",
+"it": "それを",
+"join": "参加する",
+"march": "3月",
+"march 19": "3月19日",
+"mashle": "マッシュル（作品名）",
+"milo": "マイロ（役名）",
+"milo genius": "マイロ・ジェーニアス",
+"movie": "映画",
+"of": "〜の",
+"on": "〜に（日付）",
+"on march 19": "3月19日に",
+"on march 19 2027": "2027年3月19日に",
+"original": "原作の・もとの",
+"play": "演じる",
+"please": "ぜひ・どうぞ",
+"released": "公開される（releaseの過去分詞）",
+"respect": "敬意・リスペクト",
+"role": "役",
+"sato": "佐藤（人名）",
+"taiki": "大樹（人名）",
+"taiki sato": "佐藤大樹",
+"taiki sato will": "佐藤大樹さんは〜する",
+"team": "組・チーム",
+"the": "その",
+"the fukuda team for the first time": "福田組に初めて",
+"the movie mashle": "映画『マッシュル』",
+"the movie will be": "映画は〜される",
+"the original work": "原作",
+"the role of milo genius": "マイロ・ジェーニアス役",
+"theaters": "劇場（theaterの複数形）",
+"time": "回・とき",
+"to": "〜して・〜に",
+"watch": "見る",
+"watch it": "それを見る",
+"watch it in theaters": "劇場で見る",
+"will": "〜するだろう（未来）",
+"with": "〜を込めて・〜で",
+"with respect for the original work": "原作へのリスペクトを込めて",
+"work": "作品",
+"writer": "脚本家",
+"writer and director": "脚本と監督",
+"yuichi": "雄一（人名）",
+"yuichi fukuda": "福田雄一",
+"yuichi fukuda is the writer and director of the": "福田雄一さんは〜の脚本・監督です"
+},
+"grad": [
+{
+"q1": "佐藤大樹さんが {the movie Mashle} に出演します。",
+"q2": "{Taiki Sato} さんが {in the movie Mashle} 出演します。",
+"q3": "{Taiki Sato will} 出演 {in the movie Mashle.}"
+},
+{
+"q1": "福田雄一さんは、この映画の {writer} と {director} です。",
+"q2": "{Yuichi Fukuda} さんは、この映画の {writer and director} です。",
+"q3": "{Yuichi Fukuda is the writer and director of the} 映画."
+},
+{
+"q1": "彼は {Milo Genius} の {role} を演じます。",
+"q2": "{He} は {the role of Milo Genius} を演じます。",
+"q3": "{He will} 演じる {the role of Milo Genius.}"
+},
+{
+"q1": "{Fukuda team} に初めて参戦できて、{happy} です。",
+"q2": "{He is happy} {Fukuda team} に {for the first time} 参戦できて。",
+"q3": "{He is happy to} 参加する {the Fukuda team for the first time.}"
+},
+{
+"q1": "{the original work} への {respect} を込めて、精一杯演じました。",
+"q2": "{He did} 精一杯、{the original work} への {respect} を込めて。",
+"q3": "{He did} 精一杯 {with respect for the original work.}"
+},
+{
+"q1": "ぜひ {theaters} でご覧ください。",
+"q2": "ぜひ {watch it} {in theaters} ください。",
+"q3": "ぜひ {watch it in theaters.}"
+},
+{
+"q1": "{movie} は2027年 {March 19} に公開されます。",
+"q2": "{The movie will be} 公開され {on March 19}、2027年。",
+"q3": "{The movie will be} 公開される {on March 19, 2027.}"
+}
+],
+"grammar": {
+"body": "俳優が役を演じるときは play the role of 〜 を使います。「〜の役」は the role of 〜、短く play 〜 とも言います。",
+"ex": [
+{
+"en": "She will play the role of a teacher.",
+"ja": "彼女は先生の役を演じます。"
+},
+{
+"en": "He played the role of a king.",
+"ja": "彼は王様の役を演じました。"
+}
+],
+"title": "play the role of 〜「〜役を演じる」"
+},
+"id": "20261201-mashle-milo-taiki",
+"level": 2,
+"lines": [
+{
+"en": "Taiki Sato will appear in the movie Mashle.",
+"ja": "佐藤大樹さんが映画『マッシュル』に出演します。",
+"mix": "佐藤大樹さんが映画 {Mashle} に出演します。"
+},
+{
+"en": "Yuichi Fukuda is the writer and director of the movie.",
+"ja": "福田雄一さんは、この映画の脚本と監督です。",
+"mix": "福田雄一さんは、この映画の脚本と {director} です。"
+},
+{
+"en": "He will play the role of Milo Genius.",
+"ja": "彼はマイロ・ジェーニアス役を演じます。",
+"mix": "彼はマイロ・ジェーニアス {role} を演じます。"
+},
+{
+"en": "He is happy to join the Fukuda team for the first time.",
+"ja": "福田組に初めて参戦できて、うれしいです。",
+"mix": "福田組に初めて参戦できて、{happy} です。"
+},
+{
+"en": "He did his best with respect for the original work.",
+"ja": "原作へのリスペクトを込めて、精一杯演じました。",
+"mix": "原作への {respect} を込めて、精一杯演じました。"
+},
+{
+"en": "Please watch it in theaters.",
+"ja": "ぜひ劇場でご覧ください。",
+"mix": "ぜひ {theaters} でご覧ください。"
+},
+{
+"en": "The movie will be released on March 19, 2027.",
+"ja": "映画は2027年3月19日に公開されます。",
+"mix": "{movie} は2027年3月19日に公開されます。"
+}
+],
+"post": {
+"account": "taiki__official",
+"date": "2026-12-01",
+"likes": 3317,
+"name": "佐藤大樹 EXILE/FANTASTICS",
+"url": "https://x.com/taiki__official/status/2127518581302923472"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"2027年3月9日",
+"2027年9月19日",
+"2027年3月19日"
+],
+"q": "映画の公開日は？",
+"why": "最後の文に March 19, 2027 とあります。"
+},
+{
+"a": 0,
+"choices": [
+"敬意・リスペクト",
+"劇場",
+"役"
+],
+"q": "respect の意味は？",
+"why": "with respect for the original work は「原作へのリスペクトを込めて」。"
+},
+{
+"a": 1,
+"choices": [
+"watch",
+"play",
+"join"
+],
+"q": "He will ___ the role of Milo Genius.（役を演じる）",
+"why": "「役を演じる」は play the role of 〜 です。"
+}
+],
+"summary": "福田雄一監督の映画『マッシュル』に、佐藤大樹さんがマイロ・ジェーニアス役で出演することが情報解禁されました。福田組初参戦でとても嬉しい、原作へのリスペクトを込めて精一杯演じた、とコメントしています。脚本・監督は福田雄一さん、公開日は2027年3月19日です。",
+"talk": {
+"hint": "Yes, I do because ___. / No, I don't because ___.",
+"ja": "この映画を劇場で見たいですか？",
+"q": "Do you want to see this movie in theaters?"
+},
+"title": "佐藤大樹さん、映画『マッシュル』マイロ役で出演",
+"words": [
+{
+"ja": "出演する・現れる",
+"note": "ポストの「出演させていただきます」は will appear in the movie。",
+"w": "appear"
+},
+{
+"ja": "役・役割",
+"note": "ポストの「〜役」は the role of 〜。",
+"w": "role"
+},
+{
+"ja": "尊敬・敬意",
+"note": "ポストの「リスペクトを込めて」は with respect。",
+"w": "respect"
+},
+{
+"ja": "もとの・原作の",
+"note": "ポストの「原作」は the original work。",
+"w": "original"
+},
+{
+"ja": "劇場・映画館",
+"note": "ポストの「劇場」は theater。in theaters で「劇場で」。",
+"w": "theater"
+}
+]
+},
+{
 "added": "2026-12-01T01:12",
 "addedAt": "2026-12-01T08:01",
 "cat": "movie",
@@ -1022,6 +1259,222 @@ window.LESSONS = [
 ]
 },
 {
+"added": "2026-11-30T20:15",
+"addedAt": "2026-12-01T14:40",
+"cat": "movie",
+"gloss": {
+"20 billion yen": "200億円",
+"29th": "29日",
+"about": "約",
+"about 57 6 million dollars as of the 29th": "29日時点で約5760万ドル",
+"according": "〜によれば",
+"according to toho": "東宝の調べでは",
+"according to toho the north american box office has": "東宝の調べでは北米興収は〜した",
+"all": "すべて",
+"america": "アメリカ",
+"american": "アメリカの",
+"among": "〜の中で",
+"among foreign-language live-action films": "外国語の実写映画の中で",
+"as": "〜として",
+"billion": "10億",
+"box": "箱",
+"box office": "興行収入",
+"dollars": "ドル",
+"film": "映画",
+"films": "映画（filmの複数形）",
+"for": "〜の",
+"foreign-language": "外国語の",
+"godzilla": "ゴジラ",
+"godzilla minus zero": "ゴジラ-0.0（作品名）",
+"has": "〜した（現在完了）",
+"in": "〜で",
+"in north america": "北米で",
+"in north america it is now second of all time": "北米で、いまは歴代第2位",
+"is": "〜です",
+"it": "それは",
+"it is": "それは〜です",
+"live-action": "実写の",
+"million": "100万",
+"minus": "マイナス",
+"more": "もっと多い",
+"north": "北",
+"north american": "北米の",
+"now": "いま",
+"of": "〜の",
+"office": "事務所（box officeで興行収入）",
+"one": "ワン・1",
+"passed": "超えた（passの過去分詞）",
+"previous": "前の",
+"released": "公開された",
+"second": "2番目・第2位",
+"than": "〜より",
+"that": "その",
+"that total": "その累計",
+"that total was": "その累計は〜でした",
+"that total was 57 14 million": "その累計は5714万",
+"the": "その",
+"the north american box office": "北米の興行収入",
+"the north american box office has": "北米の興行収入は〜した",
+"the north american total": "北米の累計",
+"the north american total of the previous film godzilla minus one": "前作『ゴジラ-1.0』の北米累計",
+"the previous film": "前作",
+"the previous film godzilla minus one": "前作『ゴジラ-1.0』",
+"the worldwide box office": "世界の興行収入",
+"the worldwide box office for godzilla minus zero has": "『ゴジラ-0.0』の世界興収は〜した",
+"time": "時代・時",
+"to": "〜に",
+"toho": "東宝（会社名）",
+"total": "累計・合計",
+"was": "〜でした",
+"worldwide": "世界中の",
+"yen": "円",
+"zero": "ゼロ"
+},
+"grad": [
+{
+"q1": "{Godzilla Minus Zero} の世界 {box office} が、200億円を超えました。",
+"q2": "{The worldwide box office} for {Godzilla Minus Zero} {has} 200億円を超えました。",
+"q3": "{The worldwide box office for Godzilla Minus Zero has} 超えた {20 billion yen.}"
+},
+{
+"q1": "東宝の調べでは、{the North American box office} は29日時点で約5760万 {dollars} を超えました。",
+"q2": "{According to Toho}、{the North American box office has} 29日時点で約5760万 {dollars} を超えました。",
+"q3": "{According to Toho, the North American box office has} 超えた {about 57.6 million dollars as of the 29th.}"
+},
+{
+"q1": "これは、{the previous film}『ゴジラ-1.0』の北米 {total} を超える数字です。",
+"q2": "{It is} {the previous film, Godzilla Minus One} の {the North American total} を超える数字です。",
+"q3": "{It is} 超える {the North American total of the previous film, Godzilla Minus One.}"
+},
+{
+"q1": "{That total} は、5714万ドルでした。",
+"q2": "{That total was} 5714万ドル。",
+"q3": "{That total was 57.14 million} ドル{.}"
+},
+{
+"q1": "北米で公開された {foreign-language} 実写 {films} の中で、歴代第2位になりました。",
+"q2": "{Among foreign-language live-action films} 公開された {in North America}、歴代第2位です。",
+"q3": "{Among foreign-language live-action films} 公開された {in North America, it is now second of all time.}"
+}
+],
+"grammar": {
+"body": "順番をいうときは、one → first、two → second、three → third のように「序数」を使います。ふつう the をつけますが、「2位になった」のように順位を言うときは second だけでも使えます。",
+"ex": [
+{
+"en": "This is my second visit to Tokyo.",
+"ja": "これは私の東京への2回目の訪問です。"
+},
+{
+"en": "He finished third in the race.",
+"ja": "彼はレースで3位になりました。"
+}
+],
+"title": "序数 second「〜番目の・2番目に」"
+},
+"id": "20261130-godzilla0-world-200oku",
+"level": 3,
+"lines": [
+{
+"en": "The worldwide box office for Godzilla Minus Zero has passed 20 billion yen.",
+"ja": "『ゴジラ-0.0』の世界興行収入が、200億円を超えました。",
+"mix": "『ゴジラ-0.0』の世界 {box office} が、200億円を超えました。"
+},
+{
+"en": "According to Toho, the North American box office has passed about 57.6 million dollars as of the 29th.",
+"ja": "東宝の調べでは、北米の興行収入は29日時点で約5760万ドルを超えました。",
+"mix": "東宝の調べでは、{North American} 興行収入は29日時点で約5760万 {dollars} を超えました。"
+},
+{
+"en": "It is more than the North American total of the previous film, Godzilla Minus One.",
+"ja": "これは、前作『ゴジラ-1.0』の北米累計を超える数字です。",
+"mix": "これは、前作『ゴジラ-1.0』の北米 {total} を超える数字です。"
+},
+{
+"en": "That total was 57.14 million dollars.",
+"ja": "その累計は、5714万ドルでした。",
+"mix": "その {total} は、5714万ドルでした。"
+},
+{
+"en": "Among foreign-language live-action films released in North America, it is now second of all time.",
+"ja": "北米で公開された外国語の実写映画の中で、歴代第2位になりました。",
+"mix": "北米で公開された外国語の実写 {films} の中で、歴代第2位になりました。"
+}
+],
+"post": {
+"account": "livedoornews",
+"date": "2026-11-30",
+"likes": 2466,
+"name": "ライブドアニュース",
+"url": "https://x.com/livedoornews/status/2127360743129444756"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"歴代第1位",
+"歴代第3位",
+"歴代第2位"
+],
+"q": "北米で公開された外国語の実写映画の中で、『ゴジラ-0.0』は歴代何位になりましたか？",
+"why": "5文目に it is now second of all time とあります。"
+},
+{
+"a": 0,
+"choices": [
+"〜によると",
+"〜のかわりに",
+"〜のあとで"
+],
+"q": "According to Toho の According to の意味は？",
+"why": "according to 〜 は「〜によると・〜の調べでは」。"
+},
+{
+"a": 1,
+"choices": [
+"two",
+"second",
+"twice"
+],
+"q": "It is the ___ highest.（2番目に高い）",
+"why": "順番を表すときは序数 second を使います。"
+}
+],
+"summary": "『ゴジラ-0.0』の世界興行収入が200億円を超えました。東宝の調べでは、北米興行収入は29日時点で約5760万ドルを超え、前作『ゴジラ-1.0』の北米累計5714万ドルを上回って、北米で公開された外国語実写映画の歴代第2位になりました。",
+"talk": {
+"hint": "I want to see it because ___.",
+"ja": "『ゴジラ-0.0』を観たいですか？",
+"q": "Do you want to see Godzilla Minus Zero?"
+},
+"title": "『ゴジラ-0.0』世界興収200億円超え",
+"words": [
+{
+"ja": "興行収入",
+"note": "ポストの「興行収入」は box office です。",
+"w": "box office"
+},
+{
+"ja": "〜によると",
+"note": "ポストの「東宝の調べでは」は According to Toho。",
+"w": "according to"
+},
+{
+"ja": "合計・累計",
+"note": "ポストの「累計」は total で表せます。",
+"w": "total"
+},
+{
+"ja": "前の",
+"note": "ポストの「前作」は the previous film。",
+"w": "previous"
+},
+{
+"ja": "外国語の",
+"note": "ポストの「外国語（実写映画）」。",
+"w": "foreign-language"
+}
+]
+},
+{
 "added": "2026-11-30T20:09",
 "addedAt": "2026-12-01T08:01",
 "cat": "anime",
@@ -1226,6 +1679,239 @@ window.LESSONS = [
 "ja": "見られる・利用できる",
 "note": "ポストの「アーカイブあり」を is available で表しました。",
 "w": "available"
+}
+]
+},
+{
+"added": "2026-11-30T20:05",
+"addedAt": "2026-12-01T14:40",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"a house comes alive": "家は生き生きとする",
+"a house comes alive by": "家は〜ことで生き生きとする",
+"alive": "生き生きした",
+"also": "〜も",
+"and": "〜と・そして",
+"and other reasons": "そのほかの理由",
+"at": "〜で（場所）",
+"at satsuki and mei's house the staff split": "サツキとメイの家でスタッフが割った",
+"bath": "お風呂",
+"being": "〜されること（beの-ing形）",
+"by": "〜することで",
+"closed": "休園の・閉まっている",
+"comes": "〜になる（comeの3単現）",
+"cooked": "炊いた・料理した",
+"cooked rice": "お米を炊いた",
+"december": "12月",
+"december 8": "12月8日",
+"fire": "火",
+"firewood": "薪",
+"for": "〜のため・〜の",
+"for real": "実際に",
+"from": "〜から・〜でとれた",
+"ghibli": "ジブリ",
+"ghibli park": "ジブリパーク",
+"ghibli park is closed": "ジブリパークは休園している",
+"ghibli park is closed until december 8 for": "ジブリパークは12月8日まで〜のため休園",
+"ground": "挽いた（grindの過去形）",
+"heated": "温めた・沸かした",
+"house": "家",
+"in": "〜の中で",
+"is": "〜です",
+"lit": "火をつけた（lightの過去形）",
+"maintenance": "メンテナンス",
+"making": "作ること（打つこと）",
+"mei's": "メイの",
+"mill": "臼（うす）",
+"mononoke": "もののけ",
+"mononoke village": "もののけの里",
+"noodles": "めん",
+"other": "ほかの",
+"park": "パーク・公園",
+"real": "本当の",
+"reasons": "理由（reasonの複数形）",
+"rice": "お米・ご飯",
+"satsuki": "サツキ（人名）",
+"satsuki and mei's house": "サツキとメイの家",
+"seeds": "実・種（seedの複数形）",
+"soba": "ソバ",
+"soba noodles": "そば（めん）",
+"soba seeds": "ソバの実",
+"split": "割った（splitの過去形）",
+"staff": "スタッフ",
+"stone": "石",
+"stove": "かまど（ストーブ）",
+"the": "その",
+"the staff": "スタッフ",
+"the staff split": "スタッフが割った",
+"the stove": "かまど",
+"they": "彼らは（スタッフ）",
+"they also": "彼らは〜も",
+"they also tried": "彼らは〜にも挑戦した",
+"they ground soba seeds from mononoke village": "もののけの里のソバの実を挽いた",
+"they ground soba seeds from mononoke village with a": "里のソバの実を〜で挽いた",
+"they lit a fire in the stove": "かまどで火をおこした",
+"they lit a fire in the stove cooked rice and heated the": "かまどで火をおこし、米を炊き、〜を沸かした",
+"tried": "挑戦した",
+"until": "〜まで",
+"until december 8": "12月8日まで",
+"used": "使われる（useの過去分詞）",
+"village": "里・村",
+"water": "お湯・水",
+"with": "〜で（道具）"
+},
+"grad": [
+{
+"q1": "{Ghibli Park} は、メンテナンスなどのため {December 8} まで休園です。",
+"q2": "メンテナンスなどのため、{Ghibli Park is closed} {until December 8}。",
+"q3": "{Ghibli Park is closed until December 8 for} メンテナンス {and other reasons.}"
+},
+{
+"q1": "サツキとメイの {House} では、{the staff} が薪を割りました。",
+"q2": "{Satsuki and Mei's House} では、{the staff split} 薪を。",
+"q3": "{At Satsuki and Mei's House, the staff split} 薪."
+},
+{
+"q1": "{the stove} で火をおこし、{rice} を炊いて、お風呂の {water} を沸かしました。",
+"q2": "{They lit a fire in the stove}、{cooked rice}、お風呂の {water} を沸かしました。",
+"q3": "{They lit a fire in the stove, cooked rice, and heated the} お風呂 {water.}"
+},
+{
+"q1": "{Mononoke Village} でとれた {soba seeds} を、石臼で挽きました。",
+"q2": "{They ground soba seeds from Mononoke Village} 石臼で。",
+"q3": "{They ground soba seeds from Mononoke Village with a} 石臼."
+},
+{
+"q1": "{soba noodles} 作りにも挑戦しました。",
+"q2": "{They also} {soba noodles} 作りに挑戦しました。",
+"q3": "{They also tried} 作ること {soba noodles.}"
+},
+{
+"q1": "{for real} 使うことで、{house} は生き生きとします。",
+"q2": "{A house comes alive}、{for real} 使うことで。",
+"q3": "{A house comes alive by} 使われる {for real.}"
+}
+],
+"grammar": {
+"body": "「石臼で挽く」のように、道具を使うときは with ＋ 道具 で表します。with のあとの名詞には a / the をつけることが多いです。",
+"ex": [
+{
+"en": "I cut the paper with scissors.",
+"ja": "私ははさみで紙を切りました。"
+},
+{
+"en": "He draws pictures with a pencil.",
+"ja": "彼はえんぴつで絵をかきます。"
+}
+],
+"title": "with ＋ 道具「〜で（道具・手段）」"
+},
+"id": "20261130-ghibli-park-satsuki-mei",
+"level": 2,
+"lines": [
+{
+"en": "Ghibli Park is closed until December 8 for maintenance and other reasons.",
+"ja": "ジブリパークは、メンテナンスなどのため12月8日まで休園です。",
+"mix": "{Ghibli Park} は、メンテナンスなどのため12月8日まで休園です。"
+},
+{
+"en": "At Satsuki and Mei's House, the staff split firewood.",
+"ja": "サツキとメイの家では、スタッフが薪を割りました。",
+"mix": "サツキとメイの家では、{the staff} が薪を割りました。"
+},
+{
+"en": "They lit a fire in the stove, cooked rice, and heated the bath water.",
+"ja": "かまどで火をおこし、お米を炊いて、お風呂のお湯を沸かしました。",
+"mix": "{stove} で火をおこし、お米を炊いて、お風呂のお湯を沸かしました。"
+},
+{
+"en": "They ground soba seeds from Mononoke Village with a stone mill.",
+"ja": "もののけの里でとれたソバの実を、石臼で挽きました。",
+"mix": "もののけの里でとれたソバの {seeds} を、石臼で挽きました。"
+},
+{
+"en": "They also tried making soba noodles.",
+"ja": "そば打ちにも挑戦しました。",
+"mix": "そば {noodles} 作りにも挑戦しました。"
+},
+{
+"en": "A house comes alive by being used for real.",
+"ja": "実際に使うことで、家は生き生きとします。",
+"mix": "{for real} 使うことで、家は生き生きとします。"
+}
+],
+"post": {
+"account": "ghibliparkjp",
+"date": "2026-11-30",
+"likes": 6953,
+"name": "ジブリパーク公式",
+"url": "https://x.com/ghibliparkjp/status/2127358227390050426"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"12月1日",
+"12月8日",
+"12月18日"
+],
+"q": "ジブリパークは何日まで休園？",
+"why": "1文目に closed until December 8 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"沸かした",
+"割った",
+"挽いた"
+],
+"q": "ground（grind の過去形）の意味は？",
+"why": "They ground soba seeds ... は「ソバの実を挽きました」。"
+},
+{
+"a": 0,
+"choices": [
+"with",
+"to",
+"at"
+],
+"q": "They cut the soba ___ a stone mill.（石臼で）",
+"why": "道具で何かをするときは with を使います。"
+}
+],
+"summary": "ジブリパークは12月8日までメンテナンス等のため休園中です。サツキとメイの家では、スタッフが薪を割り、かまどで火をおこしてお米を炊き、お風呂を沸かしました。もののけの里でとれたソバの実を石臼で挽き、そば打ちにも挑戦。「実際に使うことで家は生き生きとします」とのことです。",
+"talk": {
+"hint": "I want to try ___ because ___.",
+"ja": "そば打ちとかまどでのご飯炊き、どちらをやってみたいですか？",
+"q": "Which would you like to try, making soba or cooking rice on a stove?"
+},
+"title": "サツキとメイの家で、薪割りからそば打ちまで",
+"words": [
+{
+"ja": "薪（たきぎ）",
+"note": "ポストの「薪を割り」は split firewood。",
+"w": "firewood"
+},
+{
+"ja": "ストーブ・こんろ・かまど",
+"note": "ポストの「かまど」は、ここでは stove で表しました。",
+"w": "stove"
+},
+{
+"ja": "挽く（過去形 ground）",
+"note": "ポストの「石臼で挽き」は ground ... with a stone mill。",
+"w": "grind"
+},
+{
+"ja": "メンテナンス・保守点検",
+"note": "ポストの「メンテナンス等」は maintenance and other reasons。",
+"w": "maintenance"
+},
+{
+"ja": "生きている・生き生きした",
+"note": "ポストの「生き生きとします」は comes alive。",
+"w": "alive"
 }
 ]
 },
@@ -2114,6 +2800,197 @@ window.LESSONS = [
 "ja": "掲示する・はる",
 "note": "ポストの「掲出」は put up（ポスターなどをはる）。",
 "w": "put up"
+}
+]
+},
+{
+"added": "2026-11-30T17:12",
+"addedAt": "2026-12-01T14:40",
+"cat": "movie",
+"gloss": {
+"15 000 likes": "1万5千のいいね",
+"a": "ひとつの",
+"a rice cooker": "炊飯器",
+"about": "〜について",
+"about a rice cooker": "炊飯器について",
+"after": "〜のあとで",
+"after the movie": "映画のあとで",
+"buy": "買う",
+"cooker": "調理器具",
+"day": "日",
+"decide": "決める",
+"has": "持っている",
+"is": "〜です",
+"it": "それは",
+"it is": "それは〜です",
+"it is a": "それは〜です",
+"kurosu's": "黒須の（もの）",
+"likes": "いいね（likeの複数形）",
+"more": "もっと多い",
+"movie": "映画",
+"nozaki's": "野崎の（もの）",
+"on": "〜に（日付）",
+"opening": "初めの・公開の",
+"opening day": "公開初日",
+"or": "または・〜か",
+"person": "人",
+"post": "ポスト（投稿）",
+"question": "問い・質問",
+"rice": "お米",
+"rice cooker": "炊飯器",
+"rice cooker will the person buy nozaki's or kurosu's": "その人は野崎のと黒須の、どちらの炊飯器を買うか",
+"than": "〜より",
+"the": "その",
+"the person": "その人",
+"the person will": "その人は〜する",
+"the person will buy": "その人が買う",
+"the post": "このポスト",
+"the post has": "このポストには〜がある",
+"this": "この",
+"this person": "この人",
+"this person will": "この人は〜する",
+"vivant": "VIVANT（作品名）",
+"vivant on opening day": "VIVANTを公開初日に",
+"watch": "観る",
+"which": "どちらの",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "この人は、{opening day} に {VIVANT} を観ます。",
+"q2": "{This person} は、{opening day} に {VIVANT} を観ます。",
+"q3": "{This person will} 観る {VIVANT on opening day.}"
+},
+{
+"q1": "{movie} を観たあとで、{the person} は決めます。",
+"q2": "{After the movie}、{the person} は決めます。",
+"q3": "{The person will} 決める {after the movie.}"
+},
+{
+"q1": "{a rice cooker} についての問いです。",
+"q2": "{It is} 問い {about a rice cooker.}",
+"q3": "{It is a} 問い {about a rice cooker.}"
+},
+{
+"q1": "{The person} は、野崎のと黒須の、どちらの {rice cooker} を買うでしょうか。",
+"q2": "どちらの {rice cooker} を {the person will buy}、野崎か黒須か。",
+"q3": "どちらの {rice cooker will the person buy, Nozaki's or Kurosu's?}"
+},
+{
+"q1": "{The post} には、1万5千を超える {likes} があります。",
+"q2": "{The post has} 1万5千を超える {likes}。",
+"q3": "{The post has} 超える {15,000 likes.}"
+}
+],
+"grammar": {
+"body": "二つのうちからえらぶときは、Which ＋ 名詞 ＋ 疑問文のあとに「A or B」を置きます。「どちらを〜？」と聞く形です。",
+"ex": [
+{
+"en": "Which do you like, tea or coffee?",
+"ja": "紅茶とコーヒー、どちらが好きですか？"
+},
+{
+"en": "Which bag will she buy, the red one or the blue one?",
+"ja": "赤いのと青いの、彼女はどちらのかばんを買うでしょうか。"
+}
+],
+"title": "Which ～, A or B?「AとBのどちらを〜？」"
+},
+"id": "20261130-vivant-rice-cooker",
+"level": 2,
+"lines": [
+{
+"en": "This person will watch VIVANT on opening day.",
+"ja": "この人は、公開初日に『VIVANT』を観ます。",
+"mix": "この人は、{opening day} に『VIVANT』を観ます。"
+},
+{
+"en": "The person will decide after the movie.",
+"ja": "映画を観たあとで、その人は決めます。",
+"mix": "{movie} を観たあとで、その人は決めます。"
+},
+{
+"en": "It is a question about a rice cooker.",
+"ja": "炊飯器についての問いです。",
+"mix": "{rice cooker} についての問いです。"
+},
+{
+"en": "Which rice cooker will the person buy, Nozaki's or Kurosu's?",
+"ja": "その人は、野崎のと黒須の、どちらの炊飯器を買うでしょうか。",
+"mix": "その人は、野崎のと黒須の、どちらの {rice cooker} を買うでしょうか。"
+},
+{
+"en": "The post has more than 15,000 likes.",
+"ja": "このポストには、1万5千を超えるいいねがあります。",
+"mix": "このポストには、1万5千を超える {likes} があります。"
+}
+],
+"post": {
+"account": "C_10_H_16",
+"date": "2026-11-30",
+"likes": 15163,
+"name": "塩林檎",
+"url": "https://x.com/C_10_H_16/status/2127314849910895100"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"公開の前日",
+"公開初日",
+"公開から1か月後"
+],
+"q": "この人は、いつ映画『VIVANT』を観ますか？",
+"why": "1文目に on opening day とあります。"
+},
+{
+"a": 2,
+"choices": [
+"冷蔵庫",
+"掃除機",
+"炊飯器"
+],
+"q": "rice cooker の意味は？",
+"why": "rice cooker は rice（お米）を炊く道具、つまり「炊飯器」です。"
+},
+{
+"a": 0,
+"choices": [
+"Which",
+"Who",
+"When"
+],
+"q": "___ rice cooker will the person buy?（どちらの炊飯器を買う？）",
+"why": "「どちらの〜」とえらぶときは Which ＋ 名詞を使います。"
+}
+],
+"summary": "あるXユーザーが、映画『VIVANT』を公開初日に観てから、野崎の炊飯器と黒須の炊飯器のどちらを買うか決めると投稿しました。ユーモアのある一言で、1万5千以上のいいねが付いています。",
+"talk": {
+"hint": "I want ___ because ___.",
+"ja": "どんな炊飯器を買いたいですか？",
+"q": "Which rice cooker do you want to buy?"
+},
+"title": "VIVANT初日に観て、炊飯器を決める",
+"words": [
+{
+"ja": "（映画の）公開初日",
+"note": "ポストの「公開初日」は opening day です。",
+"w": "opening day"
+},
+{
+"ja": "決める",
+"note": "ポストの「観て決める」は watch ... and decide の意味。",
+"w": "decide"
+},
+{
+"ja": "炊飯器",
+"note": "ポストの「炊飯器」。cook する（rice を炊く）ための道具。",
+"w": "rice cooker"
+},
+{
+"ja": "どちらの・どれを",
+"note": "ポストの「どちらの炊飯器を」は Which rice cooker。",
+"w": "which"
 }
 ]
 },
