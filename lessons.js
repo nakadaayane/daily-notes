@@ -1,5 +1,3017 @@
 window.LESSONS = [
 {
+"added": "2026-12-02T00:05",
+"addedAt": "2026-12-02T08:01",
+"cat": "anime",
+"gloss": {
+"a": "ひとりの・ひとつの",
+"agent": "隊員",
+"all-rounder's": "オールラウンダーの",
+"also": "〜も",
+"an": "ひとつの",
+"an all-rounder's": "オールラウンダーの",
+"and": "と",
+"at": "〜で",
+"at close range too": "近距離でも",
+"attack": "攻撃する",
+"birthday": "誕生日",
+"can": "〜できる",
+"close": "近い",
+"close range": "近距離",
+"december": "12月",
+"december 2 is the birthday": "12月2日は誕生日",
+"december 2 is the birthday of": "12月2日は〜の誕生日",
+"do": "する",
+"do well": "活躍する",
+"fight": "戦う",
+"fighting": "戦闘の",
+"fighting style": "戦闘スタイル",
+"gunner": "ガンナー",
+"he": "彼は",
+"he also uses kogetsu his sub trigger": "彼はサブトリガーの弧月も使う",
+"he also uses kogetsu his sub trigger to": "彼はサブトリガーの弧月も〜のために使う",
+"he can": "彼は〜できる",
+"he is a gunner": "彼はガンナーです",
+"he is a gunner on utagawa squad 1 a": "彼は歌川1番隊の（ひとつの）ガンナー",
+"his": "彼の",
+"his fighting style is": "彼の戦闘スタイルは〜",
+"is": "〜です",
+"kogetsu": "弧月",
+"kotaro": "虎太郎",
+"kotaro tomoe": "巴虎太郎",
+"kuga": "空閑",
+"middle": "中間の",
+"middle school": "中学校",
+"of": "〜の",
+"on": "〜の一員として",
+"pair": "コンビ",
+"range": "距離",
+"school": "学校",
+"squad": "部隊",
+"style": "スタイル",
+"sub": "サブの",
+"sub trigger": "サブトリガー",
+"temporary": "臨時の",
+"the": "その",
+"to": "〜するために・〜に",
+"to an all-rounder's": "オールラウンダーに",
+"tomoe": "巴",
+"too": "〜も",
+"trigger": "トリガー",
+"uses": "使う",
+"utagawa": "歌川",
+"utagawa squad 1": "歌川1番隊",
+"well": "うまく",
+"will": "〜だろうか",
+"will he and kuga the middle school": "彼と空閑の中学生は〜だろうか"
+},
+"grad": [
+{
+"q1": "12月2日は、隊員 {Kotaro Tomoe} の {birthday} です。",
+"q2": "{December 2 is the birthday} 、隊員 {Kotaro Tomoe} の。",
+"q3": "{December 2 is the birthday of} 隊員 {Kotaro Tomoe.}"
+},
+{
+"q1": "{He} は、臨時部隊「歌川1番隊」の {gunner} です。",
+"q2": "{He is a gunner} 、{Utagawa Squad 1} という部隊の。",
+"q3": "{He is a gunner on Utagawa Squad 1, a} 臨時 {squad.}"
+},
+{
+"q1": "彼は {sub trigger} の {Kogetsu} も、攻撃に使います。",
+"q2": "{He also uses Kogetsu, his sub trigger,} 攻撃に。",
+"q3": "{He also uses Kogetsu, his sub trigger, to} 攻撃する."
+},
+{
+"q1": "{He} は、{close range} の戦いにも対応できます。",
+"q2": "{He can} 、{close range} の戦いにも対応。",
+"q3": "{He can} 戦う {at close range too.}"
+},
+{
+"q1": "彼の {fighting style} は、{all-rounder's} 寄りです。",
+"q2": "{His fighting style is} 、{an all-rounder's} に近い。",
+"q3": "{His fighting style is} 近い {to an all-rounder's.}"
+},
+{
+"q1": "彼は {Kuga} との {middle school} コンビで、活躍できるでしょうか？",
+"q2": "{Will he and Kuga, the middle school} コンビは、活躍できる？",
+"q3": "{Will he and Kuga, the middle school} コンビ {do well?}"
+}
+],
+"grammar": {
+"body": "「道具などを使って、何かをする」は use A to ＋ 動詞 と言います。to の後ろには動詞の原形が来ます。",
+"ex": [
+{
+"en": "I use a map to find the station.",
+"ja": "私は駅を探すために地図を使います。"
+},
+{
+"en": "She uses a pen to write her name.",
+"ja": "彼女は名前を書くためにペンを使います。"
+}
+],
+"title": "use A to 〜「Aを使って〜する」"
+},
+"id": "20261202-wtrigger-tomoe-birthday",
+"level": 1,
+"lines": [
+{
+"en": "December 2 is the birthday of Agent Kotaro Tomoe.",
+"ja": "12月2日は、巴虎太郎隊員の誕生日です。",
+"mix": "12月2日は、隊員 {Kotaro Tomoe} の誕生日です。"
+},
+{
+"en": "He is a gunner on Utagawa Squad 1, a temporary squad.",
+"ja": "彼は、臨時部隊「歌川1番隊」のガンナーです。",
+"mix": "彼は、臨時部隊「歌川1番隊」の {gunner} です。"
+},
+{
+"en": "He also uses Kogetsu, his sub trigger, to attack.",
+"ja": "彼はサブトリガーの弧月も、攻撃に使います。",
+"mix": "彼はサブトリガーの {Kogetsu} も、攻撃に使います。"
+},
+{
+"en": "He can fight at close range too.",
+"ja": "彼は近接戦にも対応できます。",
+"mix": "彼は {close range} の戦いにも対応できます。"
+},
+{
+"en": "His fighting style is close to an all-rounder's.",
+"ja": "彼の戦闘スタイルは、オールラウンダー寄りです。",
+"mix": "彼の戦闘 {style} は、オールラウンダー寄りです。"
+},
+{
+"en": "Will he and Kuga, the middle school pair, do well?",
+"ja": "空閑隊員との中学生コンビで、活躍できるでしょうか？",
+"mix": "空閑隊員との {middle school} コンビで、活躍できるでしょうか？"
+}
+],
+"post": {
+"account": "W_Trigger_off",
+"date": "2026-12-02",
+"likes": 4160,
+"name": "ワールドトリガー公式",
+"url": "https://x.com/W_Trigger_off/status/2127781012898034114"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"盾",
+"銃",
+"弧月"
+],
+"q": "巴隊員が、サブトリガーとして使うものは？",
+"why": "3文目に Kogetsu, his sub trigger とあります。"
+},
+{
+"a": 1,
+"choices": [
+"剣を使う人",
+"銃を使う人",
+"車を運転する人"
+],
+"q": "gunner の意味は？",
+"why": "gunner は gun（銃）を使う人です。"
+},
+{
+"a": 0,
+"choices": [
+"uses",
+"use",
+"using"
+],
+"q": "She ___ a pen to write.（ペンを使って書く）",
+"why": "主語が She なので、動詞に s がつきます。"
+}
+],
+"series": "worldtrigger",
+"summary": "『ワールドトリガー』公式が、12月2日の巴虎太郎隊員の誕生日を祝ったポストです。臨時部隊「歌川1番隊」のガンナーで、サブトリガーの弧月も攻撃に使い、近接戦もできます。空閑隊員との中学生コンビの活躍が気になります。",
+"talk": {
+"hint": "My favorite is ___.",
+"ja": "好きなキャラクターはだれですか？",
+"q": "Who is your favorite character?"
+},
+"title": "巴虎太郎隊員の誕生日（12月2日）",
+"toeic": [
+{
+"a": 2,
+"cat": "動詞の形",
+"ch": [
+"use",
+"using",
+"uses",
+"to use"
+],
+"chx": [
+"(A) use＝原形。主語が I・You・複数のときの形で、He には合わない ✕",
+"(B) using＝-ing形。be動詞がないので動詞にならない ✕",
+"(C) uses＝現在形に s がついた形。He に合う ◯",
+"(D) to use＝to不定詞。文の動詞にならない ✕"
+],
+"ja": "彼はサブトリガーの弧月も、攻撃に使います。",
+"lv": 1,
+"q": "He also ------- Kogetsu, his sub trigger, to attack.",
+"steps": "① 空欄の前は He（主語）と also、後ろは Kogetsu（目的語）。② 空欄は文の動詞になる。③ He は3人称ひとりで、ふだんのことは現在形なので、s がついた uses。④ using・to use は、それだけでは文の動詞にならない。",
+"struct": "主語 He（彼は）／ also（も）／ 動詞 uses（使う）／ 目的語 Kogetsu, his sub trigger（サブトリガーの弧月を）／ to attack（攻撃するために）",
+"tip": "He / She / It のあとの現在形は、動詞に s",
+"why": "主語は He（3人称・ひとり）で、ふだんのことなので動詞は現在形です。He のあとは s のついた uses になります。use は主語が I・You・複数のときの形、using と to use だけでは動詞として文が成り立ちません。",
+"words": [
+{
+"m": "彼は",
+"r": "代名詞（主語・3人称ひとり）",
+"w": "He"
+},
+{
+"m": "〜も",
+"r": "副詞",
+"w": "also"
+},
+{
+"ans": 1,
+"m": "使う",
+"r": "動詞（三単現の s）（← 空欄・正解）",
+"w": "uses"
+},
+{
+"m": "弧月",
+"r": "トリガーの名前（目的語）",
+"w": "Kogetsu"
+},
+{
+"m": "彼の",
+"r": "代名詞（所有格）",
+"w": "his"
+},
+{
+"m": "サブトリガー",
+"r": "名詞（弧月の言いかえ）",
+"w": "sub trigger"
+},
+{
+"m": "〜するために",
+"r": "to不定詞",
+"w": "to"
+},
+{
+"m": "攻撃する",
+"r": "動詞の原形",
+"w": "attack"
+}
+]
+}
+],
+"words": [
+{
+"ja": "ガンナー（銃を使う人）",
+"note": "ポストの「ガンナー」は gunner。gun（銃）＋ -er（〜する人）です。",
+"w": "gunner"
+},
+{
+"ja": "臨時の・一時的な",
+"note": "ポストの「臨時部隊」は a temporary squad。",
+"w": "temporary"
+},
+{
+"ja": "部隊・チーム",
+"note": "ポストの「隊」は squad。小さな部隊やチームに使います。",
+"w": "squad"
+},
+{
+"ja": "近距離・近接",
+"note": "ポストの「近接戦」は fight at close range（近い距離で戦う）。",
+"w": "close range"
+},
+{
+"ja": "オールラウンダー（何でもできる人）",
+"note": "ポストの「オールラウンダー」は all-rounder。ハイフンでつなぎます。",
+"w": "all-rounder"
+}
+]
+},
+{
+"added": "2026-12-02T00:04",
+"addedAt": "2026-12-02T08:01",
+"cat": "movie",
+"gloss": {
+"30th": "30番目の",
+"a": "ひとつの",
+"a new teaser visual": "新しいティザービジュアル",
+"also": "〜も・さらに",
+"anniversary": "記念日・〜周年",
+"aoyama": "青山（姓）",
+"april": "4月",
+"april 16": "4月16日",
+"began": "始まった（beginの過去形）",
+"conan": "コナン",
+"conan movie": "コナンの映画",
+"detectives": "探偵（複数）",
+"drew": "描いた（drawの過去形）",
+"for": "〜のための・〜を記念して",
+"gosho": "剛昌（名）",
+"gosho aoyama": "青山剛昌",
+"great": "すぐれた・すばらしい",
+"in": "〜に（年の前）",
+"in 1997": "1997年に",
+"is": "〜です",
+"its": "その〜の",
+"its title": "その題名",
+"its title is two": "題名は「ふたりの〜」",
+"just": "とにかく・ただ",
+"just wait": "待ってろよ",
+"movie": "映画",
+"movie series": "映画シリーズ",
+"new": "新しい",
+"new teaser visual": "新しいティザービジュアル",
+"of": "〜の",
+"of the series": "シリーズの",
+"on": "〜に（日付の前）",
+"on april 16 2027": "2027年4月16日に",
+"open": "公開される",
+"post": "ポスト",
+"says": "言う・書いてある（sayの三単現）",
+"series": "シリーズ",
+"sherlock": "シャーロック",
+"teaser": "ティザー（予告前の宣伝）",
+"teaser visual": "ティザービジュアル",
+"the": "その",
+"the movie series": "その映画シリーズ",
+"the new conan movie": "新しいコナンの映画",
+"the new conan movie will": "新しいコナンの映画は〜する予定",
+"the new movie": "この新作映画",
+"the new movie is for the": "この新作は〜のための",
+"the post": "そのポスト",
+"the post also": "そのポストは〜も",
+"the series": "そのシリーズ",
+"title": "題名",
+"two": "2人の",
+"visual": "ビジュアル",
+"wait": "待つ",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "新しい {Conan movie} が、2027年4月16日に公開されます。",
+"q2": "{The new Conan movie} が、2027年 {April 16} に公開されます。",
+"q3": "{The new Conan movie will} 公開される {on April 16, 2027.}"
+},
+{
+"q1": "{Its title} は『ふたりの名探偵（シャーロック）』です。",
+"q2": "{Its title} は『{Two} 名探偵（{Sherlock}）』です。",
+"q3": "{Its title is Two} 名探偵 {(Sherlock).}"
+},
+{
+"q1": "この {movie series} は、1997年に始まりました。",
+"q2": "{The movie series} は、{1997} 年に始まりました。",
+"q3": "{The movie series} 始まった {in 1997.}"
+},
+{
+"q1": "この新作は、{the series} の30周年のための作品です。",
+"q2": "{The new movie} は、{the series} の30周年のための作品です。",
+"q3": "{The new movie is for the} 30周年 {of the series.}"
+},
+{
+"q1": "青山剛昌先生が、新しい {teaser visual} を描き下ろしました。",
+"q2": "{Gosho Aoyama} 先生が、{new teaser visual} を描き下ろしました。",
+"q3": "{Gosho Aoyama} 描き下ろした {a new teaser visual.}"
+},
+{
+"q1": "{The post} には「待ってろよ…」ともあります。",
+"q2": "{The post} には「{Just wait}…」ともあります。",
+"q3": "{The post also} 言う {Just wait...}"
+}
+],
+"grammar": {
+"body": "名詞を2つならべると、前の名詞があとの名詞を説明します。movie series（映画シリーズ）や teaser visual（ティザービジュアル）がその例です。前の名詞は複数形にしないのがふつうです。",
+"ex": [
+{
+"en": "I bought a movie ticket.",
+"ja": "私は映画のチケットを買いました。"
+},
+{
+"en": "She likes the anime song.",
+"ja": "彼女はそのアニメの歌が好きです。"
+}
+],
+"title": "名詞 ＋ 名詞「〜の…」"
+},
+"id": "20261202-conan-sherlock",
+"level": 2,
+"lines": [
+{
+"en": "The new Conan movie will open on April 16, 2027.",
+"ja": "新しい名探偵コナンの映画が、2027年4月16日に公開されます。",
+"mix": "新しい名探偵コナンの {movie} が、2027年4月16日に公開されます。"
+},
+{
+"en": "Its title is Two Great Detectives (Sherlock).",
+"ja": "題名は『ふたりの名探偵（シャーロック）』です。",
+"mix": "{title} は『ふたりの名探偵（シャーロック）』です。"
+},
+{
+"en": "The movie series began in 1997.",
+"ja": "この映画シリーズは、1997年に始まりました。",
+"mix": "この映画 {series} は、1997年に始まりました。"
+},
+{
+"en": "The new movie is for the 30th anniversary of the series.",
+"ja": "この新作は、シリーズの30周年のための作品です。",
+"mix": "この新作は、{series} の30周年のための作品です。"
+},
+{
+"en": "Gosho Aoyama drew a new teaser visual.",
+"ja": "青山剛昌先生が、新しいティザービジュアルを描き下ろしました。",
+"mix": "青山剛昌先生が、新しいティザー {visual} を描き下ろしました。"
+},
+{
+"en": "The post also says, Just wait...",
+"ja": "ポストには「待ってろよ…」ともあります。",
+"mix": "{post} には「待ってろよ…」ともあります。"
+}
+],
+"post": {
+"account": "toho_movie",
+"date": "2026-12-02",
+"likes": 25775,
+"name": "東宝映画情報【公式】",
+"url": "https://x.com/toho_movie/status/2127780794651541545"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"2027年4月16日",
+"2027年1月29日",
+"1997年4月16日"
+],
+"q": "新しいコナンの映画の公開日は？",
+"why": "1文目に will open on April 16, 2027 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"予告",
+"題名",
+"〜周年"
+],
+"q": "anniversary の意味は？",
+"why": "the 30th anniversary で「30周年」です。"
+},
+{
+"a": 1,
+"choices": [
+"tickets",
+"ticket",
+"ticketing"
+],
+"q": "I bought a movie ___.（映画のチケットを買った）",
+"why": "a のあとは1つのものなので単数形の ticket です。movie ticket で「映画のチケット」。"
+}
+],
+"summary": "劇場版『名探偵コナン ふたりの名探偵（シャーロック）』が、2027年4月16日に公開されます。1997年に始まった映画シリーズの30周年記念作品で、青山剛昌先生の描き下ろしティザービジュアルも解禁されました。",
+"talk": {
+"hint": "I like ___.",
+"ja": "推理ものは好きですか？",
+"q": "Do you like detective stories?"
+},
+"title": "劇場版コナン2027年4月16日公開『ふたりの名探偵』",
+"toeic": [
+{
+"a": 0,
+"cat": "前置詞・接続詞",
+"ch": [
+"for",
+"during",
+"while",
+"until"
+],
+"chx": [
+"(A) for＝前置詞「〜のための・〜を記念した」。30周年のための作品になる ◯",
+"(B) during＝前置詞「〜のあいだ（期間）」。anniversary は期間ではなく記念日なので ✕",
+"(C) while＝接続詞「〜するあいだ」。あとに主語と動詞が必要で、名詞だけは続かない ✕",
+"(D) until＝「〜まで」。「30周年まで」では意味が合わない ✕"
+],
+"ja": "この新作は、シリーズの30周年のための作品です。",
+"lv": 2,
+"q": "The new movie is ------- the 30th anniversary of the series.",
+"steps": "① 空欄のあとは the 30th anniversary（名詞のかたまり）。② 名詞の前に置ける言葉を探す：for は前置詞、during も前置詞、while・until は主に接続詞。③ 意味が「30周年のための作品」になるのは for。④ during は「期間のあいだ」、until は「〜まで」で、意味が合わない。",
+"struct": "主語 The new movie（この新作は）／ 動詞 is（〜です）／ for the 30th anniversary of the series（シリーズの30周年のための）",
+"tip": "「〜を記念して・〜のための」は for ＋ 名詞",
+"why": "空欄のあとは the 30th anniversary of the series（シリーズの30周年）という名詞のかたまりです。名詞の前に置いて「〜のための・〜を記念した」を表せるのは for です。during は「〜のあいだ」で期間に使い、while と until は後ろに文（主語＋動詞）が続くか、「〜まで」の意味になります。",
+"words": [
+{
+"m": "その",
+"r": "冠詞",
+"w": "The"
+},
+{
+"m": "新しい",
+"r": "形容詞",
+"w": "new"
+},
+{
+"m": "映画",
+"r": "名詞（主語）",
+"w": "movie"
+},
+{
+"m": "〜です",
+"r": "be動詞",
+"w": "is"
+},
+{
+"ans": 1,
+"m": "〜のための",
+"r": "前置詞（← 空欄・正解）",
+"w": "for"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "30番目の",
+"r": "序数（形容詞）",
+"w": "30th"
+},
+{
+"m": "記念日・〜周年",
+"r": "名詞",
+"w": "anniversary"
+},
+{
+"m": "〜の",
+"r": "前置詞",
+"w": "of"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "シリーズ",
+"r": "名詞",
+"w": "series"
+}
+]
+}
+],
+"words": [
+{
+"ja": "（映画が）公開される",
+"note": "ポストの「公開」。映画は open（公開される）のほか、be released とも言います。",
+"w": "open"
+},
+{
+"ja": "記念日・〜周年",
+"note": "ポストの「30周年記念作品」は、the 30th anniversary（30周年）を使って言えます。",
+"w": "anniversary"
+},
+{
+"ja": "ティザー（予告の前の宣伝）",
+"note": "ポストの「ティザービジュアル」は a teaser visual。teaser は本編の前に少しだけ見せる宣伝のことです。",
+"w": "teaser"
+},
+{
+"ja": "探偵",
+"note": "ポストの「名探偵」は great detective（すぐれた探偵）と言えます。",
+"w": "detective"
+}
+]
+},
+{
+"added": "2026-12-01T19:00",
+"addedAt": "2026-12-02T08:01",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a try": "試し",
+"all": "すべての",
+"also": "〜も",
+"and": "と",
+"at": "〜に（位置）",
+"at the top of today's top 10 list": "今日のTOP10のいちばん上に",
+"cheering": "応援すること",
+"fool": "愚かな",
+"fool night is": "『フールナイト』は〜",
+"fool night is number one": "『フールナイト』は第1位",
+"for": "〜に対して",
+"give": "与える",
+"give it a try": "試してみる",
+"haven't": "〜していない",
+"hear": "聞く",
+"if": "もし〜なら",
+"if you haven't watched it yet": "まだ観ていないなら",
+"in": "〜の中で",
+"is": "〜です",
+"it": "それ",
+"japan": "日本",
+"list": "リスト",
+"netflix": "ネットフリックス",
+"night": "夜",
+"now": "今",
+"number": "番号・位",
+"number one": "第1位",
+"number one on netflix in japan": "日本のNetflixで第1位",
+"of": "〜の",
+"on": "〜で（Netflix上で）",
+"one": "1",
+"over": "〜じゅう",
+"people": "人々",
+"people all over the world": "世界中の人々",
+"people all over the world for watching and cheering": "観て応援してくれた世界中の人々に",
+"please": "どうぞ",
+"staff": "スタッフ",
+"thank": "感謝する",
+"the": "その",
+"the staff": "スタッフ",
+"the top of today's top 10 list": "今日のTOP10のいちばん上",
+"the world": "世界",
+"they": "彼ら",
+"they also want": "彼らは〜も望む",
+"they also want to": "彼らは〜したいとも思う",
+"thoughts": "感想",
+"to": "〜すること",
+"today's": "今日の",
+"top": "いちばん上",
+"top 10": "上位10作品",
+"try": "試し",
+"want": "〜したい",
+"watched": "観た",
+"watching": "観ること",
+"watching and cheering": "観て応援すること",
+"world": "世界",
+"yet": "まだ",
+"you": "あなた",
+"your": "あなたの",
+"your thoughts": "あなたの感想"
+},
+"grad": [
+{
+"q1": "『フールナイト』は、日本の {Netflix} で {number one} になりました。",
+"q2": "{Fool Night is number one} 、日本の {Netflix} で。",
+"q3": "{Fool Night is} 今 {number one on Netflix in Japan.}"
+},
+{
+"q1": "{It} は、今日のシリーズ {Top 10} のいちばん上です。",
+"q2": "{It} は、{the top of today's Top 10 list} です。",
+"q3": "{It} ある {at the top of today's Top 10 list.}"
+},
+{
+"q1": "{The staff} は、{the world} 中の人たちが観て応援してくれたことに感謝しています。",
+"q2": "{The staff} は、{people all over the world} が {watching and cheering} してくれたことに感謝。",
+"q3": "{The staff} 感謝する {people all over the world for watching and cheering.}"
+},
+{
+"q1": "{Your thoughts} もお待ちしています。",
+"q2": "{They also want} {your thoughts} を聞きたいです。",
+"q3": "{They also want to} 聞く {your thoughts.}"
+},
+{
+"q1": "まだ見ていない方は、{it} に {a try} をどうぞ。",
+"q2": "{If you haven't watched it yet}、ぜひ {a try} を。",
+"q3": "{If you haven't watched it yet,} どうぞ {give it a try.}"
+}
+],
+"grammar": {
+"body": "「ためしにやってみる」は give it a try と言います。it の部分には、試したいものを入れます。気軽にすすめるときに便利です。",
+"ex": [
+{
+"en": "Please give it a try.",
+"ja": "ぜひ試してみてください。"
+},
+{
+"en": "I will give this game a try.",
+"ja": "このゲームを試してみます。"
+}
+],
+"title": "give it a try「試してみる」"
+},
+"id": "20261201-foolnight-netflix-no1",
+"level": 2,
+"lines": [
+{
+"en": "Fool Night is now number one on Netflix in Japan.",
+"ja": "『フールナイト』は、日本のNetflixで第1位になりました。",
+"mix": "『フールナイト』は、日本のNetflixで {number one} になりました。"
+},
+{
+"en": "It is at the top of today's Top 10 list.",
+"ja": "「今日のシリーズTOP10」のいちばん上です。",
+"mix": "「今日のシリーズ {Top 10}」のいちばん上です。"
+},
+{
+"en": "The staff thank people all over the world for watching and cheering.",
+"ja": "スタッフは、世界中の人たちが観て応援してくれたことに感謝しています。",
+"mix": "スタッフは、{world} 中の人たちが観て応援してくれたことに感謝しています。"
+},
+{
+"en": "They also want to hear your thoughts.",
+"ja": "感想もお待ちしています。",
+"mix": "{thoughts} もお待ちしています。"
+},
+{
+"en": "If you haven't watched it yet, please give it a try.",
+"ja": "まだの方は、ぜひ見てみてください。",
+"mix": "まだの方は、ぜひ {a try} してみてください。"
+}
+],
+"post": {
+"account": "foolnight_anime",
+"date": "2026-12-01",
+"likes": 2240,
+"name": "「フールナイト」アニメ公式",
+"url": "https://x.com/foolnight_anime/status/2127704267859296362"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"感想を聞かせてほしい",
+"グッズを買ってほしい",
+"友だちを連れてきてほしい"
+],
+"q": "スタッフは、何をお願いしていますか？",
+"why": "4文目に want to hear your thoughts（感想を聞きたい）とあります。"
+},
+{
+"a": 0,
+"choices": [
+"感想・考え",
+"天気",
+"写真"
+],
+"q": "thoughts の意味は？",
+"why": "thoughts は think（考える）の名詞形で「考え・感想」です。"
+},
+{
+"a": 1,
+"choices": [
+"take",
+"give",
+"make"
+],
+"q": "Please ___ it a try.（試してみてください）",
+"why": "「試してみる」は give it a try です。"
+}
+],
+"summary": "アニメ『フールナイト』の公式が、Netflixの「今日のシリーズTOP10（日本）」で第1位になったと伝えました。世界中の視聴・応援へのお礼とともに、感想も待っていて、まだ見ていない人にもすすめています。",
+"talk": {
+"hint": "I am watching ___.",
+"ja": "いま、どんなアニメを見ていますか？",
+"q": "What anime are you watching now?"
+},
+"title": "『フールナイト』がNetflix日本で第1位に",
+"words": [
+{
+"ja": "上位10作品のランキング",
+"note": "ポストの「TOP10」は Top 10 と書きます。読むときは top ten。",
+"w": "Top 10"
+},
+{
+"ja": "第1位・いちばん",
+"note": "ポストの「第1位」は number one。「1位になる」は be number one でも言えます。",
+"w": "number one"
+},
+{
+"ja": "感謝する",
+"note": "ポストの「ありがとうございます」は thank を使って言いかえられます。",
+"w": "thank"
+},
+{
+"ja": "感想・考え",
+"note": "ポストの「感想」は thoughts（複数）。your thoughts で「あなたの感想」。",
+"w": "thoughts"
+},
+{
+"ja": "試してみる",
+"note": "ポストの「ぜひご視聴ください」は give it a try（試しに見てみる）で言いかえられます。",
+"w": "give it a try"
+}
+]
+},
+{
+"added": "2026-12-01T18:02",
+"addedAt": "2026-12-02T08:01",
+"cat": "art",
+"gloss": {
+"advance": "前もっての",
+"advance tickets": "前売券",
+"advance tickets are": "前売券は〜です",
+"advance tickets are on sale": "前売券が販売中",
+"ahead": "先に（ahead ofで）",
+"ahead of the opening": "開幕に向けて",
+"are": "〜です（複数）",
+"at": "〜で",
+"been": "〜されて（has been で現在完了の受け身）",
+"building": "建物",
+"by": "〜ずつ（little by littleで）",
+"charm": "魅力",
+"exhibition": "展覧会",
+"exhibition at the tokyo national museum": "東京国立博物館での展覧会",
+"first": "初めての",
+"from": "〜から",
+"from january 19 to march 14 2027 in the heiseikan building": "2027年1月19日から3月14日まで平成館で",
+"genji": "源氏（『源氏物語』の主人公の名）",
+"has": "〜している",
+"heiseikan": "平成館（東京国立博物館の建物の名前）",
+"heiseikan building": "平成館",
+"in": "〜で・〜に",
+"in the heiseikan building": "平成館で",
+"is": "〜です",
+"january": "1月",
+"key": "主要な（key visualで）",
+"key visual": "キービジュアル",
+"little": "少し",
+"march": "3月",
+"museum": "博物館",
+"national": "国立の",
+"now": "今",
+"of": "〜の",
+"official": "公式の",
+"official website": "公式サイト",
+"on": "〜の状態で（on saleで）",
+"opening": "開幕・始まり",
+"run": "続く・開催される",
+"sale": "販売",
+"share": "伝える・共有する",
+"tale": "物語",
+"tale of genji exhibition at the tokyo national museum": "東京国立博物館の『源氏物語』展",
+"the": "その",
+"the charm of the works": "作品の魅力",
+"the exhibition": "その展覧会",
+"the exhibition will": "展覧会は〜する",
+"the heiseikan building": "平成館",
+"the official website of the tale of genji exhibition": "『源氏物語』展の公式サイト",
+"the tokyo venue's key visual": "東京会場のキービジュアル",
+"this": "これ",
+"this is": "これは〜です",
+"this is the": "これは〜です（その）",
+"tickets": "チケット（複数）",
+"to": "〜まで",
+"tokyo": "東京",
+"tokyo national museum": "東京国立博物館",
+"updated": "更新された（updateの過去分詞）",
+"venue's": "会場の",
+"venue's key visual": "会場のキービジュアル",
+"visual": "ビジュアル・画像",
+"we": "私たちは",
+"we will share the charm of the works": "私たちは作品の魅力をお届けする",
+"website": "ウェブサイト",
+"will": "〜するだろう（未来）",
+"will share": "お届けする（これから）",
+"with": "〜で・〜を使って",
+"with the tokyo venue's key visual": "東京会場のキービジュアルで",
+"works": "作品（複数）"
+},
+"grad": [
+{
+"q1": "『源氏物語』展の {official website} が、東京 {venue's key visual} に更新されました。",
+"q2": "『源氏物語』展の {official website} が、{the Tokyo venue's key visual} に更新されました。",
+"q3": "{The official website of the Tale of Genji exhibition} 更新された {with the Tokyo venue's key visual.}"
+},
+{
+"q1": "{Tokyo National Museum} で初めての『源氏物語』 {exhibition} です。",
+"q2": "{This is} 初めての 『源氏物語』 {exhibition at the Tokyo National Museum}。",
+"q3": "{This is the} 初めての {Tale of Genji exhibition at the Tokyo National Museum.}"
+},
+{
+"q1": "{opening} に向けて、{works} の {charm} を少しずつお届けします。",
+"q2": "{Ahead of the opening}、{the charm of the works} を少しずつ {will share}。",
+"q3": "{We will share the charm of the works} 少しずつ {ahead of the opening.}"
+},
+{
+"q1": "{The exhibition} は、2027年1月19日から3月14日まで、{the Heiseikan building} で開催されます。",
+"q2": "{The exhibition will} 開催、{in the Heiseikan building}、2027年1月19日から3月14日まで。",
+"q3": "{The exhibition will} 続く {from January 19 to March 14, 2027, in the Heiseikan building.}"
+},
+{
+"q1": "{Advance tickets} を販売中です。",
+"q2": "{Advance tickets are} 販売中です。",
+"q3": "{Advance tickets are on sale} 今。"
+}
+],
+"grammar": {
+"body": "「少しずつ」は little by little と言います。動詞や文の最後に置いて、ゆっくり進むようすを表します。",
+"ex": [
+{
+"en": "I am learning English little by little.",
+"ja": "私は少しずつ英語を学んでいます。"
+},
+{
+"en": "The days are getting longer little by little.",
+"ja": "日が少しずつ長くなっています。"
+}
+],
+"title": "little by little「少しずつ」"
+},
+"id": "20261201-art-genji-tnm",
+"level": 3,
+"lines": [
+{
+"en": "The official website of the Tale of Genji exhibition has been updated with the Tokyo venue's key visual.",
+"ja": "『源氏物語』展の公式サイトが、東京会場のキービジュアルに更新されました。",
+"mix": "『源氏物語』展の公式 {website} が、東京会場の {key visual} に更新されました。"
+},
+{
+"en": "This is the first Tale of Genji exhibition at the Tokyo National Museum.",
+"ja": "東京国立博物館で初めての『源氏物語』展です。",
+"mix": "東京国立博物館で初めての『源氏物語』 {exhibition} です。"
+},
+{
+"en": "We will share the charm of the works little by little ahead of the opening.",
+"ja": "開幕に向けて、作品の魅力を少しずつお届けします。",
+"mix": "開幕に向けて、{works} の {charm} を少しずつお届けします。"
+},
+{
+"en": "The exhibition will run from January 19 to March 14, 2027, in the Heiseikan building.",
+"ja": "展覧会は、2027年1月19日から3月14日まで、平成館で開催されます。",
+"mix": "{exhibition} は、2027年1月19日から3月14日まで、{Heiseikan building} で開催されます。"
+},
+{
+"en": "Advance tickets are on sale now.",
+"ja": "前売券を販売中です。",
+"mix": "前売 {tickets} を販売中です。"
+}
+],
+"post": {
+"account": "genji_kagayaki",
+"date": "2026-12-01",
+"likes": 1391,
+"name": "特別展 源氏物語 王朝のかがやき【公式】",
+"url": "https://x.com/genji_kagayaki/status/2127689695803109533"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"2026年12月1日",
+"2027年1月19日",
+"2027年3月14日"
+],
+"q": "東京国立博物館の『源氏物語』展は、いつ始まりますか？",
+"why": "4文目に from January 19 to March 14, 2027 とあり、1月19日からです。"
+},
+{
+"a": 2,
+"choices": [
+"当日券",
+"招待券",
+"前売券"
+],
+"q": "advance ticket の意味は？",
+"why": "advance は「前もっての」。advance tickets は前売券です。"
+},
+{
+"a": 0,
+"choices": [
+"little by little",
+"by little little",
+"a little by"
+],
+"q": "I am learning English ___.（少しずつ）",
+"why": "「少しずつ」は little by little です。"
+}
+],
+"summary": "特別展「源氏物語 王朝のかがやき」の公式サイトが、東京会場のビジュアルに更新されました。東京国立博物館で初めての『源氏物語』展で、2027年1月19日から3月14日まで平成館で開かれます。前売券は販売中です。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "好きな昔の日本の物語はなんですか？",
+"q": "What old Japanese story do you like?"
+},
+"title": "東博初の『源氏物語』展、東京会場ビジュアルを公開",
+"toeic": [
+{
+"a": 1,
+"cat": "前置詞・接続詞",
+"ch": [
+"because",
+"ahead of",
+"while",
+"even if"
+],
+"chx": [
+"(A) because＝「〜なので」。あとに主語＋動詞が必要。the opening は名詞だけなので ✕",
+"(B) ahead of＝「〜に向けて」。名詞 the opening の前に置ける前置詞で、意味も合う ◯",
+"(C) while＝「〜のあいだ」。あとに主語＋動詞が必要なので ✕",
+"(D) even if＝「たとえ〜でも」。あとに主語＋動詞が必要なので ✕"
+],
+"ja": "開幕に向けて、私たちは作品の魅力を少しずつお届けします。",
+"lv": 2,
+"q": "We will share the charm of the works little by little ------- the opening.",
+"steps": "① 空欄の前は文として完成していて、後ろは the opening（名詞）だけ。② 名詞だけが続くので、前置詞が入る。③ because・while・even if は「主語＋動詞」が続くので ✕。ahead of（〜に向けて）なら意味も合う。",
+"struct": "主語 We（私たちは）／ 動詞 will share（伝える）／ 目的語 the charm of the works（作品の魅力を）／ little by little（少しずつ）／ ahead of the opening（開幕に向けて）",
+"tip": "名詞が続くなら前置詞、「主語＋動詞」が続くなら接続詞",
+"why": "空欄のあとは the opening（開幕）という名詞だけです。名詞の前に置けるのは前置詞なので、ahead of（〜に向けて・〜に先立って）が正解です。because・while・even if は、あとに「主語＋動詞」が続く接続詞です。",
+"words": [
+{
+"m": "私たちは",
+"r": "代名詞（主語）",
+"w": "We"
+},
+{
+"m": "〜するだろう",
+"r": "助動詞（未来）",
+"w": "will"
+},
+{
+"m": "伝える・共有する",
+"r": "動詞の原形",
+"w": "share"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "魅力",
+"r": "名詞",
+"w": "charm"
+},
+{
+"m": "〜の",
+"r": "前置詞",
+"w": "of"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "作品",
+"r": "名詞（複数）",
+"w": "works"
+},
+{
+"m": "少し",
+"r": "副詞の一部（little by little）",
+"w": "little"
+},
+{
+"m": "〜ずつ",
+"r": "前置詞（little by little の一部）",
+"w": "by"
+},
+{
+"m": "少し",
+"r": "副詞の一部（little by little）",
+"w": "little"
+},
+{
+"ans": 1,
+"m": "〜に向けて・〜に先立って",
+"r": "前置詞（← 空欄・正解）",
+"w": "ahead of"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "開幕・始まり",
+"r": "名詞（ここでは展覧会の開幕）",
+"w": "opening"
+}
+]
+}
+],
+"words": [
+{
+"ja": "キービジュアル（展覧会の顔になる画像）",
+"note": "ポストの「東京会場ビジュアル」は、英語では key visual と言います。",
+"w": "key visual"
+},
+{
+"ja": "会場",
+"note": "ポストの「東京会場」は the Tokyo venue。",
+"w": "venue"
+},
+{
+"ja": "魅力",
+"note": "ポストの「作品の魅力」は the charm of the works。",
+"w": "charm"
+},
+{
+"ja": "前売券",
+"note": "ポストの「前売券」は advance tickets（複数形でよく使う）。",
+"w": "advance ticket"
+},
+{
+"ja": "〜に向けて・〜に先立って",
+"note": "ポストの「開幕に向け」は ahead of the opening。",
+"w": "ahead of"
+}
+]
+},
+{
+"added": "2026-12-01T17:49",
+"addedAt": "2026-12-02T08:01",
+"cat": "art",
+"gloss": {
+"a": "ひとつの",
+"alone": "ひとりで",
+"are": "〜です（複数）",
+"art": "美術",
+"at": "〜で",
+"at ota memorial museum": "太田記念美術館で",
+"at ota memorial museum of art in harajuku": "原宿の太田記念美術館で",
+"be": "〜される（be shownで）",
+"closed": "休みの",
+"color": "色つきの",
+"color woodblock print": "錦絵（色つきの木版画）",
+"daughter": "娘",
+"december": "12月",
+"december 12": "12月12日",
+"december 24": "12月24日",
+"died": "亡くなった",
+"few": "少しの（a fewで）",
+"from": "〜から",
+"from december 12 to": "12月12日から〜まで",
+"from december 12 to january 17 2027": "12月12日から2027年1月17日まで",
+"from december 24 to": "12月24日から〜まで",
+"from december 24 to january 5": "12月24日から1月5日まで",
+"harajuku": "原宿",
+"her": "彼女の",
+"her works": "彼女の作品",
+"in": "〜で・〜の",
+"in harajuku": "原宿の",
+"is": "〜です",
+"it": "それは",
+"it will be": "それは〜される予定だ",
+"january": "1月",
+"koma-e": "コマ絵",
+"kuniyoshi": "国芳（名）",
+"made": "作った",
+"memorial": "記念の",
+"most": "ほとんど",
+"most of her works": "彼女の作品のほとんど",
+"most of her works are": "彼女の作品のほとんどは〜",
+"museum": "美術館",
+"of": "〜の",
+"of utagawa kuniyoshi": "歌川国芳の",
+"only": "〜だけ",
+"only a few works": "少しの作品だけ",
+"ota": "太田（美術館名）",
+"ota memorial museum": "太田記念美術館",
+"print": "版画（錦絵）",
+"rare": "貴重な",
+"runs": "続く・開催される",
+"she": "彼女は",
+"she died young": "彼女は若くして亡くなった",
+"she died young so she": "彼女は若くして亡くなったので",
+"show": "展覧会",
+"shown": "展示される（showの過去分詞）",
+"so": "だから",
+"the": "その",
+"the museum": "その美術館",
+"the museum is": "美術館は〜です",
+"the show": "その展覧会",
+"this": "この",
+"this color woodblock print is a rare work": "この錦絵は貴重な作品だ",
+"this color woodblock print is a rare work she": "この錦絵は彼女の貴重な作品で、彼女が",
+"to": "〜まで",
+"utagawa": "歌川（姓）",
+"utagawa kuniyoshi": "歌川国芳",
+"was": "〜だった",
+"will": "〜するだろう",
+"woodblock": "木版の",
+"woodblock print": "木版画",
+"work": "作品",
+"works": "作品（複数）",
+"yoshitori": "芳鳥（人名）",
+"yoshitori was": "芳鳥は〜だった",
+"yoshitori was a": "芳鳥はひとりの〜だった",
+"young": "若くして"
+},
+"grad": [
+{
+"q1": "芳鳥は、{Utagawa Kuniyoshi} の娘でした。",
+"q2": "{Yoshitori was} 娘 {of Utagawa Kuniyoshi.}",
+"q3": "{Yoshitori was a} 娘 {of Utagawa Kuniyoshi.}"
+},
+{
+"q1": "彼女は {young} 亡くなったので、{works} は少ししかありません。",
+"q2": "{She died young}、作品は {only a few works} しかない。",
+"q3": "{She died young, so she} 作った {only a few works.}"
+},
+{
+"q1": "{Her works} のほとんどは、コマ絵です。",
+"q2": "{Most of her works} は、コマ絵です。",
+"q3": "{Most of her works are} コマ絵。"
+},
+{
+"q1": "この {color woodblock print} は、彼女がひとりで作った貴重な作品です。",
+"q2": "{This color woodblock print is a rare work} 、彼女がひとりで作った。",
+"q3": "{This color woodblock print is a rare work she} 作った {alone.}"
+},
+{
+"q1": "{Harajuku} の {Ota Memorial Museum} で展示される予定です。",
+"q2": "{It will be} 展示される予定 {at Ota Memorial Museum}、{in Harajuku}。",
+"q3": "{It will be} 展示される {at Ota Memorial Museum of Art in Harajuku.}"
+},
+{
+"q1": "{show} は、{December 12} から2027年1月17日までです。",
+"q2": "{The show} 続く {from December 12 to} 2027年1月17日。",
+"q3": "{The show} 続く {from December 12 to January 17, 2027.}"
+},
+{
+"q1": "{museum} は、{December 24} から1月5日まで休館です。",
+"q2": "{The museum} は、{from December 24 to} 1月5日まで休館。",
+"q3": "{The museum is} 休館 {from December 24 to January 5.}"
+}
+],
+"grammar": {
+"body": "「〜のほとんど」は most of ＋ 複数のもの（またはその代名詞）で表します。most of her works で「彼女の作品のほとんど」です。",
+"ex": [
+{
+"en": "Most of my friends like anime.",
+"ja": "友だちのほとんどはアニメが好きです。"
+},
+{
+"en": "Most of the students are here.",
+"ja": "生徒のほとんどはここにいます。"
+}
+],
+"title": "most of ＋ 複数名詞「〜のほとんど」"
+},
+"id": "20261201-art-ota-yoshitori",
+"level": 2,
+"lines": [
+{
+"en": "Yoshitori was a daughter of Utagawa Kuniyoshi.",
+"ja": "芳鳥は、歌川国芳の娘でした。",
+"mix": "芳鳥は、歌川 {Kuniyoshi} の娘でした。"
+},
+{
+"en": "She died young, so she made only a few works.",
+"ja": "彼女は若くして亡くなったので、作品は少ししかありません。",
+"mix": "彼女は若くして亡くなったので、{works} は少ししかありません。"
+},
+{
+"en": "Most of her works are koma-e.",
+"ja": "彼女の作品のほとんどは、コマ絵です。",
+"mix": "彼女の {works} のほとんどは、コマ絵です。"
+},
+{
+"en": "This color woodblock print is a rare work she made alone.",
+"ja": "この錦絵は、彼女がひとりで作った貴重な作品です。",
+"mix": "この {woodblock print} は、彼女がひとりで作った貴重な作品です。"
+},
+{
+"en": "It will be shown at Ota Memorial Museum of Art in Harajuku.",
+"ja": "原宿の太田記念美術館で展示される予定です。",
+"mix": "{Harajuku} の太田記念美術館で展示される予定です。"
+},
+{
+"en": "The show runs from December 12 to January 17, 2027.",
+"ja": "展覧会は、2026年12月12日から2027年1月17日までです。",
+"mix": "{show} は、12月12日から2027年1月17日までです。"
+},
+{
+"en": "The museum is closed from December 24 to January 5.",
+"ja": "12月24日から1月5日までは休館です。",
+"mix": "{museum} は、12月24日から1月5日まで休館です。"
+}
+],
+"post": {
+"account": "ukiyoeota",
+"date": "2026-12-01",
+"likes": 445,
+"name": "太田記念美術館 Ota Memorial Museum of Art",
+"url": "https://x.com/ukiyoeota/status/2127686534665298123"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"肖像画",
+"風景画",
+"コマ絵"
+],
+"q": "芳鳥の作品のほとんどは、何ですか？",
+"why": "3文目に Most of her works are koma-e. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"貴重な",
+"ふつうの",
+"古い"
+],
+"q": "rare の意味は？",
+"why": "rare は「めずらしい・貴重な」。a rare work で「貴重な作品」です。"
+},
+{
+"a": 1,
+"choices": [
+"Almost",
+"Most",
+"Mostly"
+],
+"q": "___ of her works are koma-e.（ほとんど）",
+"why": "「〜のほとんど」は most of ＋ 名詞。almost of とは言いません。"
+}
+],
+"summary": "歌川国芳の娘・芳鳥は若くして亡くなったため作品が少なく、そのほとんどがコマ絵です。「武具尽両面合」は単独で手がけた貴重な錦絵で、原宿の太田記念美術館の「あなたの知らない浮世絵師たち」展（12月12日〜2027年1月17日、12月24日〜1月5日は休館）で展示される予定です。",
+"talk": {
+"hint": "I like ukiyo-e because ___.",
+"ja": "浮世絵は好きですか？ それはなぜですか？",
+"q": "Do you like ukiyo-e? Why?"
+},
+"title": "歌川国芳の娘・芳鳥の貴重な錦絵、太田記念美術館で展示",
+"words": [
+{
+"ja": "娘",
+"note": "ポストの「歌川国芳の娘」は a daughter of Utagawa Kuniyoshi。",
+"w": "daughter"
+},
+{
+"ja": "コマ絵",
+"note": "ポストの「コマ絵」は日本語をそのままローマ字で書いた koma-e。",
+"w": "koma-e"
+},
+{
+"ja": "版画",
+"note": "ポストの「錦絵」は color woodblock print（多色刷りの木版画）で表せます。",
+"w": "print"
+},
+{
+"ja": "めずらしい・貴重な",
+"note": "ポストの「貴重な」を rare で表しました。",
+"w": "rare"
+},
+{
+"ja": "休みの・閉まっている",
+"note": "ポストの「休館」は、The museum is closed。",
+"w": "closed"
+}
+]
+},
+{
+"added": "2026-12-01T12:42",
+"addedAt": "2026-12-02T08:01",
+"cat": "manga",
+"gloss": {
+"a": "ひとつの",
+"about": "〜について",
+"an": "ひとりの",
+"an older woman buys": "年配の女性が買う",
+"and": "そして",
+"asks": "たずねる",
+"because": "〜なので",
+"big": "大きい",
+"buys": "買う",
+"delivery": "配達",
+"don't": "〜ない（do notの短縮）",
+"either": "〜も（否定文で）",
+"ghibli": "ジブリ",
+"ghibli because she has no tv": "彼女はテレビがないのでジブリを〜",
+"ghibli together": "いっしょにジブリを",
+"gray": "灰色の",
+"has": "持つ・〜している",
+"have": "持つ",
+"heard": "聞いた（hearの過去分詞）",
+"her": "彼女を",
+"i": "私は",
+"i don't have a tv": "私はテレビを持っていない",
+"in": "〜の中で",
+"in the manga": "マンガでは",
+"in the manga an older woman buys a": "マンガでは年配の女性が〜を買う",
+"invites": "誘う",
+"is": "〜です",
+"kiki's": "キキの（『魔女の宅急便』の主人公）",
+"know": "知っている",
+"likes": "好き",
+"manga": "マンガ",
+"mashiro": "マシロ（若い女性の名前）",
+"mashiro about ghibli": "マシロにジブリについて",
+"mashiro has never": "マシロは一度も〜ない",
+"never": "一度も〜ない",
+"no": "〜がない",
+"not": "〜ない",
+"older": "年配の",
+"older woman": "年配の女性",
+"on": "〜に（on streamingで）",
+"on streaming services either": "配信サービスにも",
+"only": "〜だけ",
+"post": "ポスト",
+"says": "〜と言う・書いてある",
+"seen": "見た（seeの過去分詞）",
+"service": "サービス・宅急便",
+"services": "サービス（複数）",
+"she": "彼女は",
+"she has only": "彼女は〜だけ",
+"she likes kiki's delivery service": "彼女は『魔女の宅急便』が好き",
+"she likes kiki's delivery service and": "彼女は『魔女の宅急便』が好きで、そして",
+"she says ghibli": "彼女はジブリは〜と言う",
+"she says ghibli is": "彼女はジブリは〜だと言う",
+"so": "だから",
+"streaming": "配信",
+"streaming services": "配信サービス",
+"that": "〜ということ",
+"that totoro is gray and big": "トトロは灰色で大きいということ",
+"the": "その",
+"the older woman invites her": "年配の女性は彼女を誘う",
+"the older woman invites her to": "年配の女性は彼女に〜しようと誘う",
+"the post": "ポストは",
+"the post says": "ポストには〜とある",
+"the post says i don't have a tv so i": "ポストには、テレビを持っていないので私は〜とある",
+"to": "〜することを",
+"together": "いっしょに",
+"totoro": "トトロ",
+"totoro is gray": "トトロは灰色",
+"tv": "テレビ",
+"watch": "見る",
+"woman": "女性"
+},
+"grad": [
+{
+"q1": "{The post} には「{TV} を持っていないので {Ghibli} を知らない！」とあります。",
+"q2": "{The post says}「{I don't have a TV}、ので {Ghibli} を知らない！」",
+"q3": "{The post says, I don't have a TV, so I} 知らない {Ghibli!}"
+},
+{
+"q1": "{manga} では、年配の {woman} が大きな {TV} を買います。",
+"q2": "{In the manga}、{an older woman buys} 大きな {TV}。",
+"q3": "{In the manga, an older woman buys a} 大きい {TV.}"
+},
+{
+"q1": "彼女は『魔女の宅急便』が好きで、{Mashiro} に {Ghibli} のことを聞きます。",
+"q2": "{She likes Kiki's Delivery Service}、{Mashiro} に {Ghibli} について聞く。",
+"q3": "{She likes Kiki's Delivery Service and} 聞く {Mashiro about Ghibli.}"
+},
+{
+"q1": "{Mashiro} は、{TV} がないので {Ghibli} を見たことがありません。",
+"q2": "{Mashiro has never} 見た {Ghibli}、{TV} がないので。",
+"q3": "{Mashiro has never} 見た {Ghibli because she has no TV.}"
+},
+{
+"q1": "彼女は、{Ghibli} は {streaming services} にもないと言います。",
+"q2": "{She says Ghibli} は {streaming services} にもない、と。",
+"q3": "{She says Ghibli is} ない {on streaming services, either.}"
+},
+{
+"q1": "{Totoro} は {gray} で {big} らしい、と聞いたことがあるだけです。",
+"q2": "{She has only} 聞いた、{Totoro is gray} で {big} と。",
+"q3": "{She has only} 聞いた {that Totoro is gray and big.}"
+},
+{
+"q1": "{older woman} は、いっしょに {Ghibli} を見ようと彼女を誘います。",
+"q2": "{The older woman invites her} いっしょに {Ghibli} を見ようと。",
+"q3": "{The older woman invites her to} 見る {Ghibli together.}"
+}
+],
+"grammar": {
+"body": "「人を〜しようと誘う」は invite ＋ 人 ＋ to ＋ 動詞の形で言います。主語が1人（she など）のときは invites と s がつきます。",
+"ex": [
+{
+"en": "I invited my friend to join the club.",
+"ja": "私は友だちをクラブに誘いました。"
+},
+{
+"en": "She invites us to eat dinner.",
+"ja": "彼女は私たちを夕食に誘います。"
+}
+],
+"title": "invite ＋ 人 ＋ to 〜「人を〜しようと誘う」"
+},
+"id": "20261201-ghibli-no-tv-manga",
+"level": 2,
+"lines": [
+{
+"en": "The post says, I don't have a TV, so I don't know Ghibli!",
+"ja": "ポストには「テレビを持っていないのでジブリを知らない！」とあります。",
+"mix": "ポストには「{TV} を持っていないので {Ghibli} を知らない！」とあります。"
+},
+{
+"en": "In the manga, an older woman buys a big TV.",
+"ja": "マンガでは、年配の女性が大きなテレビを買います。",
+"mix": "{manga} では、年配の女性が大きな {TV} を買います。"
+},
+{
+"en": "She likes Kiki's Delivery Service and asks Mashiro about Ghibli.",
+"ja": "彼女は『魔女の宅急便』が好きで、マシロちゃんにジブリのことを聞きます。",
+"mix": "彼女は『魔女の宅急便』が好きで、{Mashiro} にジブリのことを聞きます。"
+},
+{
+"en": "Mashiro has never seen Ghibli because she has no TV.",
+"ja": "マシロちゃんは、テレビがないのでジブリを見たことがありません。",
+"mix": "{Mashiro} は、テレビがないので {Ghibli} を見たことがありません。"
+},
+{
+"en": "She says Ghibli is not on streaming services, either.",
+"ja": "彼女は、ジブリは配信サービスにもないと言います。",
+"mix": "彼女は、ジブリは {streaming services} にもないと言います。"
+},
+{
+"en": "She has only heard that Totoro is gray and big.",
+"ja": "トトロは灰色で大きいらしい、と聞いたことがあるだけです。",
+"mix": "{Totoro} は灰色で大きいらしい、と聞いたことがあるだけです。"
+},
+{
+"en": "The older woman invites her to watch Ghibli together.",
+"ja": "年配の女性は、いっしょにジブリを見ようと彼女を誘います。",
+"mix": "年配の {woman} は、いっしょにジブリを見ようと彼女を誘います。"
+}
+],
+"post": {
+"account": "Ynosuke_desu",
+"date": "2026-12-01",
+"likes": 2689,
+"name": "漫画編集、隅野。",
+"url": "https://x.com/Ynosuke_desu/status/2127609157348114535"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"ジブリがきらいだから",
+"テレビを持っていないから",
+"映画館が遠いから"
+],
+"q": "マシロちゃんがジブリを見たことがないのは、なぜですか？",
+"why": "4文目に Mashiro has never seen Ghibli because she has no TV. とあります。"
+},
+{
+"a": 2,
+"choices": [
+"断る",
+"借りる",
+"誘う"
+],
+"q": "invite の意味は？",
+"why": "invite は「誘う・招く」です。"
+},
+{
+"a": 0,
+"choices": [
+"invites",
+"invite",
+"inviting"
+],
+"q": "She ___ me to watch the movie.（誘います）",
+"why": "主語 she は1人なので、invites と s をつけます。"
+}
+],
+"summary": "「テレビを持っていないのでジブリを知らない！」と書かれたポストの、8枚のマンガです（確認できたのは7ページ分）。年配の女性が大きなテレビを買い、若い女性のマシロちゃんに「ジブリで何が好き？」とたずねます。マシロちゃんは、テレビがなくてジブリは見たことがないと答え、トトロは「灰色で大きい」と聞いたことがあるだけ。年配の女性が「一緒に見てみる？」と誘うと、「見たいです！」と答えます。",
+"talk": {
+"hint": "I want to watch ___ with ___.",
+"ja": "友だちといっしょに見たい映画はなんですか？",
+"q": "What movie do you want to watch with a friend?"
+},
+"title": "テレビがないからジブリを知らない？ 年配の女性と若い女性のマンガ",
+"words": [
+{
+"ja": "配信・ストリーミング",
+"note": "マンガの「配信（ない）」は、not on streaming services のように言います。",
+"w": "streaming"
+},
+{
+"ja": "誘う・招く",
+"note": "「一緒に見てみる？」と誘う場面は、invites her to watch で表せます。",
+"w": "invite"
+},
+{
+"ja": "灰色の",
+"note": "マシロちゃんが聞いた「灰色で」は gray。",
+"w": "gray"
+},
+{
+"ja": "年配の（old より丁寧な言い方）",
+"note": "「おばあさん」と言うより an older woman のほうがやわらかい言い方です。",
+"w": "older"
+},
+{
+"ja": "いっしょに",
+"note": "「一緒に見てみる？」の「一緒に」は together。",
+"w": "together"
+}
+]
+},
+{
+"added": "2026-12-01T12:24",
+"addedAt": "2026-12-02T08:01",
+"cat": "manga",
+"gloss": {
+"a": "ひとつの",
+"and": "と",
+"any": "どんな〜も",
+"any notice": "どんな告知も",
+"are": "〜です",
+"at": "〜に（時刻）",
+"bags": "バッグ（福袋）",
+"clothes": "洋服",
+"clothes and goods": "洋服と雑貨",
+"collab": "コラボ",
+"december": "12月",
+"december 1": "12月1日",
+"feature": "取り上げる・登場させる",
+"for": "〜の",
+"fukurodani": "梟谷",
+"goods": "雑貨・品物",
+"haikyu": "ハイキュー",
+"haikyu collab": "ハイキュー!!のコラボ",
+"happy": "ハッピー",
+"happy bags": "ハッピーバッグ（福袋）",
+"has": "持っている",
+"karasuno": "烏野",
+"karasuno and fukurodani": "烏野と梟谷",
+"m": "午後（p.m.）",
+"new": "新しい",
+"notice": "告知",
+"now": "今",
+"of": "〜の",
+"on": "〜に（on sale）",
+"on december 1 at 1 00 p m": "12月1日の午後1時に",
+"on sale": "発売中",
+"online": "オンラインに",
+"p": "午後（p.m.）",
+"put": "置かれた・載せられた",
+"reservations": "予約",
+"reservations for the bags": "福袋の予約",
+"sale": "販売",
+"sets": "セット",
+"sets of clothes and goods": "洋服と雑貨のセット",
+"shimamura": "しまむら",
+"shimamura has": "しまむらには〜がある",
+"shimamura has a": "しまむらには〜がある",
+"start": "始まる",
+"the": "その",
+"the 2027 happy bags": "2027年のハッピーバッグ",
+"the 2027 happy bags are": "2027年のハッピーバッグは〜",
+"they": "それら",
+"they were put": "それらは置かれた",
+"were": "〜された",
+"without": "〜なしで",
+"without any notice": "告知なしで"
+},
+"grad": [
+{
+"q1": "{Shimamura} に新しい『ハイキュー!!』の {collab} が登場しました。",
+"q2": "{Shimamura has} 新しい『ハイキュー!!』の {collab}。",
+"q3": "{Shimamura has a} 新しい {Haikyu!! collab.}"
+},
+{
+"q1": "2027年の {Happy Bags} が新発売です。",
+"q2": "{The 2027 Happy Bags} が {on sale} です、新たに。",
+"q3": "{The 2027 Happy Bags are} 今 {on sale.}"
+},
+{
+"q1": "{Karasuno} と {Fukurodani} が登場します。",
+"q2": "{They} は {Karasuno} と {Fukurodani} を取り上げます。",
+"q3": "{They} 登場させる {Karasuno and Fukurodani.}"
+},
+{
+"q1": "福袋の {reservations} は、{December 1} の13時から始まります。",
+"q2": "{Reservations for the bags} が、{December 1} の13時から始まる。",
+"q3": "{Reservations for the bags} 始まる {on December 1 at 1:00 p.m.}"
+},
+{
+"q1": "事前の {any notice} なしで、オンラインに掲載されました。",
+"q2": "{They were put} オンラインに、事前の {any notice} なしで。",
+"q3": "{They were put} オンラインに {without any notice.}"
+},
+{
+"q1": "{clothes and goods} のセットです。",
+"q2": "{Sets of clothes and goods} 、です。",
+"q3": "{They} である {sets of clothes and goods.}"
+}
+],
+"grammar": {
+"body": "店で売られている状態は on sale と言います。「セール中」の意味でも使うので、文のようすで見分けます。",
+"ex": [
+{
+"en": "The new book is on sale now.",
+"ja": "新しい本は今、発売中です。"
+},
+{
+"en": "These shoes are on sale this week.",
+"ja": "この靴は今週、発売中（セール中）です。"
+}
+],
+"title": "on sale「発売中」"
+},
+"id": "20261201-haikyu-shimamura-fukubukuro",
+"level": 1,
+"lines": [
+{
+"en": "Shimamura has a new Haikyu!! collab.",
+"ja": "しまむらに新しい『ハイキュー!!』のコラボが登場しました。",
+"mix": "しまむらに新しい『ハイキュー!!』の {collab} が登場しました。"
+},
+{
+"en": "The 2027 Happy Bags are now on sale.",
+"ja": "2027年のハッピーバッグ（福袋）が新発売です。",
+"mix": "2027年のハッピー {Bags} が新発売です。"
+},
+{
+"en": "They feature Karasuno and Fukurodani.",
+"ja": "烏野と梟谷が登場します。",
+"mix": "{Karasuno} と梟谷が登場します。"
+},
+{
+"en": "Reservations for the bags start on December 1 at 1:00 p.m.",
+"ja": "福袋の予約は、12月1日の13時から始まります。",
+"mix": "福袋の {reservations} は、12月1日の13時から始まります。"
+},
+{
+"en": "They were put online without any notice.",
+"ja": "事前の告知なしで、オンラインに掲載されました。",
+"mix": "事前の {notice} なしで、オンラインに掲載されました。"
+},
+{
+"en": "They are sets of clothes and goods.",
+"ja": "洋服と雑貨のセットです。",
+"mix": "{clothes} と雑貨のセットです。"
+}
+],
+"post": {
+"account": "shimapatobu",
+"date": "2026-12-01",
+"likes": 2443,
+"name": "しまパト＠ファッションセンターしまむら",
+"url": "https://x.com/shimapatobu/status/2127604648693694743"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"12月1日の朝",
+"12月1日の13時",
+"12月2日の13時"
+],
+"q": "予約が始まるのは、いつですか？",
+"why": "4文目に start on December 1 at 1:00 p.m. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"雑貨・品物",
+"洋服",
+"予約"
+],
+"q": "goods の意味は？",
+"why": "goods は「品物」。clothes（洋服）とは別の語です。"
+},
+{
+"a": 2,
+"choices": [
+"in",
+"at",
+"on"
+],
+"q": "The cake is ___ sale now.（ケーキは今、発売中）",
+"why": "「発売中」は on sale です。"
+}
+],
+"series": "haikyu",
+"summary": "しまむらの『ハイキュー!!』コラボで、2027年のハッピーバッグ（福袋）が新発売になったと伝えたポストです。烏野・梟谷の2種類で、12月1日13時から予約開始。事前の告知はなく、洋服と雑貨のセットです。",
+"talk": {
+"hint": "I like ___.",
+"ja": "『ハイキュー!!』のグッズは好きですか？",
+"q": "Do you like Haikyu!! goods?"
+},
+"title": "しまむら×『ハイキュー!!』の2027年福袋が新発売",
+"words": [
+{
+"ja": "コラボ",
+"note": "ポストの「コラボ」は collab（collaboration を短くした形）。",
+"w": "collab"
+},
+{
+"ja": "福袋",
+"note": "「福袋」は lucky bag と言うのがふつう。このポストの「ハッピーバッグ」は Happy Bag（商品名）。",
+"w": "lucky bag"
+},
+{
+"ja": "予約",
+"note": "ポストの「予約開始」は Reservations start。reservation はホテルや席の予約にも使います。",
+"w": "reservation"
+},
+{
+"ja": "お知らせ・告知",
+"note": "ポストの「事前告知」は notice。notice は数えない名詞としても使えます。",
+"w": "notice"
+},
+{
+"ja": "雑貨・品物",
+"note": "ポストの「雑貨」は goods。いつも複数の形で使います。",
+"w": "goods"
+}
+]
+},
+{
+"added": "2026-12-01T12:00",
+"addedAt": "2026-12-02T08:01",
+"cat": "manga",
+"gloss": {
+"a": "ひとつの",
+"a new manga series": "新しいマンガの連載",
+"a new manga series has": "新しいマンガの連載が〜した",
+"an": "ひとつの",
+"an article": "記事",
+"and": "と",
+"anything": "なんでも",
+"article": "記事",
+"be": "〜になる・〜される（be）",
+"be made into an article": "記事にされる",
+"can": "〜できる",
+"comic": "コミック",
+"comic walker": "Comic Walker（マンガサイト）",
+"draws": "描く（drawの三単現）",
+"gundam": "ガンダム",
+"gundam seed": "ガンダムSEED",
+"hajime": "肇（名）",
+"hajime yatate": "矢立肇",
+"hajime yatate and yoshiyuki tomino": "矢立肇と富野由悠季",
+"has": "〜した（have）",
+"idea": "案・アイデア",
+"imaso": "イマソ",
+"imaso kari": "イマソ刈り",
+"impulse": "インパルス",
+"into": "〜に（変化）",
+"is": "〜です",
+"it": "これ・それ",
+"it is mobile suit gundam seed": "これは機動戦士ガンダムSEEDです",
+"it is mobile suit gundam seed shin and impulse": "これは機動戦士ガンダムSEED シン＆インパルス",
+"kari": "刈り",
+"made": "作った（makeの過去形）",
+"manga": "マンガ",
+"might": "〜かもしれない",
+"mobile": "機動",
+"mobile suit gundam seed": "機動戦士ガンダムSEED",
+"new": "新しい",
+"on": "〜で（場所）",
+"on comic walker": "Comic Walkerで",
+"original": "もとの・原案の",
+"original idea": "原案",
+"post": "ポスト",
+"problems": "悩み・問題（複数）",
+"reply": "返信する",
+"seed": "SEED",
+"series": "連載・シリーズ",
+"shin": "シン",
+"shin and impulse": "シンとインパルス",
+"solve": "解決する",
+"started": "始まった",
+"suit": "戦士（Mobile Suit）",
+"the": "その",
+"the manga": "そのマンガ",
+"the original idea": "原案",
+"this": "この",
+"this post": "このポスト",
+"thoughts": "感想・考え（複数）",
+"to": "〜に・〜へ",
+"to this post with your thoughts": "このポストに感想を添えて",
+"tomino": "富野（姓）",
+"voice": "声・意見",
+"walker": "ウォーカー（Comic Walker）",
+"with": "〜で・〜を添えて",
+"yatate": "矢立（姓）",
+"yoshiyuki": "由悠季（名）",
+"yoshiyuki tomino": "富野由悠季",
+"your": "あなたの",
+"your problems": "あなたの悩み",
+"your thoughts": "あなたの感想",
+"your voice": "あなたの声"
+},
+"grad": [
+{
+"q1": "{Comic Walker} で、新しいマンガの {series} が始まりました。",
+"q2": "{A new manga series} が、{Comic Walker} で始まりました。",
+"q3": "{A new manga series has} 始まった {on Comic Walker.}"
+},
+{
+"q1": "これは『{Mobile Suit Gundam SEED} お悩み解決！シン＆インパルス』です。",
+"q2": "{It is Mobile Suit Gundam SEED} お悩み解決！ {Shin and Impulse}",
+"q3": "{It is Mobile Suit Gundam SEED: Shin and Impulse} 解決 {Your Problems!}"
+},
+{
+"q1": "{Shin} と {Impulse} が、なんでも解決します。",
+"q2": "{Shin and Impulse} が、{anything} を解決します。",
+"q3": "{Shin and Impulse} 解決できる {anything.}"
+},
+{
+"q1": "{manga} は、イマソ刈りさんが描きます。",
+"q2": "{the manga} は、{Imaso Kari} さんが描きます。",
+"q3": "{Imaso Kari} 描く {the manga.}"
+},
+{
+"q1": "{the original idea} を作ったのは、矢立肇さんと富野由悠季さんです。",
+"q2": "{the original idea} を作ったのは、{Hajime Yatate} さんと {Yoshiyuki Tomino} さんです。",
+"q3": "{Hajime Yatate and Yoshiyuki Tomino} 作った {the original idea.}"
+},
+{
+"q1": "このポストに、{your thoughts} をリプライしてください。",
+"q2": "{this post} に、{your thoughts} をリプライしてください。",
+"q3": "返信 {to this post with your thoughts.}"
+},
+{
+"q1": "{Your voice} が、記事になるかもしれません。",
+"q2": "{Your voice} が、{an article} になるかもしれません。",
+"q3": "{Your voice} かもしれない {be made into an article.}"
+}
+],
+"grammar": {
+"body": "ポストなどに返事をするときは reply to ＋ 相手のもの と言い、to のあとに「何に」が来ます。「何で」返すかは with ... を足します。",
+"ex": [
+{
+"en": "Please reply to my message.",
+"ja": "私のメッセージに返信してください。"
+},
+{
+"en": "She replied to the post with a picture.",
+"ja": "彼女はそのポストに写真で返信しました。"
+}
+],
+"title": "reply to ～ with ...「〜に…で返信する」"
+},
+"id": "20261201-gundam-seed-shin-impulse",
+"level": 2,
+"lines": [
+{
+"en": "A new manga series has started on Comic Walker.",
+"ja": "『Comic Walker』で、新しいマンガの連載が始まりました。",
+"mix": "『Comic Walker』で、新しいマンガの {series} が始まりました。"
+},
+{
+"en": "It is Mobile Suit Gundam SEED: Shin and Impulse Solve Your Problems!",
+"ja": "これは『機動戦士ガンダムSEED お悩み解決！シン＆インパルス』です。",
+"mix": "これは『機動戦士 {Gundam SEED} お悩み解決！シン＆インパルス』です。"
+},
+{
+"en": "Shin and Impulse can solve anything.",
+"ja": "シンとインパルスが、なんでも解決します。",
+"mix": "{Shin} と {Impulse} が、なんでも解決します。"
+},
+{
+"en": "Imaso Kari draws the manga.",
+"ja": "マンガは、イマソ刈りさんが描きます。",
+"mix": "{manga} は、イマソ刈りさんが描きます。"
+},
+{
+"en": "Hajime Yatate and Yoshiyuki Tomino made the original idea.",
+"ja": "原案を作ったのは、矢立肇さんと富野由悠季さんです。",
+"mix": "{original idea} を作ったのは、矢立肇さんと富野由悠季さんです。"
+},
+{
+"en": "Reply to this post with your thoughts.",
+"ja": "このポストに、感想をリプライしてください。",
+"mix": "このポストに、{thoughts} をリプライしてください。"
+},
+{
+"en": "Your voice might be made into an article.",
+"ja": "あなたの声が、記事になるかもしれません。",
+"mix": "あなたの {voice} が、記事になるかもしれません。"
+}
+],
+"post": {
+"account": "Kado_comi",
+"date": "2026-12-01",
+"likes": 11040,
+"name": "カドコミ",
+"url": "https://x.com/Kado_comi/status/2127598788948967432"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"プレゼントがもらえる",
+"本が届く",
+"記事になる"
+],
+"q": "感想をリプライすると、どうなるかもしれませんか？",
+"why": "最後の文に Your voice might be made into an article. とあります。"
+},
+{
+"a": 1,
+"choices": [
+"始める",
+"解決する",
+"描く"
+],
+"q": "solve の意味は？",
+"why": "solve your problems で「お悩みを解決する」です。"
+},
+{
+"a": 0,
+"choices": [
+"to",
+"at",
+"of"
+],
+"q": "Please reply ___ this post.（このポストに返信してください）",
+"why": "「〜に返信する」は reply to 〜 です。"
+}
+],
+"summary": "カドコミで『きどーせんしがんだむSEED お悩み解決！シン＆インパルス』の連載が始まりました。シンとインパルスがなんでも解決する漫画で、漫画はイマソ刈りさん、原案は矢立肇さんと富野由悠季さんです。このポストに感想をリプライすると、記事になるかもしれません。",
+"talk": {
+"hint": "I like ___.",
+"ja": "どのガンダムのキャラクターが好きですか？",
+"q": "Which Gundam character do you like?"
+},
+"title": "新連載『ガンダムSEED お悩み解決！シン＆インパルス』スタート",
+"words": [
+{
+"ja": "連載・シリーズ",
+"note": "ポストの「新連載」は a new manga series。series は単数も複数も同じ形です。",
+"w": "series"
+},
+{
+"ja": "解決する",
+"note": "ポストの「お悩み解決」は solve your problems。",
+"w": "solve"
+},
+{
+"ja": "原案",
+"note": "ポストの「原案」は the original idea。",
+"w": "original idea"
+},
+{
+"ja": "考え・感想",
+"note": "ポストの「感想」は thoughts と複数形でよく言います。",
+"w": "thought"
+},
+{
+"ja": "記事",
+"note": "ポストの「記事化」は made into an article（記事にされる）。",
+"w": "article"
+}
+]
+},
+{
+"added": "2026-12-01T11:55",
+"addedAt": "2026-12-02T08:01",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"a cosplay school play": "コスプレの学芸会",
+"a disaster": "大失敗",
+"a rushed digest": "急ぎ足のダイジェスト",
+"actors": "俳優たち",
+"ad-libs": "アドリブ",
+"again": "また",
+"also": "〜も",
+"and": "そして・と",
+"are": "〜です（be）",
+"as": "〜など（such as）",
+"be": "〜である",
+"cg": "CG",
+"convincing": "説得力のある",
+"cosplay": "コスプレ",
+"cut": "カット・髪型",
+"digest": "ダイジェスト（要約版）",
+"director": "監督",
+"director yuichi fukuda's usual in-jokes": "福田雄一監督のいつもの内輪ネタ",
+"disaster": "大失敗・災難",
+"face": "顔",
+"fears": "恐れる",
+"feelings": "気持ち（複数）",
+"forward": "前へ（look forward to）",
+"fukuda's": "福田監督の",
+"fun": "楽しいこと",
+"give": "与える",
+"great": "すばらしい",
+"great fun": "とても楽しいもの",
+"handsome": "ハンサムな",
+"has": "持っている（haveの三単現）",
+"his": "彼の",
+"his handsome": "彼のハンサムな",
+"ichimura": "市村（姓）",
+"idols": "アイドル（複数）",
+"in": "〜で・〜に",
+"in a way": "ある意味",
+"in-jokes": "内輪ネタ",
+"is": "〜している・〜です",
+"it": "それ",
+"it may be great fun or a disaster": "最高に楽しいか大失敗かもしれない",
+"it may be great fun or a disaster so the poster is": "最高に楽しいか大失敗かもしれないので、投稿者は〜している",
+"live-action": "実写の",
+"long": "長い",
+"long ad-libs": "長いアドリブ",
+"looking": "見ている（look）",
+"loves": "気に入っている",
+"mackenyu's": "新田真剣佑さんの",
+"mackenyu's muscles": "新田真剣佑さんの筋肉",
+"mackenyu's muscles are real not cg": "真剣佑さんの筋肉はCGではなく本物",
+"mackenyu's muscles are real not cg which makes the role": "筋肉は本物で、それが役を〜させる",
+"make": "〜にする",
+"makes": "〜させる・〜にする",
+"mamoru": "守（名）",
+"many": "たくさんの",
+"masachika": "正親（名）",
+"mashle": "マッシュル",
+"mashle pv": "マッシュルのPV",
+"may": "〜かもしれない",
+"may make it a rushed digest": "急ぎ足のダイジェストになるかもしれない",
+"mixed": "入りまじった",
+"mixed feelings": "複雑な気持ち",
+"miyano": "宮野（姓）",
+"much": "たくさんの",
+"muscles": "筋肉",
+"mushroom": "マッシュルーム（きのこ）",
+"mushroom cut": "マッシュルームカット",
+"not": "〜ではなく・〜ない",
+"now": "今",
+"of": "〜の",
+"or": "それとも・または",
+"play": "劇",
+"poster": "投稿者",
+"pv": "PV・プロモーション映像",
+"real": "本物の",
+"role": "役",
+"rushed": "急いだ",
+"school": "学校",
+"school play": "学芸会",
+"security": "安心・安全",
+"sense": "感覚",
+"so": "だから",
+"start": "始まる",
+"story": "話・物語",
+"such": "そのような",
+"that": "〜ということ",
+"that director yuichi fukuda's usual in-jokes and long ad-libs will start again": "福田雄一監督のいつもの内輪ネタと長いアドリブがまた始まること",
+"the": "その",
+"the live-action mashle pv": "実写『マッシュル』のPV",
+"the live-action mashle pv and now has mixed feelings": "実写『マッシュル』のPVを観て、今は複雑な気持ち",
+"the mushroom cut": "マッシュルームカット",
+"the poster": "投稿者",
+"the poster a sense of security": "投稿者に安心感",
+"the poster also loves his handsome": "投稿者は彼のハンサムな〜も気に入っている",
+"the role": "その役",
+"to": "〜へ・〜を",
+"to it in a way": "それをある意味",
+"too": "〜すぎる",
+"too many idols": "アイドルが多すぎること",
+"too many idols may make it a cosplay school play and too much": "アイドルが多すぎるとコスプレの学芸会になり、〜が多すぎると",
+"usual": "いつもの",
+"veteran": "ベテランの",
+"veteran actors": "ベテラン俳優",
+"veteran actors such as masachika ichimura": "市村正親さんなどのベテラン俳優",
+"veteran actors such as masachika ichimura and mamoru miyano": "市村正親さんや宮野真守さんなどのベテラン俳優",
+"watched": "観た（watchの過去形）",
+"way": "方法・点（in a way）",
+"which": "それが（前の内容を受ける）",
+"will": "〜するだろう",
+"with": "〜をつけた・〜で",
+"with the mushroom cut": "マッシュルームカットで",
+"yuichi": "雄一（名）"
+},
+"grad": [
+{
+"q1": "{The poster} は、実写 {Mashle PV} を観て、今は複雑な気持ちです。",
+"q2": "{The poster} は、{the live-action Mashle PV} を観て、今は {mixed feelings} です。",
+"q3": "{The poster} 観た {the live-action Mashle PV and now has mixed feelings.}"
+},
+{
+"q1": "{Mackenyu's muscles} は {CG} ではなく本物で、それが役に説得力を持たせています。",
+"q2": "{Mackenyu's muscles are real, not CG,} それが {the role} に説得力を持たせています。",
+"q3": "{Mackenyu's muscles are real, not CG, which makes the role} 説得力がある。"
+},
+{
+"q1": "投稿者は、{the mushroom cut} をした彼のハンサムな顔も気に入っています。",
+"q2": "{The poster} は、{the mushroom cut} をした {his handsome} 顔も気に入っています。",
+"q3": "{The poster also loves his handsome} 顔 {with the mushroom cut.}"
+},
+{
+"q1": "{Veteran actors} の市村正親さんや宮野真守さんが、{the poster} に {security} を与えています。",
+"q2": "{Veteran actors such as Masachika Ichimura} や宮野真守さんが、{the poster} に {security} を与えています。",
+"q3": "{Veteran actors such as Masachika Ichimura and Mamoru Miyano} 与える {the poster a sense of security.}"
+},
+{
+"q1": "{The poster} は、福田雄一監督のいつもの {in-jokes} と長い {ad-libs} がまた始まるのではと恐れています。",
+"q2": "{The poster} は、{director Yuichi Fukuda's usual in-jokes} と {long ad-libs} がまた始まるのではと恐れています。",
+"q3": "{The poster} 恐れる {that director Yuichi Fukuda's usual in-jokes and long ad-libs will start again.}"
+},
+{
+"q1": "アイドルが多すぎると {a cosplay school play} になり、話を詰め込みすぎると {a rushed digest} になるかもしれません。",
+"q2": "{Too many idols} だと {a cosplay school play} になり、話を詰め込みすぎると {a rushed digest} になるかもしれません。",
+"q3": "{Too many idols may make it a cosplay school play, and too much} 話 {may make it a rushed digest.}"
+},
+{
+"q1": "{great fun} か {a disaster} かもしれませんが、{the poster} はある意味、楽しみにしています。",
+"q2": "{It may be great fun or a disaster,} でも {the poster} は、{in a way} 楽しみにしています。",
+"q3": "{It may be great fun or a disaster, so the poster is} 楽しみにしている {to it in a way.}"
+}
+],
+"grammar": {
+"body": "in a way は「ある意味では」「ある点では」という意味です。そう言い切れるわけではないけれど、そう言える面もある、というときに使います。文の最後か、文のはじめに置きます。",
+"ex": [
+{
+"en": "The story is sad in a way.",
+"ja": "その話はある意味、悲しいです。"
+},
+{
+"en": "In a way, he is right.",
+"ja": "ある意味、彼は正しいです。"
+}
+],
+"title": "in a way「ある意味」"
+},
+"id": "20261201-mashle-pv-mixed",
+"level": 3,
+"lines": [
+{
+"en": "The poster watched the live-action Mashle PV and now has mixed feelings.",
+"ja": "投稿者は、実写『マッシュル』のPVを観て、今は複雑な気持ちです。",
+"mix": "投稿者は、実写『マッシュル』の {PV} を観て、今は複雑な気持ちです。"
+},
+{
+"en": "Mackenyu's muscles are real, not CG, which makes the role convincing.",
+"ja": "新田真剣佑さんの筋肉はCGではなく本物で、それが役に説得力を持たせています。",
+"mix": "新田真剣佑さんの {muscles} はCGではなく本物で、それが役に説得力を持たせています。"
+},
+{
+"en": "The poster also loves his handsome face with the mushroom cut.",
+"ja": "投稿者は、マッシュルームカットをした彼のハンサムな顔も気に入っています。",
+"mix": "投稿者は、{mushroom cut} をした彼のハンサムな顔も気に入っています。"
+},
+{
+"en": "Veteran actors such as Masachika Ichimura and Mamoru Miyano give the poster a sense of security.",
+"ja": "ベテラン俳優の市村正親さんや宮野真守さんが、投稿者に安心感を与えています。",
+"mix": "ベテラン {actors} の市村正親さんや宮野真守さんが、投稿者に {security} を与えています。"
+},
+{
+"en": "The poster fears that director Yuichi Fukuda's usual in-jokes and long ad-libs will start again.",
+"ja": "投稿者は、福田雄一監督のいつもの内輪ノリと長いアドリブがまた始まるのではと恐れています。",
+"mix": "投稿者は、福田雄一監督のいつもの {in-jokes} と長い {ad-libs} がまた始まるのではと恐れています。"
+},
+{
+"en": "Too many idols may make it a cosplay school play, and too much story may make it a rushed digest.",
+"ja": "アイドルが多すぎるとコスプレの学芸会になり、話を詰め込みすぎると急ぎ足のダイジェストになるかもしれません。",
+"mix": "アイドルが多すぎると、コスプレの {school play} になり、話を詰め込みすぎると急ぎの {digest} になるかもしれません。"
+},
+{
+"en": "It may be great fun or a disaster, so the poster is looking forward to it in a way.",
+"ja": "最高に楽しいか大失敗かもしれませんが、投稿者はある意味、楽しみにしています。",
+"mix": "{great fun} か {disaster} かもしれませんが、投稿者はある意味、楽しみにしています。"
+}
+],
+"post": {
+"account": "sora_grooming",
+"date": "2026-12-01",
+"likes": 4726,
+"name": "ソラ",
+"url": "https://x.com/sora_grooming/status/2127597339779137538"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"市村正親さんが出ること",
+"福田雄一監督のいつもの内輪ノリと長いアドリブ",
+"新田真剣佑さんの筋肉"
+],
+"q": "投稿者が不安に思っていることのひとつは？",
+"why": "5文目に、福田雄一監督の usual in-jokes and long ad-libs（いつもの内輪ノリと長いアドリブ）が始まる心配が書かれています。"
+},
+{
+"a": 0,
+"choices": [
+"説得力のある",
+"おそろしい",
+"古い"
+],
+"q": "convincing の意味は？",
+"why": "makes the role convincing で「役に説得力を持たせる」です。"
+},
+{
+"a": 2,
+"choices": [
+"on",
+"at",
+"in"
+],
+"q": "The movie is great ___ a way.（ある意味すばらしい）",
+"why": "「ある意味」は in a way です。"
+}
+],
+"summary": "実写映画『マッシュル』のPVを観た一般の人の感想です。新田真剣佑さんの本物の筋肉や、ベテラン俳優の安心感など良い点3つを挙げる一方、福田雄一監督のいつもの内輪ノリなど不安な点も3つ。最後は「ある意味めっちゃ楽しみ」とまとめています。",
+"talk": {
+"hint": "Yes, I do. / No, I don't.",
+"ja": "アニメの実写映画は好きですか？",
+"q": "Do you like live-action movies of anime?"
+},
+"title": "実写『マッシュル』PV、感情が迷子になる良い点と不安な点",
+"toeic": [
+{
+"a": 2,
+"cat": "関係詞",
+"ch": [
+"what",
+"who",
+"which",
+"whose"
+],
+"chx": [
+"(A) what＝「〜するもの・こと」。カンマのあとで前の内容を受けることはできない ✕",
+"(B) who＝「〜する人」。前にあるのは人ではなく筋肉や内容なので ✕",
+"(C) which＝カンマのあとで前の内容全体を受け、「それが〜」と続けられる ◯",
+"(D) whose＝「その〜が」。あとに名詞が必要だが、ここは動詞 makes が来る ✕"
+],
+"ja": "新田真剣佑さんの筋肉はCGではなく本物で、それが役に説得力を持たせています。",
+"lv": 3,
+"q": "Mackenyu's muscles are real, not CG, ------- makes the role convincing.",
+"steps": "① 空欄のあとに動詞 makes がある → 空欄は主語になる言葉。② 空欄の前はカンマで、「筋肉は本物でCGではない」という内容がひとまとまりで終わっている。③ その内容全体を受けて「それが〜」と続けるのは、カンマ＋which。④ what はカンマのあとに置けない。who は人だけ。whose はあとに名詞が必要。",
+"struct": "主語 Mackenyu's muscles（真剣佑さんの筋肉は）／ 動詞 are（〜です）／ real, not CG（本物でCGではない）／ which makes the role convincing（それが役に説得力を持たせる）",
+"tip": "カンマ ＋ which ＋ 動詞：「前の内容全体」を受けて「それが〜」",
+"why": "空欄のあとに動詞 makes があり、空欄が主語の役目をします。カンマのあとの which は、前の内容全体（筋肉が本物であること）を受けて「それが〜」と説明をつけ足せます。what はカンマのあとでは使えず、who は人、whose はあとに名詞が続く形です。",
+"words": [
+{
+"m": "新田真剣佑さんの",
+"r": "名詞の所有格",
+"w": "Mackenyu's"
+},
+{
+"m": "筋肉",
+"r": "名詞（複数・主語）",
+"w": "muscles"
+},
+{
+"m": "〜です",
+"r": "be動詞（複数）",
+"w": "are"
+},
+{
+"m": "本物の",
+"r": "形容詞",
+"w": "real"
+},
+{
+"m": "〜ではなく",
+"r": "副詞（否定）",
+"w": "not"
+},
+{
+"m": "CG（コンピューターで作った映像）",
+"r": "名詞",
+"w": "CG"
+},
+{
+"ans": 1,
+"m": "それが（前の内容全体を受ける）",
+"r": "関係代名詞（← 空欄・正解）",
+"w": "which"
+},
+{
+"m": "〜させる・〜にする",
+"r": "動詞（三単現）",
+"w": "makes"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "役",
+"r": "名詞",
+"w": "role"
+},
+{
+"m": "説得力のある",
+"r": "形容詞",
+"w": "convincing"
+}
+]
+}
+],
+"toeic6": {
+"ja": "投稿者は、実写『マッシュル』のPVを観て、今は複雑な気持ちです。新田真剣佑さんの筋肉はCGではなく本物で、それが役に説得力を持たせています。投稿者は、マッシュルームカットをした彼のハンサムな顔も気に入っています。ベテラン俳優の市村正親さんや宮野真守さんが、投稿者に安心感を与えています。投稿者は、福田雄一監督のいつもの内輪ノリと長いアドリブがまた始まるのではと恐れています。アイドルが多すぎるとコスプレの学芸会になり、話を詰め込みすぎると急ぎ足のダイジェストになるかもしれません。最高に楽しいか大失敗かもしれませんが、投稿者はある意味、楽しみにしています。",
+"kind": "post",
+"lv": 3,
+"qs": [
+{
+"a": 1,
+"ch": [
+"mixture",
+"mixed",
+"mixing",
+"mix"
+],
+"chx": [
+"(A) mixture＝名詞「混ぜたもの」。名詞が2つ続いてしまい、意味も合わない ✕",
+"(B) mixed＝形容詞（過去分詞）「入りまじった」。feelings を説明できる ◯",
+"(C) mixing＝-ing 形「混ぜている」。feelings が混ぜているわけではない ✕",
+"(D) mix＝動詞の原形「混ぜる」。has のあとに原形は置けない ✕"
+],
+"type": "品詞",
+"why": "空欄は has のあと、feelings（名詞）の前です。名詞の前でようすを説明するのは形容詞なので、「入りまじった」の mixed が正解です。mixed feelings で「複雑な気持ち」。",
+"words": [
+{
+"m": "複雑な気持ち",
+"w": "mixed feelings"
+},
+{
+"m": "混ぜたもの",
+"w": "mixture"
+},
+{
+"m": "混ぜている",
+"w": "mixing"
+},
+{
+"m": "持っている",
+"w": "has"
+}
+]
+},
+{
+"a": 0,
+"ch": [
+"security",
+"secure",
+"securely",
+"secured"
+],
+"chx": [
+"(A) security＝名詞「安心・安全」。a sense of ＋ 名詞 ◯",
+"(B) secure＝形容詞「安全な」。of のあとの名詞の位置に合わない ✕",
+"(C) securely＝副詞「しっかりと」。名詞の位置に合わない ✕",
+"(D) secured＝過去分詞。名詞の位置に合わない ✕"
+],
+"type": "品詞",
+"why": "空欄は a sense of のあとです。of のあとには名詞が来ます。「安心感」は a sense of security で、名詞の security が正解です。",
+"words": [
+{
+"m": "安心感",
+"w": "a sense of security"
+},
+{
+"m": "ベテラン俳優",
+"w": "veteran actors"
+},
+{
+"m": "与える",
+"w": "give"
+},
+{
+"m": "投稿者",
+"w": "poster"
+}
+]
+},
+{
+"a": 2,
+"ch": [
+"makes",
+"made",
+"make",
+"making"
+],
+"chx": [
+"(A) makes＝三単現の形。助動詞 may のあとは原形なので ✕",
+"(B) made＝過去形。may のあとに過去形は置けない ✕",
+"(C) make＝原形。may ＋ 動詞の原形 ◯",
+"(D) making＝-ing 形。may のあとに -ing 形は置けない ✕"
+],
+"type": "動詞の形",
+"why": "空欄は助動詞 may のあとです。may のあとの動詞は、主語が何でも原形を使います。Too many idols may make it a cosplay school play で「アイドルが多すぎると、それがコスプレの学芸会になるかもしれない」です。",
+"words": [
+{
+"m": "それを〜にしてしまうかもしれない",
+"w": "may make it"
+},
+{
+"m": "アイドル",
+"w": "idols"
+},
+{
+"m": "コスプレの学芸会",
+"w": "cosplay school play"
+},
+{
+"m": "急ぎ足のダイジェスト",
+"w": "rushed digest"
+}
+]
+},
+{
+"a": 1,
+"ch": [
+"although",
+"so",
+"because",
+"unless"
+],
+"chx": [
+"(A) although＝「〜だけれども」。前後が逆の内容のときに使うので、ここは合わない ✕",
+"(B) so＝「だから」。前の内容がきっかけで、あとの気持ちになる ◯",
+"(C) because＝「〜なので」。あとの文が理由になってしまい、順番が逆 ✕",
+"(D) unless＝「〜しないかぎり」。意味が合わない ✕"
+],
+"type": "つなぎ言葉",
+"why": "空欄の前は「楽しいか大失敗かもしれない」、あとは「投稿者はある意味楽しみにしている」です。前の内容が理由（どうなるか分からない）で、あとがその結果の気持ちなので、「だから」の so が正解です。",
+"words": [
+{
+"m": "大失敗・災難",
+"w": "disaster"
+},
+{
+"m": "とても楽しいもの",
+"w": "great fun"
+},
+{
+"m": "〜を楽しみにしている",
+"w": "looking forward to"
+},
+{
+"m": "ある意味",
+"w": "in a way"
+}
+]
+}
+],
+"sents": [
+{
+"en": "The poster watched the live-action Mashle PV and now has mixed feelings.",
+"ja": "投稿者は、実写『マッシュル』のPVを観て、今は複雑な気持ちです。",
+"words": [
+{
+"m": "投稿者",
+"w": "poster"
+},
+{
+"m": "実写の",
+"w": "live-action"
+},
+{
+"m": "プロモーション映像",
+"w": "PV"
+},
+{
+"m": "複雑な気持ち",
+"w": "mixed feelings"
+}
+]
+},
+{
+"en": "Mackenyu's muscles are real, not CG, which makes the role convincing.",
+"ja": "新田真剣佑さんの筋肉はCGではなく本物で、それが役に説得力を持たせています。",
+"words": [
+{
+"m": "筋肉",
+"w": "muscles"
+},
+{
+"m": "本物の",
+"w": "real"
+},
+{
+"m": "CG",
+"w": "CG"
+},
+{
+"m": "それが（前の内容を受ける）",
+"w": "which"
+},
+{
+"m": "説得力のある",
+"w": "convincing"
+}
+]
+},
+{
+"en": "The poster also loves his handsome face with the mushroom cut.",
+"ja": "投稿者は、マッシュルームカットをした彼のハンサムな顔も気に入っています。",
+"words": [
+{
+"m": "気に入っている",
+"w": "loves"
+},
+{
+"m": "ハンサムな",
+"w": "handsome"
+},
+{
+"m": "マッシュルームカット",
+"w": "mushroom cut"
+}
+]
+},
+{
+"en": "Veteran actors such as Masachika Ichimura and Mamoru Miyano give the poster a sense of security.",
+"ja": "ベテラン俳優の市村正親さんや宮野真守さんが、投稿者に安心感を与えています。",
+"words": [
+{
+"m": "ベテラン俳優",
+"w": "veteran actors"
+},
+{
+"m": "〜など",
+"w": "such as"
+},
+{
+"m": "与える",
+"w": "give"
+},
+{
+"m": "安心感",
+"w": "a sense of security"
+}
+]
+},
+{
+"en": "The poster fears that director Yuichi Fukuda's usual in-jokes and long ad-libs will start again.",
+"ja": "投稿者は、福田雄一監督のいつもの内輪ノリと長いアドリブがまた始まるのではと恐れています。",
+"words": [
+{
+"m": "恐れる",
+"w": "fears"
+},
+{
+"m": "監督",
+"w": "director"
+},
+{
+"m": "いつもの",
+"w": "usual"
+},
+{
+"m": "内輪ネタ",
+"w": "in-jokes"
+},
+{
+"m": "アドリブ",
+"w": "ad-libs"
+}
+]
+},
+{
+"en": "Too many idols may make it a cosplay school play, and too much story may make it a rushed digest.",
+"ja": "アイドルが多すぎるとコスプレの学芸会になり、話を詰め込みすぎると急ぎ足のダイジェストになるかもしれません。",
+"words": [
+{
+"m": "アイドル",
+"w": "idols"
+},
+{
+"m": "コスプレの学芸会",
+"w": "cosplay school play"
+},
+{
+"m": "急ぎ足のダイジェスト",
+"w": "rushed digest"
+},
+{
+"m": "〜かもしれない",
+"w": "may"
+}
+]
+},
+{
+"en": "It may be great fun or a disaster, so the poster is looking forward to it in a way.",
+"ja": "最高に楽しいか大失敗かもしれませんが、投稿者はある意味、楽しみにしています。",
+"words": [
+{
+"m": "とても楽しいもの",
+"w": "great fun"
+},
+{
+"m": "大失敗",
+"w": "disaster"
+},
+{
+"m": "〜を楽しみにしている",
+"w": "looking forward to"
+},
+{
+"m": "ある意味",
+"w": "in a way"
+}
+]
+}
+],
+"text": "The poster watched the live-action Mashle PV and now has [[1]] feelings. Mackenyu's muscles are real, not CG, which makes the role convincing. The poster also loves his handsome face with the mushroom cut. Veteran actors such as Masachika Ichimura and Mamoru Miyano give the poster a sense of [[2]]. The poster fears that director Yuichi Fukuda's usual in-jokes and long ad-libs will start again. Too many idols may [[3]] it a cosplay school play, and too much story may make it a rushed digest. It may be great fun or a disaster, [[4]] the poster is looking forward to it in a way.",
+"title": "実写『マッシュル』PVの感想"
+},
+"words": [
+{
+"ja": "説得力のある",
+"note": "ポストの「説得力の塊」は、the role が convincing（説得力がある）と言えます。",
+"w": "convincing"
+},
+{
+"ja": "ベテランの",
+"note": "ポストの「大御所」は veteran actors（経験豊富な俳優）で表しました。",
+"w": "veteran"
+},
+{
+"ja": "アドリブ",
+"note": "ポストの「アドリブ」は ad-lib。ad-lib は台本にないせりふや演技のことです。",
+"w": "ad-lib"
+},
+{
+"ja": "ダイジェスト（要約版）",
+"note": "ポストの「ダイジェスト」は a digest。長い話を短くまとめたものです。",
+"w": "digest"
+},
+{
+"ja": "ある意味",
+"note": "ポストの「ある意味」は in a way。完全にではないが、そう言える面がある、というときに使います。",
+"w": "in a way"
+}
+]
+},
+{
+"added": "2026-12-01T10:48",
+"addedAt": "2026-12-02T08:01",
+"cat": "art",
+"gloss": {
+"a": "ひとつの",
+"a crown": "冠",
+"and": "〜で・そして",
+"and it has wings": "そして翼がある",
+"angle": "角度",
+"artizon": "アーティゾン（美術館の名前）",
+"artizon museum": "アーティゾン美術館",
+"beautiful": "美しい",
+"bright": "明るい",
+"crown": "冠",
+"every": "どの〜も",
+"from": "〜から",
+"from every angle": "どの角度からも",
+"front": "前（in front ofで）",
+"goddess": "女神",
+"goddess statue": "女神像",
+"has": "持っている",
+"holds": "持っている",
+"in": "〜の中で",
+"is": "〜です",
+"it": "それは",
+"it has wings": "翼がある",
+"lobby": "ロビー",
+"looks": "〜に見える",
+"museum": "美術館",
+"of": "〜の",
+"on": "〜に（smile onで）",
+"pillar": "柱",
+"poster": "投稿者",
+"says": "〜と言う",
+"she": "彼女は",
+"she sits in front of a pillar": "彼女は柱の前に座っている",
+"she sits in front of a pillar and": "彼女は柱の前に座り、そして",
+"sits": "座っている",
+"smile": "微笑む",
+"statue": "彫像",
+"the": "その",
+"the artizon museum has a statue of": "アーティゾン美術館には〜の彫像がある",
+"the artizon museum has a statue of the goddess of": "アーティゾン美術館には〜女神の彫像がある",
+"the goddess statue is": "女神像は〜です",
+"the lobby": "そのロビー",
+"the lobby is": "ロビーは〜です",
+"the lobby is wide and": "ロビーは広くて、そして",
+"the poster": "投稿者は",
+"the poster says": "投稿者は〜と言っている",
+"the poster says the statue looks": "投稿者は像が〜に見えると言っている",
+"the poster wonders which winner": "投稿者はどの勝者かと思う",
+"the poster wonders which winner she will": "投稿者はどの勝者に彼女が〜するのかと思う",
+"victory": "勝利",
+"which": "どの",
+"white": "白い",
+"wide": "広い",
+"will": "〜するだろう",
+"wings": "翼（複数）",
+"winner": "勝者",
+"wonders": "〜だろうかと思う"
+},
+"grad": [
+{
+"q1": "{Artizon Museum} には、勝利の女神の {statue} があります。",
+"q2": "{The Artizon Museum has a statue of} 勝利の女神。",
+"q3": "{The Artizon Museum has a statue of the Goddess of} 勝利。"
+},
+{
+"q1": "{goddess statue} は白く、翼があります。",
+"q2": "{The goddess statue is} 白く、{it has wings}。",
+"q3": "{The goddess statue is} 白く、{and it has wings.}"
+},
+{
+"q1": "彼女は {pillar} の前に座り、手に {crown} を持っています。",
+"q2": "{She sits in front of a pillar}、手に {crown} を持っています。",
+"q3": "{She sits in front of a pillar and} 持つ {a crown.}"
+},
+{
+"q1": "{The lobby} は広くて明るいです。",
+"q2": "{The lobby is} 広くて明るいです。",
+"q3": "{The lobby is wide and} 明るい。"
+},
+{
+"q1": "{Poster} は、この {statue} はどの {angle} から見ても美しいと言っています。",
+"q2": "{The poster says} この {statue} は、{from every angle} 美しいと。",
+"q3": "{The poster says the statue looks} 美しい {from every angle.}"
+},
+{
+"q1": "{The poster} は、彼女がどの {winner} に微笑むのだろうと思っています。",
+"q2": "{The poster wonders which winner} 彼女が微笑むのだろう。",
+"q3": "{The poster wonders which winner she will} 微笑む {on.}"
+}
+],
+"grammar": {
+"body": "every のあとの名詞は1つの形（単数）にします。from every angle で「どの角度からでも」です。",
+"ex": [
+{
+"en": "I eat rice every day.",
+"ja": "私は毎日ごはんを食べます。"
+},
+{
+"en": "Every student has a book.",
+"ja": "生徒はみんな本を持っています。"
+}
+],
+"title": "every ＋ 単数名詞「どの〜も」"
+},
+"id": "20261201-art-artizon-nike",
+"level": 2,
+"lines": [
+{
+"en": "The Artizon Museum has a statue of the Goddess of Victory.",
+"ja": "アーティゾン美術館には、勝利の女神の彫像があります。",
+"mix": "アーティゾン美術館には、勝利の女神の {statue} があります。"
+},
+{
+"en": "The goddess statue is white, and it has wings.",
+"ja": "女神像は白く、翼があります。",
+"mix": "{statue} は白く、翼があります。"
+},
+{
+"en": "She sits in front of a pillar and holds a crown.",
+"ja": "彼女は柱の前に座り、手に冠を持っています。",
+"mix": "彼女は柱の前に座り、手に {crown} を持っています。"
+},
+{
+"en": "The lobby is wide and bright.",
+"ja": "ロビーは広くて明るいです。",
+"mix": "{lobby} は広くて明るいです。"
+},
+{
+"en": "The poster says the statue looks beautiful from every angle.",
+"ja": "投稿者は、この像はどの角度から見ても美しいと言っています。",
+"mix": "投稿者は、この {statue} はどの角度から見ても美しいと言っています。"
+},
+{
+"en": "The poster wonders which winner she will smile on.",
+"ja": "投稿者は、彼女がどの勝者に微笑むのだろうと思っています。",
+"mix": "投稿者は、彼女がどの {winner} に微笑むのだろうと思っています。"
+}
+],
+"post": {
+"account": "HP27Nina",
+"date": "2026-12-01",
+"likes": 1449,
+"name": "Nina",
+"url": "https://x.com/HP27Nina/status/2127580638526251379"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"東京国立博物館",
+"太田記念美術館",
+"アーティゾン美術館"
+],
+"q": "女神像があるのはどこですか？",
+"why": "1文目に The Artizon Museum has a statue... とあります。"
+},
+{
+"a": 0,
+"choices": [
+"冠",
+"翼",
+"柱"
+],
+"q": "crown の意味は？",
+"why": "crown は「冠」。wings は「翼」、pillar は「柱」です。"
+},
+{
+"a": 1,
+"choices": [
+"all",
+"every",
+"many"
+],
+"q": "She looks beautiful from ___ angle.（どの角度からも）",
+"why": "「どの〜からも」は every ＋ 単数名詞（every angle）です。"
+}
+],
+"summary": "アーティゾン美術館にある「勝利の女神」の彫像を見た投稿者の感想です。画像には、白い翼のある女神像が柱の前に座り、手に冠を持つ姿が写っています。投稿者は、どの角度から見ても美しい、どの勝者に微笑むのだろう、と書いています。",
+"talk": {
+"hint": "I like statues because ___.",
+"ja": "彫刻は好きですか？ それはなぜですか？",
+"q": "Do you like statues? Why?"
+},
+"title": "アーティゾン美術館の『勝利の女神』像に見とれる",
+"toeic": [
+{
+"a": 2,
+"cat": "動詞の形",
+"ch": [
+"looking",
+"to look",
+"looks",
+"look"
+],
+"chx": [
+"(A) looking＝-ing 形。これだけでは文の動詞にならない ✕",
+"(B) to look＝to＋動詞。これだけでは文の動詞にならない ✕",
+"(C) looks＝現在形・3人称単数。the statue（1つ）に合い、looks beautiful で「美しく見える」 ◯",
+"(D) look＝現在形の原形。the statue は1つなので s が必要 ✕"
+],
+"ja": "投稿者は、この像はどの角度から見ても美しく見えると言っています。",
+"lv": 2,
+"q": "The poster says the statue ------- beautiful from every angle.",
+"steps": "① 空欄の前は the statue（主語）、後ろは beautiful（形容詞）。② 空欄には「〜に見える」の動詞が入る。③ 主語 the statue は1つなので s のつく looks。look は複数用、looking・to look では文の動詞にならない。",
+"struct": "主語 The poster（投稿者は）／ 動詞 says（言う）／ 名詞のかたまり the statue looks beautiful from every angle（像はどの角度から見ても美しく見える）",
+"tip": "主語が1つ（he・she・it・the statue）なら、現在形の動詞に s",
+"why": "says のあとの the statue looks beautiful は「像が美しく見える」という文です。the statue は1つなので、動詞は3人称単数の looks にします。look は複数用、looking と to look だけでは動詞として文が成り立ちません。",
+"words": [
+{
+"m": "その",
+"r": "冠詞",
+"w": "The"
+},
+{
+"m": "投稿者",
+"r": "名詞（主語。ポストを書いた人）",
+"w": "poster"
+},
+{
+"m": "言う",
+"r": "動詞（現在形・3人称単数）",
+"w": "says"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "像",
+"r": "名詞（後半の主語・単数）",
+"w": "statue"
+},
+{
+"ans": 1,
+"m": "〜に見える",
+"r": "動詞（現在形・3人称単数）（← 空欄・正解）",
+"w": "looks"
+},
+{
+"m": "美しい",
+"r": "形容詞（look のあとで様子を言う）",
+"w": "beautiful"
+},
+{
+"m": "〜から",
+"r": "前置詞",
+"w": "from"
+},
+{
+"m": "どの〜も",
+"r": "形容詞（あとは単数名詞）",
+"w": "every"
+},
+{
+"m": "角度",
+"r": "名詞",
+"w": "angle"
+}
+]
+}
+],
+"words": [
+{
+"ja": "女神",
+"note": "ポストの「女神」は goddess。男の神は god。",
+"w": "goddess"
+},
+{
+"ja": "角度",
+"note": "ポストの「どの角度から」は from every angle。",
+"w": "angle"
+},
+{
+"ja": "冠",
+"note": "画像の女神が手に持っている「冠」は crown。",
+"w": "crown"
+},
+{
+"ja": "勝者",
+"note": "ポストの「どの勝者に」は which winner。",
+"w": "winner"
+},
+{
+"ja": "〜に微笑む・〜に運が向く",
+"note": "ポストの「微笑むのだろう」は will smile on。「運が向く」の意味でも使います。",
+"w": "smile on"
+}
+]
+},
+{
 "added": "2026-12-01T06:42",
 "addedAt": "2026-12-01T14:40",
 "cat": "manga",
@@ -4334,6 +7346,363 @@ window.LESSONS = [
 ]
 },
 {
+"added": "2026-11-30T07:30",
+"addedAt": "2026-12-02T08:01",
+"cat": "movie",
+"gloss": {
+"a": "ひとりの・ひとつの",
+"a detective named shiina who used to be a police officer": "元刑事の探偵・椎名",
+"a detective named shiina who used to be a police officer tries to learn why the girl": "元刑事の探偵・椎名は、なぜ少女が〜かを知ろうとする",
+"a freezing river": "極寒の川",
+"a high school girl": "女子高校生",
+"a police officer": "元刑事（警察官）",
+"a trusting heart": "信じる心",
+"alone": "ひとりで",
+"and": "と・そして",
+"asks": "問いかける",
+"ayase": "綾瀬",
+"be": "〜される（be）",
+"believing": "信じながら",
+"by": "〜によって",
+"by sho miyake": "三宅唱監督によって",
+"can": "〜できる",
+"dead": "亡くなって",
+"detective": "探偵",
+"died": "亡くなった",
+"directed": "監督された",
+"for": "〜を",
+"found": "見つけられた（findの過去分詞）",
+"freezing": "凍るように冷たい",
+"girl": "少女",
+"girl's": "少女の",
+"haruka": "はるか",
+"haruka ayase": "綾瀬はるか",
+"heal": "癒す・救う",
+"heart": "ハート・心",
+"high": "高い・高等の",
+"hurt": "ハート（傷）の意味の題名",
+"in": "〜に・〜の中で",
+"in a freezing river": "極寒の川で",
+"in june 2027": "2027年6月に",
+"in snowy yamagata": "雪の山形で",
+"in snowy yamagata a high school girl is found": "雪の山形で女子高校生が発見される",
+"in the girl's last smile": "少女の最後の笑顔を",
+"is": "〜です・〜される",
+"is found": "発見される",
+"it": "それ（この映画）",
+"it stars haruka ayase": "綾瀬はるかが主演する",
+"it stars haruka ayase and is": "綾瀬はるかが主演で、〜される",
+"june": "6月",
+"june 2027": "2027年6月",
+"last": "最後の",
+"learn": "知る",
+"miyake": "三宅",
+"movie": "映画",
+"named": "〜という名前の",
+"officer": "官・係員",
+"police": "警察",
+"police officer": "警察官（刑事）",
+"released": "公開された",
+"river": "川",
+"school": "学校",
+"searches": "探す",
+"shiina": "椎名",
+"shiina searches for the truth": "椎名は真相を追う",
+"shiina searches for the truth alone": "椎名はひとり真相を追う",
+"sho": "唱（名）",
+"sho miyake": "三宅唱",
+"smile": "笑顔",
+"snowy": "雪の降る",
+"snowy yamagata": "雪の山形",
+"someone's": "誰かの",
+"someone's wounds": "誰かの傷",
+"stars": "主演する",
+"tagline": "キャッチコピー",
+"the": "その",
+"the girl": "その少女",
+"the girl's last smile": "少女の最後の笑顔",
+"the movie": "その映画",
+"the movie heart and hurt will be": "映画『ハート・アンド・ハート』は〜される",
+"the tagline": "キャッチコピー",
+"the tagline asks": "キャッチコピーは問いかける",
+"the tagline asks whether a trusting heart can": "キャッチコピーは、信じる心が〜できるかと問いかける",
+"the truth": "真相",
+"to": "〜すること・〜へ",
+"tries": "〜しようとする",
+"tries to learn": "知ろうとする",
+"trusting": "信じる",
+"truth": "真相・真実",
+"used": "以前は（used to）",
+"whether": "〜かどうか",
+"who": "〜する（人）",
+"why": "なぜ",
+"will": "〜だろう",
+"wounds": "傷",
+"yamagata": "山形"
+},
+"grad": [
+{
+"q1": "{The movie} 『ハート・アンド・ハート』は、{June 2027} に公開されます。",
+"q2": "{The movie Heart and Hurt will be} 、{June 2027} に公開。",
+"q3": "{The movie Heart and Hurt will be} 公開される {in June 2027.}"
+},
+{
+"q1": "{It} は、{Haruka Ayase} が主演で、三宅唱監督が手がけます。",
+"q2": "{It stars Haruka Ayase} で、{Sho Miyake} 監督が手がけます。",
+"q3": "{It stars Haruka Ayase and is} 手がけられる {by Sho Miyake.}"
+},
+{
+"q1": "{snowy Yamagata} で、女子高校生が極寒の {river} で遺体となって発見されます。",
+"q2": "{In snowy Yamagata}、{a high school girl} が {a freezing river} で遺体となって {is found}。",
+"q3": "{In snowy Yamagata, a high school girl is found} 遺体で {in a freezing river.}"
+},
+{
+"q1": "元 {a police officer} の {detective} 椎名は、{the girl} がなぜ亡くなったのかを知ろうとします。",
+"q2": "{A detective named Shiina, who used to be a police officer}、{tries to learn} なぜ {the girl} が亡くなったのか。",
+"q3": "{A detective named Shiina, who used to be a police officer, tries to learn why the girl} 亡くなった。"
+},
+{
+"q1": "{Shiina} は、少女の最後の {smile} を信じて、ひとり {the truth} を追います。",
+"q2": "{Shiina searches for the truth} ひとりで、{the girl's last smile} を信じて。",
+"q3": "{Shiina searches for the truth alone,} 信じながら {in the girl's last smile.}"
+},
+{
+"q1": "{The tagline} は、「信じる {heart} は誰かの傷を救うのか」と問いかけます。",
+"q2": "{The tagline asks} 、{a trusting heart} が {someone's wounds} を癒せるのか。",
+"q3": "{The tagline asks whether a trusting heart can} 癒す {someone's wounds.}"
+}
+],
+"grammar": {
+"body": "文のあとに「動詞のing形」を足すと、「〜しながら」「〜して」と、もうひとつの動きを同時にそえられます。主語は前の文と同じです。",
+"ex": [
+{
+"en": "She walked home, listening to music.",
+"ja": "彼女は音楽を聞きながら歩いて帰りました。"
+},
+{
+"en": "He waited for the bus, reading a book.",
+"ja": "彼は本を読みながらバスを待ちました。"
+}
+],
+"title": "分詞構文 〜ing「〜しながら・〜して」"
+},
+"id": "20261130-heart-and-hurt-movie",
+"level": 3,
+"lines": [
+{
+"en": "The movie Heart and Hurt will be released in June 2027.",
+"ja": "映画『ハート・アンド・ハート』は、2027年6月に公開されます。",
+"mix": "{movie}『ハート・アンド・ハート』は、2027年の {June} に公開されます。"
+},
+{
+"en": "It stars Haruka Ayase and is directed by Sho Miyake.",
+"ja": "主演は綾瀬はるかさんで、三宅唱監督が手がけます。",
+"mix": "{Haruka Ayase} が主演で、三宅唱監督が手がけます。"
+},
+{
+"en": "In snowy Yamagata, a high school girl is found dead in a freezing river.",
+"ja": "雪の山形で、女子高校生が極寒の川で遺体となって発見されます。",
+"mix": "雪の {Yamagata} で、女子高校生が極寒の {river} で遺体となって発見されます。"
+},
+{
+"en": "A detective named Shiina, who used to be a police officer, tries to learn why the girl died.",
+"ja": "椎名という探偵は、元刑事で、少女がなぜ亡くなったのかを知ろうとします。",
+"mix": "元 {police officer} の {detective} 椎名は、少女がなぜ亡くなったのかを知ろうとします。"
+},
+{
+"en": "Shiina searches for the truth alone, believing in the girl's last smile.",
+"ja": "椎名は、少女の最後の笑顔を信じて、ひとり真相を追います。",
+"mix": "椎名は、少女の最後の {smile} を信じて、ひとり {truth} を追います。"
+},
+{
+"en": "The tagline asks whether a trusting heart can heal someone's wounds.",
+"ja": "キャッチコピーは「信じる心は、誰かの傷を救うのか」と問いかけます。",
+"mix": "{tagline} は、「信じる {heart} は誰かの傷を救うのか」と問いかけます。"
+}
+],
+"post": {
+"account": "toho_movie",
+"date": "2026-11-30",
+"likes": 2356,
+"name": "東宝映画情報【公式】",
+"url": "https://x.com/toho_movie/status/2127168255282626879"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"警察官",
+"高校の先生",
+"川の船頭"
+],
+"q": "椎名は、以前は何をしていましたか？",
+"why": "4文目に who used to be a police officer（以前は警察官だった）とあります。"
+},
+{
+"a": 2,
+"choices": [
+"迷子で見つかる",
+"病気で見つかる",
+"亡くなっているのが見つかる"
+],
+"q": "found dead の意味は？",
+"why": "dead は「死んでいる」。is found dead で「遺体で発見される」です。"
+},
+{
+"a": 1,
+"choices": [
+"listen",
+"listening",
+"listened"
+],
+"q": "She ate lunch, ___ to music.（音楽を聞きながら昼食を食べた）",
+"why": "「〜しながら」はing形を後ろにそえます。"
+}
+],
+"summary": "東宝の公式ポストが、綾瀬はるかさん主演・三宅唱監督の映画『ハート・アンド・ハート HEART AND HURT』の2027年6月公開を伝えました。雪の山形で女子高校生が遺体で見つかり、元刑事の探偵・椎名が真相を追う物語です。",
+"talk": {
+"hint": "I like ___ movies.",
+"ja": "ミステリー映画は好きですか？",
+"q": "Do you like mystery movies?"
+},
+"title": "映画『ハート・アンド・ハート』2027年6月公開、綾瀬はるか主演",
+"toeic": [
+{
+"a": 2,
+"cat": "関係詞",
+"ch": [
+"whose",
+"which",
+"who",
+"whom"
+],
+"chx": [
+"(A) whose＝「〜の」。後ろに名詞が来る形なので ✕",
+"(B) which＝物・動物用。人（detective）には使わないので ✕",
+"(C) who＝人を説明する関係代名詞（主格）。後ろの動詞 used につながる ◯",
+"(D) whom＝人の目的格。後ろに「主語＋動詞」が来る形なので ✕"
+],
+"ja": "椎名という探偵は、元刑事で、少女がなぜ亡くなったのかを知ろうとします。",
+"lv": 2,
+"q": "A detective named Shiina, ------- used to be a police officer, tries to learn why the girl died.",
+"steps": "① 空欄の前は A detective named Shiina（人）、後ろは used to be…（動詞から始まる）。② 人について説明し、説明の中で主語になる関係代名詞が必要。③ 人なら who（which は物）。④ whose は後ろに名詞、whom は後ろに主語＋動詞が来るので合わない。",
+"struct": "主語 A detective named Shiina（椎名という探偵は）／ 説明 who used to be a police officer（元刑事の）／ 動詞 tries to learn（知ろうとする）／ why the girl died（少女がなぜ亡くなったのか）",
+"tip": "人＋（主語の役）＋動詞 → who",
+"why": "空欄の前は人（detective, Shiina）で、空欄の後ろにすぐ動詞 used があります。人を説明して主語の役目もする関係代名詞は who です。which は人には使わず、whose の後ろには名詞が、whom の後ろには主語が来ます。",
+"words": [
+{
+"m": "ひとりの",
+"r": "冠詞",
+"w": "A"
+},
+{
+"m": "探偵",
+"r": "名詞（主語の中心）",
+"w": "detective"
+},
+{
+"m": "〜という名前の",
+"r": "過去分詞（detective を説明）",
+"w": "named"
+},
+{
+"m": "椎名",
+"r": "人の名前",
+"w": "Shiina"
+},
+{
+"ans": 1,
+"m": "〜する（人）",
+"r": "関係代名詞（主格・人）（← 空欄・正解）",
+"w": "who"
+},
+{
+"m": "以前は〜だった",
+"r": "助動詞のような言い方（used to be）",
+"w": "used to"
+},
+{
+"m": "〜である",
+"r": "動詞の原形",
+"w": "be"
+},
+{
+"m": "ひとりの",
+"r": "冠詞",
+"w": "a"
+},
+{
+"m": "警察官",
+"r": "名詞",
+"w": "police officer"
+},
+{
+"m": "〜しようとする",
+"r": "動詞（三単現）",
+"w": "tries"
+},
+{
+"m": "〜すること",
+"r": "to不定詞",
+"w": "to"
+},
+{
+"m": "知る",
+"r": "動詞の原形",
+"w": "learn"
+},
+{
+"m": "なぜ",
+"r": "疑問詞（名詞のかたまりを作る）",
+"w": "why"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "少女",
+"r": "名詞",
+"w": "girl"
+},
+{
+"m": "亡くなった",
+"r": "動詞（過去）",
+"w": "died"
+}
+]
+}
+],
+"words": [
+{
+"ja": "公開された（release の過去分詞）",
+"note": "ポストの「公開決定」は will be released。「決定」にあたる語は英語では入れないのがふつうです。",
+"w": "released"
+},
+{
+"ja": "死んでいる・亡くなって",
+"note": "ポストの「遺体となって発見される」は is found dead。dead は形容詞です。",
+"w": "dead"
+},
+{
+"ja": "探偵・刑事",
+"note": "ポストの「探偵」。警察の「刑事」にも使います。",
+"w": "detective"
+},
+{
+"ja": "真相・真実",
+"note": "ポストの「真相を追う」は search for the truth のように言います。",
+"w": "truth"
+},
+{
+"ja": "キャッチコピー",
+"note": "ポストの「信じる心は…救うのか」のような宣伝の決め文句。「キャッチコピー」は和製英語で、英語では tagline。",
+"w": "tagline"
+}
+]
+},
+{
 "added": "2026-11-30T00:05",
 "addedAt": "2026-11-30T08:04",
 "cat": "anime",
@@ -8655,6 +12024,215 @@ window.LESSONS = [
 "ja": "講演・講義",
 "note": "ポストの「講演」は lecture。",
 "w": "lecture"
+}
+]
+},
+{
+"added": "2026-11-29T08:00",
+"addedAt": "2026-12-02T08:01",
+"cat": "movie",
+"gloss": {
+"10 00": "10時",
+"advance": "前もっての",
+"advance tickets": "前売券",
+"are": "〜です・〜ある（be）",
+"at": "〜に（時刻の前）",
+"at 10 00": "10時に",
+"back": "戻って・また",
+"back devilish entertainment": "悪魔的エンターテイメントを迎える",
+"december": "12月",
+"december 4": "12月4日",
+"devilish": "悪魔的な",
+"devilish entertainment": "悪魔的エンターテイメント",
+"entertainment": "エンターテイメント",
+"fujiwara": "藤原（姓）",
+"go": "行く（go on saleで発売される）",
+"in": "〜に・〜で",
+"in the movie": "この映画に",
+"january": "1月",
+"january 29": "1月29日",
+"kaiji": "カイジ",
+"kaiji movie": "カイジの映画",
+"left": "残っている（leaveの過去分詞）",
+"months": "月（複数）・〜か月",
+"movie": "映画",
+"mubichike": "ムビチケ",
+"mubichike advance tickets": "ムビチケ前売券",
+"mubichike advance tickets will": "ムビチケ前売券は〜する予定",
+"new": "新しい",
+"on": "〜に（日付の前）",
+"on december 4": "12月4日に",
+"on january 29 2027": "2027年1月29日に",
+"only": "〜だけ",
+"only two months": "あと2か月だけ",
+"only two months are": "2か月だけ残っている",
+"opens": "公開される（openの三単現）",
+"sale": "販売",
+"sales": "発売・販売",
+"stars": "主演する（starの三単現）",
+"start": "始まる",
+"tagline": "キャッチコピー",
+"tatsuya": "竜也（名）",
+"tatsuya fujiwara": "藤原竜也",
+"the": "その",
+"the movie": "この映画",
+"the new kaiji movie": "新作映画『カイジ』",
+"the tagline": "そのキャッチコピー",
+"then": "そのとき・それ",
+"tickets": "チケット（複数）",
+"two": "2つの",
+"two months": "2か月",
+"until": "〜まで",
+"until then": "それまで",
+"welcomes": "迎える（welcomeの三単現）",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "新作 {Kaiji movie} は、2027年1月29日に公開されます。",
+"q2": "{The new Kaiji movie} は、2027年 {January 29} に公開されます。",
+"q3": "{The new Kaiji movie} 公開される {on January 29, 2027.}"
+},
+{
+"q1": "それまで、あと {two months} です。",
+"q2": "{Only two months} だけ、{then} まで残っています。",
+"q3": "{Only two months are} 残り {until then.}"
+},
+{
+"q1": "{Tatsuya Fujiwara} さんが、この映画に主演します。",
+"q2": "{Tatsuya Fujiwara} さんが、{the movie} に主演します。",
+"q3": "{Tatsuya Fujiwara} 主演 {in the movie.}"
+},
+{
+"q1": "{Mubichike advance tickets} は、12月4日に発売されます。",
+"q2": "{Mubichike advance tickets} は、{December 4} に発売されます。",
+"q3": "{Mubichike advance tickets will} 発売される {on December 4.}"
+},
+{
+"q1": "{Sales} は、10時にスタートします。",
+"q2": "{Sales} は、{10:00} にスタートします。",
+"q3": "{Sales} スタート {at 10:00.}"
+},
+{
+"q1": "{tagline} は「おかえり、悪魔的 {entertainment}」です。",
+"q2": "{The tagline} は「おかえり、{devilish entertainment}」です。",
+"q3": "{The tagline} 迎える {back devilish entertainment.}"
+}
+],
+"grammar": {
+"body": "「おかえり」と迎えるときは welcome ～ back と言います。「だれかを迎える」は welcome ＋ 人（もの）で、back を足すと「戻ってきたものを迎える」になります。あいさつの Welcome back! もそのかたちです。",
+"ex": [
+{
+"en": "Welcome back, Kaiji!",
+"ja": "おかえり、カイジ！"
+},
+{
+"en": "We welcome our friend back.",
+"ja": "私たちは友だちをおかえりと迎えます。"
+}
+],
+"title": "welcome ～ back「〜をおかえりと迎える」"
+},
+"id": "20261129-kaiji-movie-tickets",
+"level": 1,
+"lines": [
+{
+"en": "The new Kaiji movie opens on January 29, 2027.",
+"ja": "新作映画『カイジ』は、2027年1月29日に公開されます。",
+"mix": "新作 {movie}『カイジ』は、2027年1月29日に公開されます。"
+},
+{
+"en": "Only two months are left until then.",
+"ja": "それまで、あと2か月です。",
+"mix": "それまで、あと2 {months} です。"
+},
+{
+"en": "Tatsuya Fujiwara stars in the movie.",
+"ja": "藤原竜也さんが、この映画に主演します。",
+"mix": "{Tatsuya Fujiwara} さんが、この映画に主演します。"
+},
+{
+"en": "Mubichike advance tickets will go on sale on December 4.",
+"ja": "ムビチケ前売券は、12月4日に発売されます。",
+"mix": "ムビチケ {advance tickets} は、12月4日に発売されます。"
+},
+{
+"en": "Sales start at 10:00.",
+"ja": "発売は、10時にスタートします。",
+"mix": "{Sales} は、10時にスタートします。"
+},
+{
+"en": "The tagline welcomes back devilish entertainment.",
+"ja": "キャッチコピーは「おかえり、悪魔的エンターテイメント」です。",
+"mix": "{tagline} は「おかえり、悪魔的エンターテイメント」です。"
+}
+],
+"post": {
+"account": "toho_movie",
+"date": "2026-11-29",
+"likes": 1888,
+"name": "東宝映画情報【公式】",
+"url": "https://x.com/toho_movie/status/2126813396674699700"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"1月29日",
+"12月4日",
+"4月16日"
+],
+"q": "ムビチケ前売券が発売されるのは、いつですか？",
+"why": "4文目に will go on sale on December 4 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"題名",
+"出演者",
+"キャッチコピー"
+],
+"q": "tagline の意味は？",
+"why": "tagline は映画などの短い宣伝の言葉（キャッチコピー）です。"
+},
+{
+"a": 0,
+"choices": [
+"Welcome",
+"Welcoming",
+"Welcomed"
+],
+"q": "___ back, Kaiji!（おかえり、カイジ！）",
+"why": "「おかえり」のあいさつは Welcome back! です。"
+}
+],
+"summary": "藤原竜也さん主演の映画『カイジ 人生リベンジゲーム』は、2027年1月29日公開です。公開まであと2か月で、ムビチケ前売券は12月4日の10時に発売されます。",
+"talk": {
+"hint": "I am looking forward to ___.",
+"ja": "どの映画を楽しみにしていますか？",
+"q": "What movie are you looking forward to?"
+},
+"title": "映画『カイジ』公開まであと2か月、ムビチケは12月4日発売",
+"words": [
+{
+"ja": "（映画が）公開される",
+"note": "ポストの「公開」。映画は open（公開される）のほか、will be released とも言います。",
+"w": "open"
+},
+{
+"ja": "前売券",
+"note": "ポストの「ムビチケ前売券」は Mubichike advance tickets。ticket は複数形で使うことが多いです。",
+"w": "advance ticket"
+},
+{
+"ja": "キャッチコピー",
+"note": "ポストの「キャッチコピー」は英語では tagline と言います。",
+"w": "tagline"
+},
+{
+"ja": "悪魔的な・悪魔のような",
+"note": "ポストの「悪魔的」を devilish で表しました。",
+"w": "devilish"
 }
 ]
 },
