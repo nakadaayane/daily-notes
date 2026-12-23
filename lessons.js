@@ -1,5 +1,418 @@
 window.LESSONS = [
 {
+"added": "2026-12-23T12:00",
+"addedAt": "2026-12-23T14:52",
+"cat": "art",
+"gloss": {
+"a": "ひとつの",
+"a tail bone": "尾の骨",
+"a tail bone came": "尾の骨が（外れた）",
+"also": "〜も",
+"are": "〜です（複数）",
+"bone": "骨",
+"came": "来た（comeの過去形）",
+"carefully": "丁寧に",
+"did": "した（doの過去形）",
+"dinosaur": "恐竜",
+"doing": "している（doのing形）",
+"expo": "博覧会・展覧会",
+"fixing": "直している（fixのing形）",
+"for": "〜のための",
+"for the dinosaur expo 2027": "恐竜博2027のために",
+"getting": "〜になる（getting ready で準備中）",
+"glue": "接着剤",
+"he": "彼は",
+"he is carefully": "彼は丁寧に〜している",
+"is": "〜です",
+"it": "それを",
+"it with glue": "それを接着剤で",
+"of": "〜の",
+"off": "離れて",
+"pictures": "写真（pictureの複数形）",
+"pictures of the specimens": "標本の写真",
+"ready": "準備ができた",
+"repair": "修復",
+"repair work": "修復作業",
+"some": "いくつかの・一部の",
+"some repair work": "一部の修復作業",
+"specimens": "標本（specimenの複数形）",
+"staff": "スタッフ",
+"supervisor": "監修者",
+"tail": "尾",
+"tail bone": "尾の骨",
+"taking": "撮っている（takeのing形）",
+"the": "その",
+"the dinosaur expo 2027": "恐竜博2027",
+"the expo": "本展",
+"the specimens": "標本",
+"the staff": "スタッフ",
+"the staff are": "スタッフは〜しています",
+"the supervisor of the expo": "本展の監修者",
+"the supervisor of the expo is": "本展の監修者が〜している",
+"the work": "作業",
+"they": "彼ら",
+"they also": "彼らは〜も",
+"they are": "彼らは〜しています",
+"with": "〜を使って",
+"with glue": "接着剤で",
+"work": "作業"
+},
+"grad": [
+{
+"q1": "{The staff} が恐竜博2027の準備をしています。",
+"q2": "{The staff} が {the Dinosaur Expo 2027} の準備をしています。",
+"q3": "{The staff are} 準備 {for the Dinosaur Expo 2027.}"
+},
+{
+"q1": "{the specimens} の写真を撮っているところです。",
+"q2": "{pictures of the specimens} を撮っているところです。",
+"q3": "{They are} 撮っている {pictures of the specimens.}"
+},
+{
+"q1": "{some repair work} も行いました。",
+"q2": "{They also} {some repair work} を行いました。",
+"q3": "{They also} 行いました {some repair work.}"
+},
+{
+"q1": "作業をしているのは、{the expo} の {supervisor} の對比地孝亘さんです。",
+"q2": "{The supervisor of the expo} が {the work} をしています。",
+"q3": "{The supervisor of the expo is} している {the work.}"
+},
+{
+"q1": "{tail bone} が外れていました。",
+"q2": "{A tail bone} が外れていました。",
+"q3": "{A tail bone came} 外れた。"
+},
+{
+"q1": "{He} は {glue} で丁寧に直しています。",
+"q2": "{He is carefully} 直しています {with glue}。",
+"q3": "{He is carefully} 直して {it with glue.}"
+}
+],
+"grammar": {
+"body": "いまやっていることは、be動詞（am / is / are）のあとに動詞の -ing 形を置いて言います。",
+"ex": [
+{
+"en": "She is reading a book.",
+"ja": "彼女は本を読んでいます。"
+},
+{
+"en": "They are playing soccer.",
+"ja": "彼らはサッカーをしています。"
+}
+],
+"title": "現在進行形「〜しているところ」（is / are ＋ -ing）"
+},
+"id": "20261223-art-dinoexpo-repair",
+"level": 1,
+"lines": [
+{
+"en": "The staff are getting ready for the Dinosaur Expo 2027.",
+"ja": "スタッフが恐竜博2027の準備をしています。",
+"mix": "{staff} が恐竜博2027の準備をしています。"
+},
+{
+"en": "They are taking pictures of the specimens.",
+"ja": "標本の写真を撮っているところです。",
+"mix": "{specimens} の写真を撮っているところです。"
+},
+{
+"en": "They also did some repair work.",
+"ja": "一部の修復作業も行いました。",
+"mix": "一部の {repair work} も行いました。"
+},
+{
+"en": "The supervisor of the expo is doing the work.",
+"ja": "作業をしているのは、本展の監修者の對比地孝亘さんです。",
+"mix": "作業をしているのは、本展の {supervisor} の對比地孝亘さんです。"
+},
+{
+"en": "A tail bone came off.",
+"ja": "尾の骨が外れていました。",
+"mix": "尾の {bone} が外れていました。"
+},
+{
+"en": "He is carefully fixing it with glue.",
+"ja": "彼は接着剤で丁寧に直しています。",
+"mix": "彼は {glue} で丁寧に直しています。"
+}
+],
+"post": {
+"account": "dinoexpo2027",
+"date": "2026-12-23",
+"likes": 445,
+"name": "特別展「恐竜博2027」",
+"url": "https://x.com/dinoexpo2027/status/2135571116907241640"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"来場者",
+"画家",
+"本展の監修者"
+],
+"q": "作業をしているのはどんな人ですか？",
+"why": "4文目に The supervisor of the expo is doing the work. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"接着剤・のり",
+"はさみ",
+"ブラシ"
+],
+"q": "glue の意味は？",
+"why": "glue は物をくっつけるものです。"
+},
+{
+"a": 1,
+"choices": [
+"are",
+"is",
+"am"
+],
+"q": "He ___ fixing it with glue.",
+"why": "He のときは is ＋ -ing を使います。"
+}
+],
+"summary": "特別展「恐竜博2027」（国立科学博物館・上野公園）の準備のようすです。標本の撮影中に一部の修復作業も行われ、本展監修者の對比地孝亘さんが、外れていた尾の骨を接着剤で丁寧に直しています。",
+"talk": {
+"hint": "I like ___ the best because ___.",
+"ja": "どの恐竜がいちばん好きですか？",
+"q": "Which dinosaur do you like the best?"
+},
+"title": "恐竜博2027の準備中、標本の尾の骨を修復する監修者",
+"words": [
+{
+"ja": "標本",
+"note": "ポストの「標本」は specimen。",
+"w": "specimen"
+},
+{
+"ja": "修復・直す",
+"note": "ポストの「修復作業」は repair work。",
+"w": "repair"
+},
+{
+"ja": "監修者",
+"note": "ポストの「本展監修者」は the supervisor of the expo。",
+"w": "supervisor"
+},
+{
+"ja": "接着剤・のり",
+"note": "ポストの「接着剤」。",
+"w": "glue"
+},
+{
+"ja": "丁寧に・注意深く",
+"note": "ポストの「丁寧に直しています」の「丁寧に」。",
+"w": "carefully"
+}
+]
+},
+{
+"added": "2026-12-23T12:00",
+"addedAt": "2026-12-23T14:52",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a new movie": "新しい映画",
+"a special way": "特別な形",
+"also": "〜も",
+"an": "ひとつの",
+"anime": "アニメ",
+"appear": "登場する",
+"are": "〜です",
+"beijing": "北京",
+"characters": "キャラクターたち",
+"dailiren": "代理人（作品名の一部）",
+"directs": "演出する（directの三単現）",
+"fei": "フェ（作品名の一部）",
+"from": "〜の（作品の）",
+"haoling": "ハオリン（人名）",
+"in": "〜に",
+"in a new movie": "新しい映画に",
+"is": "〜です",
+"it": "それは",
+"it in a special way": "それを特別な形で",
+"it is": "それは〜です",
+"it is an omnibus": "それはオムニバス（映画）です",
+"li": "リ（人名）",
+"li haoling of shiguang dailiren": "「時光代理人」のリ・ハオリン",
+"luo": "羅（作品名の一部）",
+"movie": "映画",
+"new": "新しい",
+"new movie": "新しい映画",
+"of": "〜の",
+"olympics": "五輪（オリンピック）",
+"omnibus": "オムニバス",
+"popular": "人気のある",
+"popular anime": "人気アニメ",
+"ren": "レン（作品名の一部）",
+"shiguang": "時光（作品名の一部）",
+"shiguang dailiren": "時光代理人",
+"special": "特別な",
+"stars": "主役たち",
+"the": "その",
+"the popular anime fei ren zai": "人気アニメ「フェ～レンザイ」",
+"the popular anime fei ren zai will also": "人気アニメ「フェ～レンザイ」も〜する",
+"the stars are characters": "主役はキャラクターたち",
+"the stars are characters from the beijing": "主役は北京の〜のキャラクターたち",
+"way": "やり方・形",
+"will": "〜するだろう",
+"winter": "冬季の",
+"xiaohei": "シャオヘイ",
+"xiaohei from luo xiaohei zhanji": "『羅小黒戦記』のシャオヘイ",
+"xiaohei from luo xiaohei zhanji will": "『羅小黒戦記』のシャオヘイが〜する",
+"zai": "ザイ（作品名の一部）",
+"zhanji": "戦記（作品名の一部）"
+},
+"grad": [
+{
+"q1": "『羅小黒戦記』の {Xiaohei} が、{new movie} に登場します。",
+"q2": "{Xiaohei from Luo Xiaohei Zhanji} が、{a new movie} に登場します。",
+"q3": "{Xiaohei from Luo Xiaohei Zhanji will} 登場する {in a new movie.}"
+},
+{
+"q1": "{omnibus} 映画です。",
+"q2": "{It is} {omnibus} 映画。",
+"q3": "{It is an omnibus} 映画。"
+},
+{
+"q1": "{stars} は、北京冬季 {Olympics} の {characters} です。",
+"q2": "{The stars are characters} 、{Beijing} 冬季 {Olympics} の。",
+"q3": "{The stars are characters from the Beijing} 冬季 {Olympics.}"
+},
+{
+"q1": "「{Shiguang Dailiren}」のリ・ハオリンが、特別な {way} で演出します。",
+"q2": "{Li Haoling of Shiguang Dailiren} が、{a special way} で演出します。",
+"q3": "{Li Haoling of Shiguang Dailiren} 演出する {it in a special way.}"
+},
+{
+"q1": "{popular anime} 「フェ～レンザイ」も登場します。",
+"q2": "{The popular anime Fei Ren Zai} も登場します。",
+"q3": "{The popular anime Fei Ren Zai will also} 登場する。"
+}
+],
+"grammar": {
+"body": "人の名前のあとに of ＋ 作品名を置くと、「その作品の〜さん」という意味になります。ポストの「「時光代理人」のリ・ハオリン」は Li Haoling of Shiguang Dailiren と言えます。",
+"ex": [
+{
+"en": "The director of this movie is famous.",
+"ja": "この映画の監督は有名です。"
+},
+{
+"en": "She is a fan of this anime.",
+"ja": "彼女はこのアニメのファンです。"
+}
+],
+"title": "名前 ＋ of ＋ 作品名「〜の」"
+},
+"id": "20261223-lxh-beijing-olympic-omnibus",
+"level": 2,
+"lines": [
+{
+"en": "Xiaohei from Luo Xiaohei Zhanji will appear in a new movie.",
+"ja": "『羅小黒戦記』のシャオヘイが、新しい映画に登場します。",
+"mix": "『羅小黒戦記』のシャオヘイが、新しい {movie} に登場します。"
+},
+{
+"en": "It is an omnibus movie.",
+"ja": "オムニバス映画です。",
+"mix": "{omnibus} 映画です。"
+},
+{
+"en": "The stars are characters from the Beijing Winter Olympics.",
+"ja": "主役は、北京冬季五輪のキャラクターたちです。",
+"mix": "{stars} は、北京冬季五輪のキャラクターたちです。"
+},
+{
+"en": "Li Haoling of Shiguang Dailiren directs it in a special way.",
+"ja": "「時光代理人」のリ・ハオリンが、特別な形で演出します。",
+"mix": "「時光代理人」のリ・ハオリンが、特別な {way} で演出します。"
+},
+{
+"en": "The popular anime Fei Ren Zai will also appear.",
+"ja": "人気アニメ「フェ～レンザイ」も登場します。",
+"mix": "人気 {anime} 「フェ～レンザイ」も登場します。"
+}
+],
+"post": {
+"account": "oricon_anime_",
+"date": "2026-12-23",
+"likes": 3798,
+"name": "オリコンニュース【アニメ】",
+"url": "https://x.com/oricon_anime_/status/2135571094375367161"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"オムニバス映画",
+"ドキュメンタリー",
+"実写映画"
+],
+"q": "この映画は、どんな種類の映画ですか？",
+"why": "2文目に It is an omnibus movie. とあります。"
+},
+{
+"a": 2,
+"choices": [
+"消える",
+"終わる",
+"登場する"
+],
+"q": "will appear の appear の意味は？",
+"why": "appear は「現れる・登場する」です。"
+},
+{
+"a": 1,
+"choices": [
+"appears",
+"appear",
+"appearing"
+],
+"q": "Xiaohei will ___ in a new movie.（登場します）",
+"why": "will のあとは動詞の原形（appear）です。"
+}
+],
+"summary": "『羅小黒戦記』のシャオヘイたちが、北京冬季五輪のキャラクターが主役のオムニバス映画に登場します。「時光代理人」のリ・ハオリンが特別に演出し、人気アニメ「フェ～レンザイ」も登場するそうです。添付の画像には、雪の中から顔を出す黒い猫のキャラクターが写っています。",
+"talk": {
+"hint": "Yes, I do because ___. / No, because ___.",
+"ja": "この映画を見たいですか？ それはなぜですか？",
+"q": "Do you want to see this movie? Why?"
+},
+"title": "『羅小黒戦記』のシャオヘイ、五輪キャラ映画に登場",
+"words": [
+{
+"ja": "オムニバス（短い話を集めた作品）",
+"note": "ポストの「オムニバス映画」は omnibus movie。",
+"w": "omnibus"
+},
+{
+"ja": "登場する・現れる",
+"note": "ポストの「登場」は appear。will appear ＝ 登場します。",
+"w": "appear"
+},
+{
+"ja": "キャラクター",
+"note": "ポストの「五輪キャラ」の「キャラ」は character。",
+"w": "character"
+},
+{
+"ja": "演出する・監督する",
+"note": "ポストの「特別に演出」は direct ... in a special way と言いました。",
+"w": "direct"
+},
+{
+"ja": "人気のある",
+"note": "ポストの「人気アニメ」は popular anime。",
+"w": "popular"
+}
+]
+},
+{
 "added": "2026-12-23T00:01",
 "addedAt": "2026-12-23T08:06",
 "cat": "manga",
@@ -198,6 +611,184 @@ window.LESSONS = [
 "ja": "くじびき・抽選",
 "note": "ポストの「くじびき」。not a lottery ＝ くじびきではない。",
 "w": "lottery"
+}
+]
+},
+{
+"added": "2026-12-22T23:11",
+"addedAt": "2026-12-23T14:52",
+"cat": "movie",
+"gloss": {
+"2d": "2次元の",
+"a": "ひとつの",
+"achievement": "快挙・成果",
+"actor": "俳優",
+"and": "そして",
+"big": "大きな",
+"character": "キャラクター",
+"fans": "ファン",
+"happy": "幸せな",
+"has": "〜している（haveの三単現）",
+"he": "彼は",
+"he is a real actor and he is 51": "彼は実在の俳優で、51（歳）だ",
+"he is a real actor and he is 51 years": "彼は実在の俳優で、51年（歳）生きている",
+"he is not": "彼は〜ではない",
+"he is not a": "彼は〜ではない",
+"in": "〜で・〜の中で",
+"is": "〜だ",
+"it": "それは",
+"japan": "日本",
+"made": "〜にした（makeの過去分詞）",
+"not": "〜ない",
+"old": "歳の",
+"one": "1つの",
+"one year": "1年",
+"pascal": "パスカル（人名）",
+"pedro": "ペドロ（人名）",
+"pedro pascal has made fans in japan": "ペドロ・パスカルは日本のファンを〜にしてきた",
+"real": "実在の",
+"real actor": "実在の俳優",
+"the": "その",
+"the writer thinks": "書いた人は考えている",
+"the writer thinks it is a": "書いた人はそれが〜だと考えている",
+"thinks": "考える（thinkの三単現）",
+"twice": "2回",
+"twice in one year": "1年で2回",
+"writer": "書いた人",
+"year": "年",
+"years": "歳（yearの複数形）"
+},
+"grad": [
+{
+"q1": "ペドロ・パスカルは、{one year} で2回も {Japan} の {fans} を喜ばせています。",
+"q2": "{Pedro Pascal has made fans in Japan} 幸せに、{one year} で2回も。",
+"q3": "{Pedro Pascal has made fans in Japan} 幸せに {twice in one year.}"
+},
+{
+"q1": "{He} は2次元の {character} ではありません。",
+"q2": "{He is not} 2次元の {character}。",
+"q3": "{He is not a} 2次元の {character.}"
+},
+{
+"q1": "彼は {real actor} で、{51} 歳です。",
+"q2": "{He is a real actor, and he is 51} 歳。",
+"q3": "{He is a real actor, and he is 51 years} 歳。"
+},
+{
+"q1": "{writer} は、これは大きな {achievement} だと考えています。",
+"q2": "{The writer thinks} これは大きな {achievement}。",
+"q3": "{The writer thinks it is a} 大きな {achievement.}"
+}
+],
+"grammar": {
+"body": "make A B で「AをBにする」という意味になります。B にはようすを表すことば（形容詞）が入ります。ポストの「喜ばせる」は、make fans happy「ファンを幸せにする」と言えます。",
+"ex": [
+{
+"en": "The music makes me happy.",
+"ja": "その音楽は私を幸せにします。"
+},
+{
+"en": "The news made her sad.",
+"ja": "そのニュースは彼女を悲しませました。"
+}
+],
+"title": "make ＋ 人 ＋ 形容詞「人を〜にする」"
+},
+"id": "20261222-pedro-pascal-japan-fans",
+"level": 2,
+"lines": [
+{
+"en": "Pedro Pascal has made fans in Japan happy twice in one year.",
+"ja": "ペドロ・パスカルは、1年で2回も日本のファンを喜ばせています。",
+"mix": "ペドロ・パスカルは、1年で2回も日本の {fans} を喜ばせています。"
+},
+{
+"en": "He is not a 2D character.",
+"ja": "彼は2次元のキャラクターではありません。",
+"mix": "彼は2次元の {character} ではありません。"
+},
+{
+"en": "He is a real actor, and he is 51 years old.",
+"ja": "彼は実在の俳優で、51歳です。",
+"mix": "彼は実在の {actor} で、51歳です。"
+},
+{
+"en": "The writer thinks it is a big achievement.",
+"ja": "書いた人は、これは大きな快挙だと考えています。",
+"mix": "書いた人は、これは大きな {achievement} だと考えています。"
+}
+],
+"post": {
+"account": "rererulj",
+"date": "2026-12-22",
+"likes": 2484,
+"name": "rereru",
+"url": "https://x.com/rererulj/status/2135377607416070635"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"1回",
+"3回",
+"2回"
+],
+"q": "ペドロ・パスカルは、1年で何回日本のファンを喜ばせましたか？",
+"why": "1文目に twice in one year とあります。twice は「2回」です。"
+},
+{
+"a": 0,
+"choices": [
+"実在の",
+"人気の",
+"若い"
+],
+"q": "a real actor の real の意味は？",
+"why": "real は「実在の・本物の」。2次元のキャラクターと対比しています。"
+},
+{
+"a": 1,
+"choices": [
+"happily",
+"happy",
+"happiness"
+],
+"q": "Pedro Pascal made fans ___.（ファンを幸せにした）",
+"why": "make ＋ 人 ＋ 形容詞。ここは形容詞の happy を使います。"
+}
+],
+"summary": "ペドロ・パスカルが、1年で2回も日本のファンを喜ばせているのはすごい、というポストです。2次元のキャラクターではなく、51歳の実在の俳優だという点を「快挙」と書いています。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "ペドロ・パスカルの出ている映画やドラマで、好きなものはありますか？",
+"q": "Which movie or show with Pedro Pascal do you like?"
+},
+"title": "ペドロ・パスカル、1年で2回日本のファンを喜ばせる",
+"words": [
+{
+"ja": "2回",
+"note": "ポストの「2回も」は twice。1回は once、3回は three times。",
+"w": "twice"
+},
+{
+"ja": "実在の・本物の",
+"note": "ポストの「2次元でなく3次元の」実在の人を a real actor と言いました。",
+"w": "real"
+},
+{
+"ja": "2次元の",
+"note": "ポストの「2次元」は 2D（two-dimensional）。",
+"w": "2D"
+},
+{
+"ja": "俳優",
+"note": "ポストの「51歳俳優」の俳優。",
+"w": "actor"
+},
+{
+"ja": "快挙・大きな成果",
+"note": "ポストの「快挙」を a big achievement と言いました。",
+"w": "achievement"
 }
 ]
 },
@@ -696,6 +1287,252 @@ window.LESSONS = [
 "ja": "ブース（売り場）",
 "note": "ポストの「A-17b」のような、イベントのサークルの場所。",
 "w": "booth"
+}
+]
+},
+{
+"added": "2026-12-22T20:58",
+"addedAt": "2026-12-23T14:52",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a case": "ある事件",
+"a chinese-style conan": "中華風コナン",
+"about": "〜についての",
+"accepting": "受け入れること・納得すること",
+"also": "〜も",
+"an": "ひとつの",
+"an anime version of yokomizo kindaichi": "アニメ版の横溝金田一",
+"anime": "アニメ",
+"anime version": "アニメ版",
+"but": "しかし",
+"but he": "しかし彼は",
+"by": "〜で（割る数）",
+"by reiwa": "令和で（割る）",
+"case": "事件",
+"chinese-style": "中華風の",
+"chinese-style conan": "中華風コナン",
+"conan": "コナン",
+"divided": "割った（divideの過去分詞）",
+"ending": "終わり方・エンディング",
+"felt": "感じた（feelの過去形）",
+"he": "彼は",
+"he also says": "彼は〜とも言う",
+"he also says the refreshing ending is": "彼はさわやかな終わり方は〜だとも言う",
+"he said it is like inugamike plus yatsuhakamura": "彼は『犬神家』足す『八つ墓村』のようだと言った",
+"he went": "彼は行った",
+"he went to": "彼は〜しに行った",
+"hitorigoto": "ひとりごと（作品名の一部）",
+"in": "〜の中で",
+"in other words the story is not": "つまり、この話は〜ではない",
+"in other words the story is not about": "つまり、この話は〜についてではない",
+"inugamike": "犬神家（作品名）",
+"is": "〜だ",
+"it": "それは",
+"it is": "それは〜です",
+"it is about": "それは〜についての話です",
+"it was an anime version of yokomizo kindaichi": "それはアニメ版の横溝金田一だった",
+"kenshi": "玄師（人名）",
+"kenshi yonezu's": "米津玄師の",
+"kenshi yonezu's ending song": "米津玄師のエンディングの歌",
+"kindaichi": "金田一（人名）",
+"kusuriya": "薬屋（作品名の一部）",
+"like": "〜のような",
+"movie": "映画",
+"no": "の（作品名の一部）",
+"not": "〜ない",
+"of": "〜の",
+"online": "ネット上で",
+"other": "ほかの",
+"people": "人々",
+"plus": "足す（＋）",
+"refreshing": "さわやかな",
+"refreshing ending": "さわやかな終わり方",
+"reiwa": "令和",
+"said": "言った（sayの過去形）",
+"says": "言う（sayの三単現）",
+"see": "見る",
+"solving": "解決すること",
+"some": "何人かの",
+"some people online said": "ネットの人々が言った",
+"some people online said it": "ネットの人々は「それは」と言った",
+"song": "歌",
+"story": "物語・話",
+"thanks": "おかげ",
+"the": "その",
+"the case": "その事件",
+"the kusuriya no hitorigoto movie": "『薬屋のひとりごと』の映画",
+"the refreshing ending": "そのさわやかな終わり方",
+"to": "〜しに・〜へ",
+"version": "〜版",
+"was": "〜だった",
+"went": "行った（goの過去形）",
+"words": "言葉",
+"yatsuhakamura": "八つ墓村（作品名）",
+"yokomizo": "横溝（人名）",
+"yonezu's": "米津の"
+},
+"grad": [
+{
+"q1": "{He} は『薬屋のひとりごと』の {movie} を見てきました。",
+"q2": "{He went} 『薬屋のひとりごと』の {movie} を見に。",
+"q3": "{He went to} 見る {the Kusuriya no Hitorigoto movie.}"
+},
+{
+"q1": "ネットの {people} は、『{Chinese-style Conan}』と言いました。",
+"q2": "{Some people online said} {a Chinese-style Conan} という声。",
+"q3": "{Some people online said it} だった {a Chinese-style Conan.}"
+},
+{
+"q1": "しかし {he} は、{anime version} の横溝金田一のように感じました。",
+"q2": "{But he} 、{an anime version of Yokomizo Kindaichi} のように感じました。",
+"q3": "{But he} 感じた {it was an anime version of Yokomizo Kindaichi.}"
+},
+{
+"q1": "{Inugamike} と {Yatsuhakamura} を足して、{Reiwa} で割った感じだそうです。",
+"q2": "{He said it is like Inugamike plus Yatsuhakamura,} {Reiwa} で割った感じ。",
+"q3": "{He said it is like Inugamike plus Yatsuhakamura,} 割った {by Reiwa.}"
+},
+{
+"q1": "つまり、この {story} は {a case} を解決する話ではありません。",
+"q2": "{In other words, the story is not} {a case} を解決する話。",
+"q3": "{In other words, the story is not about} 解決する {a case.}"
+},
+{
+"q1": "{the case} に納得する話です。",
+"q2": "{It is} {the case} に納得する話。",
+"q3": "{It is about} 納得する {the case.}"
+},
+{
+"q1": "{refreshing ending} は、{Kenshi Yonezu's} エンディングの歌のおかげだとも言っています。",
+"q2": "{He also says} {the refreshing ending} は、{Kenshi Yonezu's ending song} のおかげ。",
+"q3": "{He also says the refreshing ending is} のおかげで {Kenshi Yonezu's ending song.}"
+}
+],
+"grammar": {
+"body": "英語では A plus B で「AたすB」、A divided by B で「AをBで割る」と言います。ポストの「足して…で割った感じ」を、そのまま英語にできます。divided は divide「割る」の過去分詞で、by のあとに割る数がきます。",
+"ex": [
+{
+"en": "Three plus four is seven.",
+"ja": "3足す4は7です。"
+},
+{
+"en": "Ten divided by two is five.",
+"ja": "10割る2は5です。"
+}
+],
+"title": "plus と divided by「足す・割る」"
+},
+"id": "20261223-kusuriya-yokomizo-critique",
+"level": 3,
+"lines": [
+{
+"en": "He went to see the Kusuriya no Hitorigoto movie.",
+"ja": "彼は『薬屋のひとりごと』の映画を見てきました。",
+"mix": "彼は『薬屋のひとりごと』の {movie} を見てきました。"
+},
+{
+"en": "Some people online said it was a Chinese-style Conan.",
+"ja": "ネットでは、『中華風コナン』という声もありました。",
+"mix": "ネットでは、『{Chinese-style Conan}』という声もありました。"
+},
+{
+"en": "But he felt it was an anime version of Yokomizo Kindaichi.",
+"ja": "しかし彼は、アニメ版の横溝金田一のように感じました。",
+"mix": "しかし彼は、{anime version} の横溝金田一のように感じました。"
+},
+{
+"en": "He said it is like Inugamike plus Yatsuhakamura, divided by Reiwa.",
+"ja": "『犬神家』と『八つ墓村』を足して、令和で割った感じだそうです。",
+"mix": "{Inugamike} と {Yatsuhakamura} を足して、令和で割った感じだそうです。"
+},
+{
+"en": "In other words, the story is not about solving a case.",
+"ja": "つまり、この話は事件を解決する話ではありません。",
+"mix": "つまり、この {story} は事件を解決する話ではありません。"
+},
+{
+"en": "It is about accepting the case.",
+"ja": "事件に納得する話です。",
+"mix": "{case} に納得する話です。"
+},
+{
+"en": "He also says the refreshing ending is thanks to Kenshi Yonezu's ending song.",
+"ja": "さわやかな終わり方は、米津玄師さんのエンディングの歌のおかげだとも言っています。",
+"mix": "{refreshing ending} は、米津玄師さんのエンディングの歌のおかげだとも言っています。"
+}
+],
+"post": {
+"account": "hokubukyuushuu",
+"date": "2026-12-22",
+"likes": 1007,
+"name": "二日市とふろう",
+"url": "https://x.com/hokubukyuushuu/status/2135344280009097460"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"中華風コナン",
+"アニメ版の横溝金田一",
+"日本版の名探偵"
+],
+"q": "ポストの人は、この映画を何だと感じましたか？",
+"why": "3文目に an anime version of Yokomizo Kindaichi とあります。"
+},
+{
+"a": 0,
+"choices": [
+"割った",
+"足した",
+"かけた"
+],
+"q": "divided by Reiwa の divided の意味は？",
+"why": "divide は「割る」。plus が「足す」です。"
+},
+{
+"a": 2,
+"choices": [
+"solve",
+"solved",
+"solving"
+],
+"q": "In other words, the story is not about ___ a case.（事件を解決する話ではない）",
+"why": "前置詞 about のあとは動詞の ing 形（solving）にします。"
+}
+],
+"summary": "二日市とふろうさんは、『劇場版 薬屋のひとりごと 亡妃の秘宝』を「中華風コナン」ではなく「アニメ版横溝金田一」だと考えています。事件解決ではなく「事件納得」の物語で、EDの米津玄師さんの歌が爽やかな終わり方を作っているとも書いています。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "推理ものは好きですか？ いちばん好きなのはどれですか？",
+"q": "Do you like mystery stories? Which one is your favorite?"
+},
+"title": "『薬屋』劇場版は「アニメ版横溝金田一」？",
+"words": [
+{
+"ja": "〜版",
+"note": "ポストの「アニメ版横溝金田一」の「版」は version。an anime version of 〜 ＝ 〜のアニメ版。",
+"w": "version"
+},
+{
+"ja": "足す（＋）",
+"note": "ポストの「足して」は plus。「割って」は divided by。",
+"w": "plus"
+},
+{
+"ja": "解決する",
+"note": "ポストの「事件解決」の「解決」。solving a case ＝ 事件を解決すること。",
+"w": "solve"
+},
+{
+"ja": "受け入れる・納得する",
+"note": "ポストの「事件納得」の気持ちを accepting the case で表しました。",
+"w": "accept"
+},
+{
+"ja": "さわやかな",
+"note": "ポストの「清涼感」のある終わり方を refreshing ending と言いました。",
+"w": "refreshing"
 }
 ]
 },
@@ -3247,6 +4084,225 @@ window.LESSONS = [
 "ja": "扇・うちわ",
 "note": "応援する人の「ファン」と同じつづりですが、ここは「扇」の意味。",
 "w": "fan"
+}
+]
+},
+{
+"added": "2026-12-22T12:00",
+"addedAt": "2026-12-23T14:52",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"all-star": "オールスター",
+"are": "〜です",
+"at": "〜で（場所）",
+"at es con field hokkaido": "エスコンフィールドHOKKAIDOで",
+"be": "〜である",
+"big": "大きな",
+"big visuals": "大きなビジュアル",
+"big visuals are": "大きなビジュアルが〜されている",
+"check": "チェックする",
+"collaboration": "コラボ",
+"collaboration uniforms": "コラボユニフォーム",
+"collaboration uniforms are": "コラボユニフォームは〜されている",
+"collaboration uniforms are on display too": "コラボユニフォームも展示されている",
+"con": "コン（球場名の一部）",
+"display": "展示",
+"es": "エス（球場名の一部）",
+"es con field hokkaido": "エスコンフィールドHOKKAIDO",
+"event": "イベント",
+"exhibit": "展示",
+"field": "フィールド",
+"haikyu": "ハイキュー（作品名）",
+"haikyu exhibit": "ハイキュー!!の展示",
+"held": "開かれる",
+"hokkaido": "北海道",
+"is": "〜です",
+"it": "それは",
+"it is a collaboration with": "それは〜とのコラボです",
+"it is a collaboration with the sv league": "それはSVリーグとのコラボです",
+"january": "1月",
+"january 30": "1月30日",
+"league": "リーグ",
+"now": "いま",
+"on": "〜に（日付）",
+"on display": "展示されている",
+"on january 30": "1月30日に",
+"on january 30 2027": "2027年1月30日に",
+"open": "開いている",
+"please": "どうぞ",
+"real": "実物の",
+"shown": "展開される・見せられる",
+"sv": "SV（リーグ名の一部）",
+"sv league": "SVリーグ",
+"the": "その",
+"the event will be": "イベントは〜になる",
+"the haikyu exhibit is": "ハイキュー!!の展示は〜です",
+"the haikyu exhibit is open": "ハイキュー!!の展示は開催中です",
+"them": "それらを",
+"them when you visit": "来場するときそれらを",
+"too": "〜も",
+"uniforms": "ユニフォーム",
+"visit": "訪れる・来場する",
+"visuals": "ビジュアル",
+"when": "〜のとき",
+"will": "〜するだろう",
+"with": "〜との",
+"you": "あなたが",
+"you visit": "あなたが来場する"
+},
+"grad": [
+{
+"q1": "{Haikyu!! exhibit} が、いま行われています。",
+"q2": "{The Haikyu!! exhibit is} いま行われています。",
+"q3": "{The Haikyu!! exhibit is open} 今。"
+},
+{
+"q1": "{SV League} オールスターとの {collaboration} です。",
+"q2": "{It is a collaboration with} {SV League} オールスター {event}。",
+"q3": "{It is a collaboration with the SV League} オールスターの {event.}"
+},
+{
+"q1": "{event} は2027年 {January 30} に開催されます。",
+"q2": "{The event will be} 開催、{on January 30} 2027年に。",
+"q3": "{The event will be} 開催される {on January 30, 2027.}"
+},
+{
+"q1": "エスコンフィールド {HOKKAIDO} で、{big visuals} が展開されています。",
+"q2": "{Big visuals are} {ES CON FIELD HOKKAIDO} で展開。",
+"q3": "{Big visuals are} 展開 {at ES CON FIELD HOKKAIDO.}"
+},
+{
+"q1": "{collaboration uniforms} の実物も展示されています。",
+"q2": "{collaboration uniforms are} 実物も、{on display}。",
+"q3": "実物の {collaboration uniforms are on display, too.}"
+},
+{
+"q1": "ご {visit} の際は、ぜひ {them} をチェックしてください。",
+"q2": "{Please} {them} 、{you visit} の際、チェックしてね。",
+"q3": "{Please} チェックして {them when you visit.}"
+}
+],
+"grammar": {
+"body": "コラボは英語で collaboration です。「A と B のコラボ」は a collaboration with 〜 と言います。with のあとに相手がきます。",
+"ex": [
+{
+"en": "This is a collaboration with a famous brand.",
+"ja": "これは有名なブランドとのコラボです。"
+},
+{
+"en": "They made a collaboration with a game company.",
+"ja": "彼らはゲーム会社とのコラボを作りました。"
+}
+],
+"title": "a collaboration with 〜「〜とのコラボ」"
+},
+"id": "20261222-haikyu-sv-league-allstar",
+"level": 2,
+"lines": [
+{
+"en": "The Haikyu!! exhibit is open now.",
+"ja": "ハイキュー!!の展示が、いま行われています。",
+"mix": "ハイキュー!!の {exhibit} が、いま行われています。"
+},
+{
+"en": "It is a collaboration with the SV League All-Star event.",
+"ja": "SVリーグオールスターとのコラボです。",
+"mix": "SVリーグオールスターとの {collaboration} です。"
+},
+{
+"en": "The event will be held on January 30, 2027.",
+"ja": "イベントは2027年1月30日に開催されます。",
+"mix": "{event} は2027年1月30日に開催されます。"
+},
+{
+"en": "Big visuals are shown at ES CON FIELD HOKKAIDO.",
+"ja": "エスコンフィールドHOKKAIDOで、大きなビジュアルが展開されています。",
+"mix": "エスコンフィールドHOKKAIDOで、大きな {visuals} が展開されています。"
+},
+{
+"en": "Real collaboration uniforms are on display, too.",
+"ja": "コラボユニフォームの実物も展示されています。",
+"mix": "コラボ {uniforms} の実物も展示されています。"
+},
+{
+"en": "Please check them when you visit.",
+"ja": "ご来場の際は、ぜひチェックしてください。",
+"mix": "ご {visit} の際は、ぜひチェックしてください。"
+}
+],
+"post": {
+"account": "animehaikyu_com",
+"date": "2026-12-22",
+"likes": 3974,
+"name": "アニメ「ハイキュー!!」",
+"url": "https://x.com/animehaikyu_com/status/2135208730383765681"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"2026年12月22日",
+"2027年1月30日",
+"2027年6月4日"
+],
+"q": "イベントはいつ開催されますか？",
+"why": "3文目に on January 30, 2027 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"売り切れた",
+"開催中止の",
+"展示されている"
+],
+"q": "on display の意味は？",
+"why": "display は「展示」。on display ＝ 展示されている。"
+},
+{
+"a": 0,
+"choices": [
+"collaboration",
+"collaborate",
+"collaborating"
+],
+"q": "It is a ___ with the SV League All-Star event.（コラボです）",
+"why": "a のあとは名詞。collaboration（コラボ）を使います。"
+}
+],
+"series": "haikyu",
+"summary": "SVリーグオールスターとハイキュー!!のコラボ展示が行われています。2027年1月30日のイベントに先立って、エスコンフィールドHOKKAIDOで大きなビジュアルが展開され、コラボユニフォームの実物も展示されています。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "ハイキュー!!で好きなキャラクターは誰ですか？",
+"q": "Which Haikyu!! character do you like?"
+},
+"title": "SVリーグオールスター×ハイキュー!!の展示",
+"words": [
+{
+"ja": "展示",
+"note": "ポストの「展示」は exhibit。名詞です。",
+"w": "exhibit"
+},
+{
+"ja": "コラボ（協力）",
+"note": "ポストの「×」（コラボ）は collaboration with 〜。",
+"w": "collaboration"
+},
+{
+"ja": "ユニフォーム",
+"note": "ポストの「コラボユニフォーム」は collaboration uniforms。",
+"w": "uniform"
+},
+{
+"ja": "展示されている",
+"note": "ポストの「実物展示」は on display で表せます。",
+"w": "on display"
+},
+{
+"ja": "訪れる・来場する",
+"note": "ポストの「ご来場の際は」は when you visit。",
+"w": "visit"
 }
 ]
 },
@@ -7741,6 +8797,211 @@ window.LESSONS = [
 ]
 },
 {
+"added": "2026-12-20T19:00",
+"addedAt": "2026-12-23T14:52",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a close look behind the scenes of the music production": "音楽制作の裏側をじっくり見ること",
+"a special talk with the composers of haikyu": "『ハイキュー!!』の音楽家とのスペシャル対談",
+"a special talk with the composers of haikyu is now": "〜とのスペシャル対談がいま（公開）",
+"adds": "加える（addの三単現）",
+"anime": "アニメ",
+"available": "見られる・公開されている",
+"behind": "〜のうしろ・裏",
+"behind the scenes of the music production": "音楽制作の裏側に",
+"can": "〜できる",
+"check": "確かめる・チェックする",
+"close": "近づいた・念入りな",
+"color": "色・彩り",
+"color to the work": "作品への彩り",
+"composers": "作曲家たち・音楽家たち",
+"director": "監督",
+"for": "〜のための",
+"haikyu": "ハイキュー",
+"is": "〜です",
+"look": "ひと目・見ること",
+"make": "つくる",
+"music": "音楽",
+"music production": "音楽制作",
+"now": "いま",
+"of": "〜の",
+"official": "公式の",
+"official website": "公式サイト",
+"on": "〜で・〜の上",
+"on the official anime website now": "いま、アニメ公式サイトで",
+"production": "制作",
+"scenes": "場面・舞台（sceneの複数形）",
+"special": "スペシャルの・特別な",
+"takes": "（〜を）取る（takeの三単現）",
+"talk": "対談",
+"the": "その",
+"the composers": "音楽家たち",
+"the director": "監督",
+"the music": "音楽",
+"the music production": "音楽制作",
+"the official anime website": "アニメ公式サイト",
+"the talk": "その対談",
+"the talk on the official anime website now": "いまアニメ公式サイトにある対談",
+"the work": "作品",
+"three": "3人の",
+"three composers": "3人の音楽家",
+"three composers who make the music for the anime": "アニメの音楽を手がける3人の音楽家",
+"to": "〜に",
+"website": "ウェブサイト",
+"who": "〜する（人）",
+"with": "〜と（いっしょに）",
+"with the director": "監督と",
+"work": "作品",
+"you": "あなたは",
+"you can": "あなたは〜できる"
+},
+"grad": [
+{
+"q1": "{Haikyu!!} の {the composers} とのスペシャル対談が公開されました。",
+"q2": "{A special talk with the composers of Haikyu!!} が公開されました。",
+"q3": "{A special talk with the composers of Haikyu!! is now} 公開されました。"
+},
+{
+"q1": "{Three composers} が、{anime} の音楽を手がけ、{the director} と対談しました。",
+"q2": "{Three composers who make the music for the anime} が {the director} と対談しました。",
+"q3": "{Three composers who make the music for the anime} 対談 {with the director.}"
+},
+{
+"q1": "対談は、{the music production} の裏側に迫ります。",
+"q2": "{The talk} は {behind the scenes of the music production} に迫ります。",
+"q3": "{The talk} 迫る {a close look behind the scenes of the music production.}"
+},
+{
+"q1": "{The music} は {work} を彩ります。",
+"q2": "{The music} は {the work} に {color}。",
+"q3": "{The music} 加えます {color to the work.}"
+},
+{
+"q1": "いま、{the official anime website} で対談をチェックできます。",
+"q2": "{the talk} を {on the official anime website now} チェックできます。",
+"q3": "{You can} チェック {the talk on the official anime website now.}"
+}
+],
+"grammar": {
+"body": "behind は「〜のうしろに」。the scenes は「場面・舞台」。behind the scenes で「舞台裏で・見えないところで」になり、作品の裏側を話すときによく使います。",
+"ex": [
+{
+"en": "We look behind the scenes of the movie.",
+"ja": "私たちは映画の裏側をのぞきます。"
+},
+{
+"en": "Many people work behind the scenes.",
+"ja": "多くの人が舞台裏で働いています。"
+}
+],
+"title": "behind the scenes「舞台裏で・裏側で」"
+},
+"id": "20261220-haikyu-music-talk",
+"level": 3,
+"lines": [
+{
+"en": "A special talk with the composers of Haikyu!! is now available.",
+"ja": "『ハイキュー!!』の音楽家とのスペシャル対談が公開されました。",
+"mix": "{Haikyu!!} の {composers} とのスペシャル対談が公開されました。"
+},
+{
+"en": "Three composers who make the music for the anime talk with the director.",
+"ja": "アニメの音楽を手がける3人の音楽家が、監督と対談しました。",
+"mix": "{Three composers} が {director} と対談しました。"
+},
+{
+"en": "The talk takes a close look behind the scenes of the music production.",
+"ja": "対談は、音楽制作の裏側に迫ります。",
+"mix": "対談は、{music production} の裏側に迫ります。"
+},
+{
+"en": "The music adds color to the work.",
+"ja": "音楽は作品を彩ります。",
+"mix": "{music} は作品を彩ります。"
+},
+{
+"en": "You can check the talk on the official anime website now.",
+"ja": "いま、アニメ公式サイトで対談をチェックできます。",
+"mix": "いま、アニメ {official website} で対談をチェックできます。"
+}
+],
+"post": {
+"account": "animehaikyu_com",
+"date": "2026-12-20",
+"likes": 2465,
+"name": "アニメ「ハイキュー!!」",
+"url": "https://x.com/animehaikyu_com/status/2134589689676157355"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"音楽家3人と監督",
+"声優3人と監督",
+"脚本家と原作者"
+],
+"q": "対談に出ているのはだれですか？",
+"why": "2文目に three composers と the director とあります。"
+},
+{
+"a": 1,
+"choices": [
+"指揮者",
+"作曲家・音楽家",
+"演奏会"
+],
+"q": "composer の意味は？",
+"why": "composer は音楽をつくる人です。"
+},
+{
+"a": 2,
+"choices": [
+"above",
+"before",
+"behind"
+],
+"q": "The talk takes a close look ___ the scenes.（裏側に迫る）",
+"why": "「裏側」は behind the scenes です。"
+}
+],
+"series": "haikyu",
+"summary": "林ゆうきさん・橘麻美さん・未知瑠さんの3人の音楽家と満仲勧監督によるスペシャル対談が、アニメ公式サイトで公開されました。作品を彩る音楽制作の裏側に迫る内容です。",
+"talk": {
+"hint": "I like ___ music because ___.",
+"ja": "アニメのどんな音楽が好きですか？",
+"q": "What kind of music do you like in anime?"
+},
+"title": "『ハイキュー!!』スペシャル音楽家対談を公開、音楽制作の裏側に迫る",
+"words": [
+{
+"ja": "作曲家・音楽家",
+"note": "ポストの「音楽家」は composer。",
+"w": "composer"
+},
+{
+"ja": "監督",
+"note": "ポストの「満仲勧監督」の「監督」。",
+"w": "director"
+},
+{
+"ja": "裏側で・舞台裏で",
+"note": "ポストの「裏側に迫る」は take a look behind the scenes。",
+"w": "behind the scenes"
+},
+{
+"ja": "制作",
+"note": "ポストの「音楽制作」は music production。",
+"w": "production"
+},
+{
+"ja": "公式の",
+"note": "ポストの「公式サイト」は official website。",
+"w": "official"
+}
+]
+},
+{
 "added": "2026-12-20T18:25",
 "addedAt": "2026-12-21T08:02",
 "cat": "anime",
@@ -8266,6 +9527,217 @@ window.LESSONS = [
 "ja": "〜を楽しみにする",
 "note": "ポストの「超ご期待ください」は look forward to it で表せます。",
 "w": "look forward to"
+}
+]
+},
+{
+"added": "2026-12-20T17:32",
+"addedAt": "2026-12-23T14:52",
+"cat": "anime",
+"gloss": {
+"air": "放送される",
+"anime": "アニメ",
+"both": "どちらも",
+"both of them": "その両方",
+"days": "日（dayの複数形）",
+"festa": "フェスタ（イベント名）",
+"for": "〜に対して",
+"for both of them": "その両方に向けて",
+"for these two days": "この2日間に対して",
+"in": "〜に（年）",
+"in 2027": "2027年に",
+"information": "情報",
+"is": "〜です",
+"jump": "ジャンプ（イベント名）",
+"jump festa": "ジャンプフェスタ",
+"jump festa 2027": "ジャンプフェスタ2027",
+"june": "6月",
+"lots": "たくさん",
+"lots of new information": "たくさんの新しい情報",
+"lots of new information was": "たくさんの新情報が（〜された）",
+"movie": "映画",
+"new": "新しい",
+"new information": "新しい情報",
+"next": "次の",
+"of": "〜の",
+"on": "〜に（日付）",
+"on june 4 next year": "来年の6月4日に",
+"open": "公開される・始まる",
+"over": "終わって",
+"please": "どうぞ",
+"please stay": "どうぞそのまま",
+"revealed": "解禁された（revealの過去分詞）",
+"special": "スペシャルの・特別な",
+"stay": "〜のままでいる",
+"thank": "感謝する",
+"the": "その",
+"the movie": "その映画",
+"the movie will": "映画は〜する",
+"the special anime": "スペシャルアニメ",
+"the special anime will": "スペシャルアニメは〜する",
+"them": "それら",
+"these": "この",
+"these two days": "この2日間",
+"tuned": "チャンネルを合わせた",
+"two": "2つの",
+"two days": "2日間",
+"was": "〜された（受け身）",
+"will": "〜するだろう（未来）",
+"year": "年",
+"you": "あなたに"
+},
+"grad": [
+{
+"q1": "{Jump Festa 2027} が閉幕しました。",
+"q2": "{Jump Festa 2027} が {over}。",
+"q3": "{Jump Festa 2027} 閉幕 {over.}"
+},
+{
+"q1": "{these two days}、ありがとうございました！",
+"q2": "{for these two days}、ありがとうございました！",
+"q3": "ありがとう {for these two days!}"
+},
+{
+"q1": "たくさんの {new information} が解禁されました。",
+"q2": "{Lots of new information} が解禁されました。",
+"q3": "{Lots of new information was} 解禁されました。"
+},
+{
+"q1": "{The special anime} は2027年に放送されます。",
+"q2": "{The special anime} は {in 2027} 放送されます。",
+"q3": "{The special anime will} 放送 {in 2027.}"
+},
+{
+"q1": "{The movie} は来年の6月4日に公開されます。",
+"q2": "{The movie} は {on June 4 next year} 公開されます。",
+"q3": "{The movie will} 公開 {on June 4 next year.}"
+},
+{
+"q1": "{both of them} をお楽しみに！",
+"q2": "{Please} お楽しみに {for both of them}",
+"q3": "{Please stay} お楽しみに {for both of them.}"
+}
+],
+"grammar": {
+"body": "ありがとうの理由は for のあとに置きます。for のあとは名詞（the gift や two days など）です。",
+"ex": [
+{
+"en": "Thank you for the gift.",
+"ja": "プレゼントをありがとう。"
+},
+{
+"en": "Thank you for your help.",
+"ja": "手伝ってくれてありがとう。"
+}
+],
+"title": "Thank you for ＋ 名詞「〜をありがとう」"
+},
+"id": "20261220-haikyu-jumpfesta-close",
+"level": 2,
+"lines": [
+{
+"en": "Jump Festa 2027 is over.",
+"ja": "ジャンプフェスタ2027が閉幕しました。",
+"mix": "{Jump Festa} 2027が閉幕しました。"
+},
+{
+"en": "Thank you for these two days!",
+"ja": "この2日間、ありがとうございました！",
+"mix": "この {two days}、ありがとうございました！"
+},
+{
+"en": "Lots of new information was revealed.",
+"ja": "たくさんの新しい情報が解禁されました。",
+"mix": "たくさんの新しい {information} が解禁されました。"
+},
+{
+"en": "The special anime will air in 2027.",
+"ja": "スペシャルアニメは2027年に放送されます。",
+"mix": "スペシャル {anime} は2027年に放送されます。"
+},
+{
+"en": "The movie will open on June 4 next year.",
+"ja": "映画は来年の6月4日に公開されます。",
+"mix": "{movie} は来年の6月4日に公開されます。"
+},
+{
+"en": "Please stay tuned for both of them.",
+"ja": "どちらもお楽しみに！",
+"mix": "{both} をお楽しみに！"
+}
+],
+"post": {
+"account": "animehaikyu_com",
+"date": "2026-12-20",
+"likes": 7981,
+"name": "アニメ「ハイキュー!!」",
+"url": "https://x.com/animehaikyu_com/status/2134567566848954481"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"1日間",
+"2日間",
+"3日間"
+],
+"q": "ポストでお礼を言っているのは何日間ですか？",
+"why": "2文目に Thank you for these two days! とあります。"
+},
+{
+"a": 2,
+"choices": [
+"空気",
+"飛ぶ",
+"放送される"
+],
+"q": "The special anime will air in 2027. の air の意味は？",
+"why": "ここでの air は「放送される」。"
+},
+{
+"a": 0,
+"choices": [
+"for",
+"of",
+"at"
+],
+"q": "Thank you ___ these two days!",
+"why": "「〜をありがとう」は Thank you for 〜 です。"
+}
+],
+"series": "haikyu",
+"summary": "『ハイキュー!!』公式が、ジャンプフェスタ2027の閉幕と2日間のお礼を伝えました。たくさんの新情報が解禁され、2027年放送のスペシャルアニメ「バケモノたちの行くところ」と、来年6月4日公開の映画をお楽しみに、とのことです。",
+"talk": {
+"hint": "I want to see ___ because ___.",
+"ja": "2027年に何を見たいですか？",
+"q": "What do you want to see in 2027?"
+},
+"title": "ジャンプフェスタ2027が閉幕、2027年放送のスペシャルアニメも",
+"words": [
+{
+"ja": "終わって",
+"note": "ポストの「閉幕」は is over で表せます。",
+"w": "over"
+},
+{
+"ja": "明らかにする・解禁する",
+"note": "ポストの「新情報解禁」は new information was revealed。",
+"w": "reveal"
+},
+{
+"ja": "放送される",
+"note": "ポストの「放送」。名詞なら「空気」の意味もあります。",
+"w": "air"
+},
+{
+"ja": "お楽しみに",
+"note": "ポストの「お楽しみに」は stay tuned で言います。",
+"w": "stay tuned"
+},
+{
+"ja": "どちらも",
+"note": "both of them ＝ 2つともどちらも。",
+"w": "both"
 }
 ]
 },
