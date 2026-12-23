@@ -1,5 +1,2085 @@
 window.LESSONS = [
 {
+"added": "2026-12-23T21:08",
+"addedAt": "2026-12-24T08:04",
+"cat": "movie",
+"gloss": {
+"2026 at a theater": "2026年を映画館で",
+"a": "ひとつの",
+"a cake shaped like a sandworm appeared": "サンドワームの形のケーキが登場した",
+"a cake shaped like a sandworm appeared and hayami said it was": "サンドワーム型のケーキが登場し、早見さんは〜と言った",
+"a sandworm": "サンドワーム",
+"a theater": "映画館",
+"actors": "俳優たち",
+"amazing": "すごい",
+"and": "そして",
+"appeared": "登場した",
+"at": "〜で",
+"behind": "〜の裏で",
+"billion": "10億",
+"cake": "ケーキ",
+"days": "日間",
+"dub": "吹替",
+"dubbing": "吹替の作業",
+"dune": "デューン",
+"end": "締めくくる",
+"event": "イベント",
+"everyone": "みんな",
+"five": "5人の",
+"five voice actors": "5人の声優",
+"five voice actors including jiyu irino and maaya uchida gathered": "入野自由さんや内田真礼さんなど5人の声優が集まった",
+"five voice actors including jiyu irino and maaya uchida gathered for the": "入野自由さんや内田真礼さんなど5人の声優が〜に集まった",
+"for": "〜について・〜に",
+"from": "〜から",
+"gathered": "集まった",
+"greeting": "挨拶",
+"has": "〜した（現在完了）",
+"hayami": "早見",
+"hayami said": "早見さんが言った",
+"hayami wants you": "早見さんはあなたに〜してほしい",
+"in": "〜で・〜に",
+"including": "〜を含めて",
+"irino": "入野",
+"is": "〜である・〜している",
+"it": "それ",
+"it is playing in theaters now": "いま映画館で上映中",
+"it is playing in theaters now and hayami wants you to": "いま上映中で、早見さんはあなたに〜してほしい",
+"japanese": "日本語の",
+"jiyu": "自由",
+"like": "〜のような",
+"maaya": "真礼",
+"movie": "映画",
+"now": "いま",
+"of": "〜の",
+"of the dubbing": "吹替の",
+"part": "パート",
+"passed": "突破した",
+"playing": "上映している",
+"said": "言った",
+"sandworm": "サンドワーム",
+"saori": "沙織",
+"saori hayami": "早見沙織",
+"saori hayami thanked everyone for the stage greeting": "早見沙織が舞台挨拶についてみんなに感謝した",
+"saori hayami thanked everyone for the stage greeting for the dune part 3": "早見沙織が『デューン PART3』の舞台挨拶についてみんなに感謝した",
+"scenes": "場面・舞台",
+"shaped": "〜の形をした",
+"shared": "語った（shareの過去形）",
+"stage": "舞台",
+"stage greeting": "舞台挨拶",
+"stories": "話",
+"thanked": "感謝した",
+"the": "その",
+"the dubbing": "吹替",
+"the movie has passed": "映画は突破した",
+"the movie has passed 29 3 billion": "映画は293億（円）を突破した",
+"theater": "映画館",
+"theaters": "映画館（複数）",
+"they": "彼ら",
+"they shared stories from": "彼らは〜からの話を語った",
+"they shared stories from the dubbing": "彼らは吹替の話を語った",
+"three": "3",
+"three days": "3日間",
+"to": "〜することを",
+"uchida": "内田",
+"voice": "声",
+"voice actors": "声優たち",
+"wants": "〜してほしい",
+"was": "〜だった",
+"worldwide": "全世界で",
+"worldwide in three days": "全世界で3日間で",
+"yen": "円",
+"you": "あなた"
+},
+"grad": [
+{
+"q1": "{Saori Hayami} さんは、『デューン PART3』吹替版の {stage greeting} について、皆さんにお礼を伝えました。",
+"q2": "{Saori Hayami thanked everyone for the stage greeting} 、『デューン PART3』吹替版の。",
+"q3": "{Saori Hayami thanked everyone for the stage greeting for the Dune Part 3} 日本語 {dub.}"
+},
+{
+"q1": "入野自由さんや内田真礼さんなど、{five voice actors} がイベントに集まりました。",
+"q2": "{Five voice actors, including Jiyu Irino and Maaya Uchida, gathered} イベントに。",
+"q3": "{Five voice actors, including Jiyu Irino and Maaya Uchida, gathered for the} イベント。"
+},
+{
+"q1": "出演者たちは、{the dubbing} の {stories} を語りました。",
+"q2": "{They shared stories from the dubbing}、舞台裏の話。",
+"q3": "{They shared stories from} 舞台裏 {of the dubbing.}"
+},
+{
+"q1": "{a sandworm} の形をした {cake} が登場し、{Hayami} さんは「すごかった」と伝えました。",
+"q2": "{A cake shaped like a sandworm appeared}、{Hayami said} 「すごかった」と。",
+"q3": "{A cake shaped like a sandworm appeared, and Hayami said it was} すごい。"
+},
+{
+"q1": "映画は、{three days} で、{worldwide} 293億円を突破しました。",
+"q2": "{The movie has passed} 293億円を、{worldwide} 、{three days} で。",
+"q3": "{The movie has passed 29.3 billion} 円 {worldwide in three days.}"
+},
+{
+"q1": "いま {theaters} で上映中で、{Hayami} さんは {2026} 年の締めくくりに {a theater} へ行ってほしいと考えています。",
+"q2": "{It is playing in theaters now}、そして {Hayami wants you} {2026} の締めくくりに {a theater} で。",
+"q3": "{It is playing in theaters now, and Hayami wants you to} 締めくくる {2026 at a theater.}"
+}
+],
+"grammar": {
+"body": "映画が「上映中」のときは、is playing in theaters と言います。playing は「上映している」で、be動詞とセットで使います。「映画館で」はふつう複数形の theaters です。",
+"ex": [
+{
+"en": "The new movie is playing in theaters now.",
+"ja": "新しい映画は、いま映画館で上映中です。"
+},
+{
+"en": "Is the movie still playing?",
+"ja": "その映画は、まだ上映中ですか？"
+}
+],
+"title": "be playing in theaters「上映中」"
+},
+"id": "20261223-dune3-dub-stage",
+"level": 3,
+"lines": [
+{
+"en": "Saori Hayami thanked everyone for the stage greeting for the Dune Part 3 Japanese dub.",
+"ja": "早見沙織さんは、『デューン PART3』吹替版の舞台挨拶について、皆さんにお礼を伝えました。",
+"mix": "早見沙織さんは、『デューン PART3』吹替版の {stage greeting} について、皆さんにお礼を伝えました。"
+},
+{
+"en": "Five voice actors, including Jiyu Irino and Maaya Uchida, gathered for the event.",
+"ja": "入野自由さんや内田真礼さんなど、5人の声優がイベントに集まりました。",
+"mix": "入野自由さんや内田真礼さんなど、5人の {voice actors} がイベントに集まりました。"
+},
+{
+"en": "They shared stories from behind the scenes of the dubbing.",
+"ja": "出演者たちは、吹替の裏話を語りました。",
+"mix": "出演者たちは、{dubbing} の裏話を語りました。"
+},
+{
+"en": "A cake shaped like a sandworm appeared, and Hayami said it was amazing.",
+"ja": "サンドワームの形をしたケーキが登場し、早見さんは「すごかった」と伝えました。",
+"mix": "{sandworm} の形をした {cake} が登場し、早見さんは「すごかった」と伝えました。"
+},
+{
+"en": "The movie has passed 29.3 billion yen worldwide in three days.",
+"ja": "映画は、3日間で全世界293億円を突破しました。",
+"mix": "映画は、{three days} で全世界293億円を突破しました。"
+},
+{
+"en": "It is playing in theaters now, and Hayami wants you to end 2026 at a theater.",
+"ja": "いま上映中で、早見さんは2026年の締めくくりに映画館へ行ってほしいと考えています。",
+"mix": "いま {theaters} で上映中で、早見さんは2026年の締めくくりに映画館へ行ってほしいと考えています。"
+}
+],
+"post": {
+"account": "hayami_official",
+"date": "2026-12-23",
+"likes": 8444,
+"name": "早見沙織 Official",
+"url": "https://x.com/hayami_official/status/2135709065452159056"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"サンドワーム",
+"星",
+"本"
+],
+"q": "ケーキは、何の形をしていましたか？",
+"why": "4つ目の文に A cake shaped like a sandworm とあります。"
+},
+{
+"a": 0,
+"choices": [
+"集まる",
+"別れる",
+"歌う"
+],
+"q": "gather の意味は？",
+"why": "gathered は gather の過去形で「集まった」。"
+},
+{
+"a": 1,
+"choices": [
+"play",
+"is playing",
+"played"
+],
+"q": "The movie ___ in theaters now.（上映中です）",
+"why": "「上映中」は is playing in theaters です。"
+}
+],
+"summary": "早見沙織さんが、『デューン 砂の惑星 PART3』吹替版の舞台挨拶へのお礼を伝えたポストです。入野自由さんなど5人の声優が集まり、アフレコの裏話やサンドワーム型ケーキで盛り上がりました。映画は3日間で全世界293億円を突破し、大ヒット上映中です。",
+"talk": {
+"hint": "Yes, I like ___. / No, I like to watch at ___.",
+"ja": "映画館で映画を見るのは好きですか？",
+"q": "Do you like to watch movies in theaters?"
+},
+"title": "『デューン PART3』吹替声優の舞台挨拶とサンドワームケーキ",
+"toeic": [
+{
+"a": 2,
+"cat": "動詞の形",
+"ch": [
+"pass",
+"passes",
+"passed",
+"passing"
+],
+"chx": [
+"(A) pass＝原形。has のあとには置けない ✕",
+"(B) passes＝三単現。has と並べられず、文法が合わない ✕",
+"(C) passed＝過去分詞。has passed で「突破した」◯",
+"(D) passing＝-ing形。has のあとにそのまま置くと文が成り立たない ✕"
+],
+"ja": "映画は、3日間で全世界293億円を突破しました。",
+"lv": 2,
+"q": "The movie has ------- 29.3 billion yen worldwide in three days.",
+"steps": "① 空欄の前が has。② has ＋ 過去分詞で「〜した」（現在完了）。③ pass の過去分詞は passed。④ pass・passes は has のあとに置けない。passing は has のあとでは使えない。",
+"struct": "主語 The movie（映画は）／ 動詞 has passed（突破した）／ 29.3 billion yen（293億円を）／ worldwide（全世界で）／ in three days（3日間で）",
+"tip": "has / have のあとは「過去分詞」（pass → passed）",
+"why": "has のあとは「過去分詞」を置いて、現在完了（has ＋ 過去分詞＝〜した）にします。pass の過去分詞は passed です。pass と passes はそのままでは has のあとに置けず、passing は has been passing の形にしないと使えません。",
+"words": [
+{
+"m": "その",
+"r": "冠詞",
+"w": "The"
+},
+{
+"m": "映画",
+"r": "名詞（主語）",
+"w": "movie"
+},
+{
+"m": "〜した（完了）",
+"r": "助動詞（have の三単現）",
+"w": "has"
+},
+{
+"ans": 1,
+"m": "超えた",
+"r": "過去分詞（← 空欄・正解）",
+"w": "passed"
+},
+{
+"m": "29.3",
+"r": "数",
+"w": "29.3"
+},
+{
+"m": "10億",
+"r": "数の単位",
+"w": "billion"
+},
+{
+"m": "円",
+"r": "名詞（お金の単位）",
+"w": "yen"
+},
+{
+"m": "世界中で",
+"r": "副詞",
+"w": "worldwide"
+},
+{
+"m": "〜で・〜かかって",
+"r": "前置詞",
+"w": "in"
+},
+{
+"m": "3",
+"r": "数",
+"w": "three"
+},
+{
+"m": "日",
+"r": "名詞（複数）",
+"w": "days"
+}
+]
+}
+],
+"words": [
+{
+"ja": "吹替（版）",
+"note": "ポストの「吹替声優」の「吹替」。dubbing は吹替をつくる作業。",
+"w": "dub"
+},
+{
+"ja": "舞台挨拶",
+"note": "ポストの「舞台挨拶」。映画の出演者が舞台で話すイベント。",
+"w": "stage greeting"
+},
+{
+"ja": "集まる",
+"note": "ポストの「集結」は gathered（過去形）。",
+"w": "gather"
+},
+{
+"ja": "〜の形をした",
+"note": "ポストの「サンドワーム型ケーキ」は a cake shaped like a sandworm。",
+"w": "shaped like"
+},
+{
+"ja": "10億",
+"note": "ポストの「293億円」は 29.3 billion yen。日本語の「億」は英語ではそのまま言えない。",
+"w": "billion"
+}
+]
+},
+{
+"added": "2026-12-23T20:01",
+"addedAt": "2026-12-24T08:04",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"a christmas": "クリスマスの",
+"about": "〜について",
+"about the movie": "映画について",
+"account": "アカウント",
+"almost": "ほとんど",
+"an": "ひとつの",
+"and": "と・そして",
+"at": "〜に",
+"at 11 p m on thursday december 24": "12月24日の木曜日、夜11時に",
+"can": "〜できる",
+"christmas": "クリスマス",
+"christmas eve": "クリスマスイブ",
+"december": "12月",
+"december 24": "12月24日",
+"do": "行う",
+"eve": "前夜（イブ）",
+"everyone": "みんな",
+"gobi": "ゴビ",
+"gobi and two special guests": "ゴビと2人のスペシャルゲスト",
+"gobi and two special guests will": "ゴビと2人のスペシャルゲストが〜する",
+"gobi invites": "ゴビが招待する",
+"guests": "ゲストたち",
+"have": "飲む・とる",
+"instagram": "インスタグラム",
+"instagram stories": "インスタのストーリーズ",
+"invites": "招待する",
+"it": "それ",
+"like": "〜したい",
+"live": "ライブ配信",
+"m": "午後（p.m.の一部）",
+"movie": "映画",
+"no": "ない",
+"no spoilers": "ネタバレなし",
+"official": "公式の",
+"official account": "公式アカウント",
+"on": "〜に（日付）",
+"p": "午後（p.m.の一部）",
+"party": "会・パーティー",
+"questions": "質問",
+"says": "言っている",
+"send": "送る",
+"special": "特別な",
+"special guests": "スペシャルゲスト",
+"spoilers": "ネタバレ",
+"starts": "始まる",
+"stories": "ストーリーズ",
+"talk": "話す・トーク",
+"tea": "お茶",
+"the": "その",
+"the official vivant account will do": "VIVANTの公式アカウントが行う",
+"the official vivant account will do an": "VIVANTの公式アカウントが〜を行う",
+"thoughts": "感想",
+"thursday": "木曜日",
+"to": "〜へ・〜に",
+"to a christmas tea party": "クリスマスのお茶会に",
+"two": "2人の",
+"us": "私たち",
+"vivant": "VIVANT",
+"will": "〜する予定",
+"with": "〜といっしょに",
+"with us on christmas eve": "クリスマスイブに私たちと",
+"would": "〜でしょうか",
+"would you like to have": "〜しませんか",
+"yanpi": "やんぴ",
+"yanpi says the talk will have": "やんぴさんは、トークに〜があると言う",
+"you": "あなた",
+"you can send your thoughts and questions": "感想や質問を送れます",
+"you can send your thoughts and questions to the": "感想や質問を〜に送れます",
+"your": "あなたの"
+},
+"grad": [
+{
+"q1": "{VIVANT} の {official account} が、インスタライブを行います。",
+"q2": "{The official VIVANT account will do} インスタライブ。",
+"q3": "{The official VIVANT account will do an} インスタライブ。"
+},
+{
+"q1": "{December 24} の {Thursday}、夜11時から始まります。",
+"q2": "{It} 夜11時に始まる、{Thursday} の {December 24}。",
+"q3": "{It} 始まる {at 11 p.m. on Thursday, December 24.}"
+},
+{
+"q1": "{Gobi} が、みんなを {Christmas} のお茶会に招待します。",
+"q2": "{Gobi invites} みんなを、{a Christmas} お茶会に。",
+"q3": "{Gobi invites} みんな {to a Christmas tea party.}"
+},
+{
+"q1": "ゴビと、2人の {special guests} が、{movie} について話します。",
+"q2": "{Gobi and two special guests} が、{about the movie} 話します。",
+"q3": "{Gobi and two special guests will} 話す {about the movie.}"
+},
+{
+"q1": "{Christmas Eve} に、{us} とお茶をしませんか？",
+"q2": "{Would you like to have} お茶 、{us} と、{Christmas Eve} に？",
+"q3": "{Would you like to have} お茶 {with us on Christmas Eve?}"
+},
+{
+"q1": "{thoughts} や {questions} は、公式 Instagram の {stories} に送れます。",
+"q2": "{You can send your thoughts and questions}、公式 Instagram の {stories} に。",
+"q3": "{You can send your thoughts and questions to the} 公式 {Instagram stories.}"
+},
+{
+"q1": "{Yanpi} さんは、{spoilers} はほとんどなしの予定だと言っています。",
+"q2": "{Yanpi says the talk will have} 、{spoilers} はほとんどなし。",
+"q3": "{Yanpi says the talk will have} ほとんど {no spoilers.}"
+}
+],
+"grammar": {
+"body": "Would you like to 〜? は、やさしくさそう・たずねる言い方です。「〜したいですか」「〜しませんか」の意味で、Do you want to 〜? よりていねいです。",
+"ex": [
+{
+"en": "Would you like to see the movie with me?",
+"ja": "私といっしょに、その映画を見ませんか？"
+},
+{
+"en": "Would you like to have lunch?",
+"ja": "昼ごはんを食べませんか？"
+}
+],
+"title": "Would you like to 〜?「〜しませんか」"
+},
+"id": "20261223-vivant-gobi-teaparty",
+"level": 2,
+"lines": [
+{
+"en": "The official VIVANT account will do an Instagram Live.",
+"ja": "VIVANTの公式アカウントが、インスタライブを行います。",
+"mix": "VIVANTの {official account} が、インスタライブを行います。"
+},
+{
+"en": "It starts at 11 p.m. on Thursday, December 24.",
+"ja": "12月24日の木曜日、夜11時から始まります。",
+"mix": "12月24日の {Thursday}、夜11時から始まります。"
+},
+{
+"en": "Gobi invites everyone to a Christmas tea party.",
+"ja": "ゴビが、みんなをクリスマスのお茶会に招待します。",
+"mix": "ゴビが、みんなを {Christmas} のお茶会に招待します。"
+},
+{
+"en": "Gobi and two special guests will talk about the movie.",
+"ja": "ゴビと、2人のスペシャルゲストが、映画について話します。",
+"mix": "ゴビと、2人のスペシャルゲストが、{movie} について話します。"
+},
+{
+"en": "Would you like to have tea with us on Christmas Eve?",
+"ja": "クリスマスイブに、私たちとお茶をしませんか？",
+"mix": "{Christmas Eve} に、私たちとお茶をしませんか？"
+},
+{
+"en": "You can send your thoughts and questions to the official Instagram stories.",
+"ja": "感想や質問は、公式Instagramのストーリーズに送れます。",
+"mix": "{thoughts} や {questions} は、公式Instagramのストーリーズに送れます。"
+},
+{
+"en": "Yanpi says the talk will have almost no spoilers.",
+"ja": "やんぴさんは、ネタバレはほとんどなしの予定だと言っています。",
+"mix": "やんぴさんは、{spoilers} はほとんどなしの予定だと言っています。"
+}
+],
+"post": {
+"account": "TBS_VIVANT",
+"date": "2026-12-23",
+"likes": 28466,
+"name": "『VIVANT』【公式】",
+"url": "https://x.com/TBS_VIVANT/status/2135692388752605375"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"午前11時",
+"午後1時",
+"夜11時"
+],
+"q": "インスタライブは、何時からですか？",
+"why": "2つ目の文に at 11 p.m. とあります。p.m. は午後・夜のことです。"
+},
+{
+"a": 0,
+"choices": [
+"ネタバレ",
+"予告",
+"音楽"
+],
+"q": "spoiler の意味は？",
+"why": "最後の文の no spoilers は「ネタバレなし」です。"
+},
+{
+"a": 1,
+"choices": [
+"Do",
+"Would",
+"Are"
+],
+"q": "___ you like to have tea with us?（お茶をしませんか）",
+"why": "「〜しませんか」は Would you like to 〜? です。"
+}
+],
+"summary": "映画『VIVANT』の公式が、12月24日（木）23時から公式Instagramでインスタライブ「ゴビのティーパーティ」を行います。ゴビとスペシャルゲスト2人が映画の感想を語り合い、感想や質問も募集しています。やんぴさんによると、ほとんどネタバレなしの予定です。",
+"talk": {
+"hint": "Yes, I like ___ tea.",
+"ja": "お茶は好きですか？",
+"q": "Do you like tea?"
+},
+"title": "映画『VIVANT』公式がインスタライブ「ゴビのティーパーティ」",
+"words": [
+{
+"ja": "公式の",
+"note": "ポストの「公式Instagram」の「公式」。the official account で「公式アカウント」。",
+"w": "official"
+},
+{
+"ja": "ゲスト・客",
+"note": "ポストの「スペシャルゲスト」は special guest。",
+"w": "guest"
+},
+{
+"ja": "考え・感想",
+"note": "ポストの「感想」を thoughts で表しました。",
+"w": "thought"
+},
+{
+"ja": "ネタバレ",
+"note": "ポストの「ネタバレなし」は no spoilers。",
+"w": "spoiler"
+},
+{
+"ja": "招待する",
+"note": "ポストの「ご招待いたします」は invites。",
+"w": "invite"
+}
+]
+},
+{
+"added": "2026-12-23T18:01",
+"addedAt": "2026-12-24T08:04",
+"cat": "anime",
+"gloss": {
+"about": "〜について",
+"also": "〜も",
+"and": "と",
+"art": "作画",
+"asks": "聞く",
+"ayanami": "綾波",
+"berserk": "暴走した",
+"but": "でも",
+"cloak": "マント",
+"code": "コード",
+"cool": "かっこいい",
+"cute": "かわいい",
+"evangelion": "ヱヴァンゲリヲン",
+"evangelion 2 0": "ヱヴァンゲリヲン新劇場版：破",
+"evangelion 2 0 for the first time": "『破』を初めて",
+"first": "最初の",
+"first time": "初めて",
+"for": "〜として",
+"from": "〜から",
+"good": "良い",
+"is": "〜です",
+"it": "それ",
+"kaworu": "カヲル",
+"marks": "記号（複数）",
+"missing": "無い",
+"new": "新しい（知らない）",
+"poster": "投稿者",
+"question": "疑問",
+"question marks": "「？」マーク",
+"reacts": "反応する",
+"says": "言っている",
+"scary": "怖い",
+"scene": "シーン",
+"second": "秒",
+"secret": "裏の・秘密の",
+"secret code": "裏コード",
+"shikinami": "式波",
+"shikinami and kaworu": "式波とカヲル",
+"the": "その",
+"the poster": "投稿者は",
+"the poster also": "投稿者はさらに",
+"the poster asks what is the secret code": "投稿者は「裏コードって何？」と聞く",
+"the poster asks what is the secret code it is": "投稿者は「裏コードって何？」と聞き、それは〜",
+"the poster is unhappy about the missing cloak but the art": "投稿者はマントが無いのが不満だが、作画は",
+"the poster is unhappy about the missing cloak but the art is": "投稿者はマントが無いのが不満だが、作画は〜",
+"the poster says the berserk unit-01 is": "投稿者は暴走初号機は〜と言う",
+"the poster says the berserk unit-01 is too": "投稿者は暴走初号機は〜すぎると言う",
+"the poster says this ayanami": "投稿者はこの綾波は〜と言う",
+"the poster says this ayanami is too": "投稿者はこの綾波は〜すぎると言う",
+"the scene was new to the poster": "そのシーンは投稿者にとって新しかった",
+"the scene was new to the poster from the": "そのシーンは投稿者にとって〜から新しかった",
+"this": "この",
+"time": "回",
+"to": "〜にとって",
+"to shikinami and kaworu with question marks": "式波とカヲルに「？」で",
+"too": "〜すぎる",
+"unhappy": "不満な",
+"unit-01": "初号機",
+"was": "〜だった",
+"watched": "見た",
+"what": "何",
+"with": "〜で"
+},
+"grad": [
+{
+"q1": "{The poster} は、{Evangelion} を初めて見ました。",
+"q2": "{The poster} は、{Evangelion 2.0} を、{first time} 見ました。",
+"q3": "{The poster} 見た {Evangelion 2.0 for the first time.}"
+},
+{
+"q1": "最初の {second} から、投稿者の知らない {scene} でした。",
+"q2": "{The scene was new to the poster}、最初の {second} から。",
+"q3": "{The scene was new to the poster from the} 最初の {second.}"
+},
+{
+"q1": "{The poster} は、{cloak} が無いのは不満ですが、{art} は良いです。",
+"q2": "{The poster is unhappy about the missing cloak, but the art} は良いです。",
+"q3": "{The poster is unhappy about the missing cloak, but the art is} 良い。"
+},
+{
+"q1": "{The poster} は、この {Ayanami} はかわいすぎると言っています。",
+"q2": "{The poster says this Ayanami} は、かわいすぎる。",
+"q3": "{The poster says this Ayanami is too} かわいい。"
+},
+{
+"q1": "「{secret code} って何？」と {poster} は聞き、「怖い」と言っています。",
+"q2": "{The poster asks, What is the secret code?} 「怖い」と。",
+"q3": "{The poster asks, What is the secret code? It is} 怖い。"
+},
+{
+"q1": "{The poster} は、{berserk} 初号機はかっこよすぎると言っています。",
+"q2": "{The poster says the berserk Unit-01 is} かっこよすぎる。",
+"q3": "{The poster says the berserk Unit-01 is too} かっこいい。"
+},
+{
+"q1": "{Shikinami} とカヲルにも、{question marks} で反応しています。",
+"q2": "{The poster also} 反応します、{Shikinami and Kaworu} に、{question marks} で。",
+"q3": "{The poster also} 反応する {to Shikinami and Kaworu with question marks.}"
+}
+],
+"grammar": {
+"body": "知らないものを聞くときは What is 〜? と言います。「それは何？」は What is that? です。こたえるときは It is 〜. と言います。",
+"ex": [
+{
+"en": "What is this snack?",
+"ja": "このおかしは何ですか？"
+},
+{
+"en": "What is a secret code?",
+"ja": "裏コードって何ですか？"
+}
+],
+"title": "What is 〜?「〜って何？」"
+},
+"id": "20261223-eva-ha-first-watch",
+"level": 2,
+"lines": [
+{
+"en": "The poster watched Evangelion 2.0 for the first time.",
+"ja": "投稿者は、『ヱヴァンゲリヲン新劇場版：破』を初めて見ました。",
+"mix": "{poster} は、『ヱヴァンゲリヲン新劇場版：破』を初めて見ました。"
+},
+{
+"en": "The scene was new to the poster from the first second.",
+"ja": "最初の1秒から、投稿者の知らないシーンでした。",
+"mix": "最初の1秒から、投稿者の知らない {scene} でした。"
+},
+{
+"en": "The poster is unhappy about the missing cloak, but the art is good.",
+"ja": "ボロマントが無いのは不満ですが、作画は良いです。",
+"mix": "{cloak} が無いのは不満ですが、{art} は良いです。"
+},
+{
+"en": "The poster says this Ayanami is too cute.",
+"ja": "投稿者は、この綾波はかわいすぎると言っています。",
+"mix": "投稿者は、この {Ayanami} はかわいすぎると言っています。"
+},
+{
+"en": "The poster asks, What is the secret code? It is scary.",
+"ja": "「裏コードって何？」と投稿者は聞き、「怖い」と言っています。",
+"mix": "「{secret code} って何？」と投稿者は聞き、「怖い」と言っています。"
+},
+{
+"en": "The poster says the berserk Unit-01 is too cool.",
+"ja": "投稿者は、暴走した初号機はかっこよすぎると言っています。",
+"mix": "投稿者は、{berserk} 初号機はかっこよすぎると言っています。"
+},
+{
+"en": "The poster also reacts to Shikinami and Kaworu with question marks.",
+"ja": "投稿者は、式波とカヲルにも「？」で反応しています。",
+"mix": "投稿者は、式波とカヲルにも {question marks} で反応しています。"
+}
+],
+"post": {
+"account": "Fs1wPwfxEb31533",
+"date": "2026-12-23",
+"likes": 486,
+"name": "パワードティターン⚔️",
+"url": "https://x.com/Fs1wPwfxEb31533/status/2135662150333125102"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"カヲル",
+"綾波",
+"式波"
+],
+"q": "投稿者が「かわいすぎる」と言っているのは、だれですか？",
+"why": "4つ目の文に this Ayanami is too cute とあります。"
+},
+{
+"a": 0,
+"choices": [
+"怖い",
+"うれしい",
+"おいしい"
+],
+"q": "scary の意味は？",
+"why": "5つ目の文の It is scary は「怖い」と言っています。"
+},
+{
+"a": 2,
+"choices": [
+"Who",
+"Where",
+"What"
+],
+"q": "___ is a secret code?（裏コードって何？）",
+"why": "「〜って何？」は What is 〜? です。"
+}
+],
+"summary": "初めて『ヱヴァンゲリヲン新劇場版：破』を見た人の、実況ふうの感想メモです。知らないシーンから始まり、作画の良さや綾波のかわいさ、暴走初号機のかっこよさにおどろいています。式波やカヲルにも「？」と反応しています。",
+"talk": {
+"hint": "I want to watch ___.",
+"ja": "つぎはどのアニメを見たいですか？",
+"q": "What anime do you want to watch next?"
+},
+"title": "初めて『ヱヴァ新劇場版：破』を見た人の感想メモ",
+"words": [
+{
+"ja": "場面・シーン",
+"note": "ポストの「知らないシーン」は a scene（ここは the scene）。",
+"w": "scene"
+},
+{
+"ja": "かわいい",
+"note": "ポストの「可愛すぎる」は too cute。",
+"w": "cute"
+},
+{
+"ja": "怖い",
+"note": "ポストの「怖」は scary。",
+"w": "scary"
+},
+{
+"ja": "暴走した",
+"note": "ポストの「暴走」を berserk で表しました。",
+"w": "berserk"
+},
+{
+"ja": "反応する",
+"note": "ポストの「式波…？」「カヲル君…？」への反応を reacts to で表しました。",
+"w": "react"
+}
+]
+},
+{
+"added": "2026-12-23T18:01",
+"addedAt": "2026-12-24T08:04",
+"cat": "anime",
+"gloss": {
+"10 million": "1,000万",
+"a": "ひとつの",
+"aim": "ねらう",
+"all": "すべて",
+"and": "〜と・そして",
+"coming": "やってくる（comeの進行形）",
+"copies": "部・冊（copyの複数形）",
+"else": "ほかの",
+"february": "2月",
+"for": "〜のための",
+"gold": "金の",
+"gold medal": "金メダル",
+"has": "〜している・持っている",
+"hot": "熱い",
+"ice": "氷",
+"is": "〜です",
+"japan": "日本",
+"main": "主な・本の",
+"main visual": "本ビジュアル",
+"manga": "マンガ",
+"medal": "メダル",
+"medalist": "メダリスト（作品名）",
+"million": "100万",
+"more": "もっと・さらに",
+"movie": "映画",
+"new": "新しい",
+"nothing": "何も〜ない",
+"on": "〜に（日付）・〜の上の",
+"on february 19 2027": "2027年2月19日に",
+"opens": "公開される・始まる",
+"original": "オリジナルの・もとの",
+"over": "〜じゅうで",
+"says": "〜と言っている",
+"screen": "スクリーン",
+"sold": "売れた（sellの過去分詞）",
+"story": "物語",
+"tagline": "キャッチコピー",
+"than": "〜より",
+"the": "その",
+"the movie": "その映画",
+"the movie medalist has": "劇場版『メダリスト』には〜がある",
+"the movie medalist has a": "劇場版『メダリスト』には〜がある",
+"the movie opens": "映画が公開される",
+"the original manga has sold": "原作マンガは売れた",
+"the original manga has sold more than 10 million": "原作マンガは1,000万を超えて売れた",
+"the tagline": "キャッチコピー",
+"the tagline says": "キャッチコピーは〜と言っている",
+"the tagline says they aim for the gold medal and": "キャッチコピーは「金メダルをねらう、そして〜」",
+"they": "かれら・それら",
+"they aim for the gold medal": "かれらは金メダルをねらう",
+"this": "この",
+"this hot story": "この熱い物語",
+"this hot story on the ice is coming": "氷上のこの熱い物語がやってくる",
+"this hot story on the ice is coming to the": "氷上のこの熱い物語が〜にやってくる",
+"to": "〜まで・〜へ",
+"visual": "ビジュアル・絵柄"
+},
+"grad": [
+{
+"q1": "{The movie} 『メダリスト』の本 {visual} が公開されました。",
+"q2": "{The movie Medalist has} 新しい {main visual} が。",
+"q3": "{The movie Medalist has a} 新しい {main visual.}"
+},
+{
+"q1": "{The tagline} は「狙うは {gold medal}、ただひとつ。」と言っています。",
+"q2": "{The tagline says} 「{they aim for the gold medal}、ただひとつ。」",
+"q3": "{The tagline says they aim for the gold medal and} ほかにない。"
+},
+{
+"q1": "原作 {manga} は、累計 {10 million} 部をこえました。",
+"q2": "{The original manga has sold} 累計 {10 million} 部以上。",
+"q3": "{The original manga has sold more than 10 million} 部。"
+},
+{
+"q1": "{This hot story} on the ice は、スクリーンにやってきます。",
+"q2": "{This hot story on the ice is coming} スクリーンに。",
+"q3": "{This hot story on the ice is coming to the} スクリーン。"
+},
+{
+"q1": "{The movie} は、2027年2月19日に全国で公開されます。",
+"q2": "{The movie opens} 全国で、2027年2月19日に。",
+"q3": "{The movie opens} 全国 {on February 19, 2027.}"
+}
+],
+"grammar": {
+"body": "「〜をねらう」は aim for 〜 と言います。ねらうものを for のあとに置きます。they aim for the gold medal で「かれらは金メダルをねらう」。",
+"ex": [
+{
+"en": "We aim for the top.",
+"ja": "私たちは一番をねらっています。"
+},
+{
+"en": "She aims for a new record.",
+"ja": "彼女は新記録をねらっています。"
+}
+],
+"title": "aim for 〜「〜をねらう」"
+},
+"id": "20261223-medalist-movie-visual",
+"level": 2,
+"lines": [
+{
+"en": "The movie Medalist has a new main visual.",
+"ja": "劇場版『メダリスト』の本ビジュアルが公開されました。",
+"mix": "劇場版『メダリスト』の本 {visual} が公開されました。"
+},
+{
+"en": "The tagline says they aim for the gold medal and nothing else.",
+"ja": "キャッチコピーは「狙うは金メダル、ただひとつ。」と言っています。",
+"mix": "{tagline} は「狙うは金メダル、ただひとつ。」と言っています。"
+},
+{
+"en": "The original manga has sold more than 10 million copies.",
+"ja": "原作マンガは、累計1,000万部をこえました。",
+"mix": "原作 {manga} は、累計1,000万部をこえました。"
+},
+{
+"en": "This hot story on the ice is coming to the screen.",
+"ja": "氷上の熱い物語が、スクリーンにやってきます。",
+"mix": "氷上の熱い {story} が、スクリーンにやってきます。"
+},
+{
+"en": "The movie opens all over Japan on February 19, 2027.",
+"ja": "映画は、2027年2月19日に全国で公開されます。",
+"mix": "{movie} は、2027年2月19日に全国で公開されます。"
+}
+],
+"post": {
+"account": "medalist_PR",
+"date": "2026-12-23",
+"likes": 27415,
+"name": "劇場版『メダリスト』公式",
+"url": "https://x.com/medalist_PR/status/2135661942379327957"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"1,000万部をこえた",
+"100万部",
+"10万部"
+],
+"q": "原作マンガは、どのくらい売れましたか？",
+"why": "3文目に has sold more than 10 million copies とあります。10 million は1,000万です。"
+},
+{
+"a": 1,
+"choices": [
+"映画館",
+"キャッチコピー",
+"ポスター"
+],
+"q": "tagline の意味は？",
+"why": "tagline は宣伝のための短い一言、「キャッチコピー」です。"
+},
+{
+"a": 1,
+"choices": [
+"look",
+"aim",
+"make"
+],
+"q": "They ___ for the gold medal.（金メダルをねらう）",
+"why": "「〜をねらう」は aim for 〜 です。"
+}
+],
+"series": "medalist",
+"summary": "劇場版『メダリスト』の本ビジュアルが公開されました。キャッチコピーは「狙うは金メダル、ただひとつ」。原作は累計1,000万部をこえ、氷の上の熱い物語が2027年2月19日から全国で公開されます。",
+"talk": {
+"hint": "I like to watch ___ because ___.",
+"ja": "どのスポーツを見るのが好きですか？",
+"q": "Which sport do you like to watch?"
+},
+"title": "劇場版『メダリスト』本ビジュアル公開、2月19日ロードショー",
+"words": [
+{
+"ja": "本ビジュアル",
+"note": "ポストの「本ビジュアル公開」。visual は「ビジュアル・絵柄」。",
+"w": "main visual"
+},
+{
+"ja": "キャッチコピー",
+"note": "ポストの「狙うは金メダル、ただひとつ」のような宣伝の一言。",
+"w": "tagline"
+},
+{
+"ja": "〜をねらう",
+"note": "ポストの「狙う」は aim for。",
+"w": "aim for"
+},
+{
+"ja": "（本の）部・冊",
+"note": "ポストの「1,000万部」は 10 million copies。copy の複数形 copies。",
+"w": "copy"
+},
+{
+"ja": "スクリーン・画面",
+"note": "ポストの「スクリーンへ」。on the screen なら「画面に」。",
+"w": "screen"
+}
+]
+},
+{
+"added": "2026-12-23T18:00",
+"addedAt": "2026-12-24T08:04",
+"cat": "manga",
+"gloss": {
+"a": "1つの",
+"a collaboration cafe": "コラボカフェ",
+"a reservation": "予約",
+"a reservation on the sweets paradise app": "スイパラのアプリでの予約",
+"and": "と・そして",
+"app": "アプリ",
+"at": "〜に（時刻）",
+"at midnight on december 24": "12月24日の夜0時に",
+"cafe": "カフェ",
+"can": "〜できる",
+"check": "チェックする",
+"collaboration": "コラボ",
+"collaboration cafe": "コラボカフェ",
+"day": "日",
+"december": "12月",
+"december 24": "12月24日",
+"do": "〜する（否定文の助動詞）",
+"do not": "〜しないで",
+"first": "最初の",
+"first day": "初日",
+"for": "〜の（ための）",
+"forget": "忘れる",
+"have": "〜をやる・持つ",
+"make": "する・つくる",
+"midnight": "真夜中・夜の0時",
+"not": "〜ない",
+"of": "〜の",
+"on": "〜に（日付）",
+"paradise": "パラダイス（店名の一部）",
+"reservation": "予約",
+"reservations": "予約（複数形）",
+"soon": "もうすぐ",
+"start": "始まる",
+"sweets": "スイーツ（店名の一部）",
+"sweets paradise": "スイーツパラダイス（スイパラ）",
+"the": "その",
+"the app": "アプリ",
+"the reservations for the first day of the cafe": "カフェの初日の予約",
+"the reservations for the first day of the cafe will": "カフェの初日の予約は〜する",
+"the reservations will": "予約は〜する",
+"to": "〜すること",
+"to check the app": "アプリをチェックすること",
+"trigger": "トリガー（作品名の一部）",
+"will": "〜するだろう",
+"world": "ワールド（作品名の一部）",
+"world trigger and sweets paradise": "ワールドトリガーとスイーツパラダイス",
+"you": "あなたは",
+"you can": "あなたは〜できる"
+},
+"grad": [
+{
+"q1": "ワールドトリガーとスイーツパラダイスは、{collaboration cafe} をやります。",
+"q2": "{World Trigger and Sweets Paradise} は、{collaboration cafe} をやります。",
+"q3": "{World Trigger and Sweets Paradise} やる {a collaboration cafe.}"
+},
+{
+"q1": "{cafe} の {first day} の {reservations} が、もうすぐ始まります。",
+"q2": "{The reservations for the first day of the cafe} が、もうすぐ始まります。",
+"q3": "{The reservations for the first day of the cafe will} 始まる {soon.}"
+},
+{
+"q1": "予約は、{December 24} の {midnight} に始まります。",
+"q2": "{The reservations will}、{December 24} の {midnight} に始まります。",
+"q3": "{The reservations will} 始まる {at midnight on December 24.}"
+},
+{
+"q1": "{Sweets Paradise} の {app} から予約できます。",
+"q2": "{You can} {a reservation} を、{Sweets Paradise} の {app} で。",
+"q3": "{You can} する {a reservation on the Sweets Paradise app.}"
+},
+{
+"q1": "{app} の {check} を忘れないでね！",
+"q2": "{Do not} 忘れずに、{check} {the app} を！",
+"q3": "{Do not} 忘れる {to check the app!}"
+}
+],
+"grammar": {
+"body": "「忘れずに〜してね」は Do not forget to のあとに動詞の原形を置きます。人にお願いするときのやさしい言い方です。",
+"ex": [
+{
+"en": "Do not forget to bring your ticket.",
+"ja": "チケットを持ってくるのを忘れないでね。"
+},
+{
+"en": "Do not forget to read the news.",
+"ja": "ニュースを読むのを忘れないでね。"
+}
+],
+"title": "Do not forget to ～「〜するのを忘れないで」"
+},
+"id": "20261223-worldtrigger-sweets-paradise",
+"level": 1,
+"lines": [
+{
+"en": "World Trigger and Sweets Paradise have a collaboration cafe.",
+"ja": "ワールドトリガーとスイーツパラダイスは、コラボカフェをやります。",
+"mix": "ワールドトリガーとスイーツパラダイスは、{cafe} をやります。"
+},
+{
+"en": "The reservations for the first day of the cafe will start soon.",
+"ja": "カフェの初日の予約が、もうすぐ始まります。",
+"mix": "{cafe} の初日の {reservations} が、もうすぐ始まります。"
+},
+{
+"en": "The reservations will start at midnight on December 24.",
+"ja": "予約は、12月24日の真夜中に始まります。",
+"mix": "予約は、12月24日の {midnight} に始まります。"
+},
+{
+"en": "You can make a reservation on the Sweets Paradise app.",
+"ja": "スイパラのアプリから予約できます。",
+"mix": "スイパラの {app} から予約できます。"
+},
+{
+"en": "Do not forget to check the app!",
+"ja": "アプリのチェックを忘れないでね！",
+"mix": "{app} のチェックを忘れないでね！"
+}
+],
+"post": {
+"account": "SP_collabo",
+"date": "2026-12-23",
+"likes": 2428,
+"name": "スイーツパラダイスコラボ【公式】",
+"url": "https://x.com/SP_collabo/status/2135661691400601912"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"12月24日の真夜中",
+"12月23日の昼",
+"12月25日の朝"
+],
+"q": "予約が始まるのは、いつ？",
+"why": "3文目に at midnight on December 24 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"真昼",
+"朝",
+"真夜中・夜の0時"
+],
+"q": "midnight の意味は？",
+"why": "midnight は「真夜中・夜の0時」。日付が変わる時間です。"
+},
+{
+"a": 1,
+"choices": [
+"forgot",
+"forget",
+"forgets"
+],
+"q": "Do not ___ to check the app!（忘れずにチェックしてね）",
+"why": "Do not のあとは動詞の原形（forget）を使います。"
+}
+],
+"series": "worldtrigger",
+"summary": "ワールドトリガー×SWEETS PARADISEのコラボカフェの、初日の予約が日付の変わる12月24日0時から始まります。スイパラアプリから予約できるので、忘れずにチェックしてね、と呼びかけています。",
+"talk": {
+"hint": "Yes, I do. I like ___. / No, I do not.",
+"ja": "スイーツのカフェはすきですか？",
+"q": "Do you like sweets cafes?"
+},
+"title": "ワールドトリガー×スイパラ、初日の予約は12/24の0時から",
+"words": [
+{
+"ja": "予約",
+"note": "ポストの「ご予約」は reservation。make a reservation で「予約する」。",
+"w": "reservation"
+},
+{
+"ja": "コラボ・共同の企画",
+"note": "ポストの「コラボカフェ」は collaboration cafe。",
+"w": "collaboration"
+},
+{
+"ja": "真夜中・夜の0時",
+"note": "ポストの「日付の変わる0時」を midnight で表しました。",
+"w": "midnight"
+},
+{
+"ja": "アプリ",
+"note": "ポストの「スイパラアプリ」は the Sweets Paradise app。application の短い形。",
+"w": "app"
+},
+{
+"ja": "忘れる",
+"note": "ポストの「忘れずに」は Do not forget to ～。",
+"w": "forget"
+}
+]
+},
+{
+"added": "2026-12-23T17:30",
+"addedAt": "2026-12-24T08:04",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"about": "約",
+"after": "〜のあとで",
+"and": "そして",
+"angeles": "アンジェルス",
+"booth": "ブース",
+"brad": "ブラッド",
+"brad pitt": "ブラッド・ピット",
+"brad pitt stars in it": "ブラッド・ピットが主演する",
+"brad pitt stars in it and david fincher": "ブラッド・ピットが主演し、デヴィッド・フィンチャーが",
+"cliff": "クリフ",
+"cliff booth": "クリフ・ブース",
+"david": "デヴィッド",
+"david fincher": "デヴィッド・フィンチャー",
+"directed": "監督した",
+"eight": "8",
+"eight years after once upon a time in hollywood": "『ワンス・アポン・ア・タイム・イン・ハリウッド』の8年後",
+"fincher": "フィンチャー",
+"for": "〜の（ための）",
+"further": "さらなる（furtherの形）",
+"has": "〜した（現在完了）",
+"hollywood": "ハリウッド",
+"in": "〜に・〜で",
+"is": "〜である",
+"it": "それ（映画）",
+"los": "ロス",
+"los angeles": "ロサンゼルス",
+"misadventures": "災難・思わぬ出来事（複数）",
+"movie": "映画",
+"netflix": "ネットフリックス",
+"not": "〜ない",
+"of": "〜の",
+"on": "〜で",
+"on netflix": "Netflixで",
+"once": "かつて",
+"only": "〜だけ",
+"over": "終わって",
+"pitt": "ピット",
+"quentin": "クエンティン",
+"quentin tarantino": "クエンティン・タランティーノ",
+"quentin tarantino wrote the script": "クエンティン・タランティーノが脚本を書いた",
+"quentin tarantino wrote the script for the": "クエンティン・タランティーノが〜の脚本を書いた",
+"script": "脚本",
+"set": "舞台になっている",
+"stars": "主演する",
+"started": "始めた",
+"story": "物語",
+"streaming": "配信すること",
+"tarantino": "タランティーノ",
+"the": "その",
+"the netflix movie": "そのNetflix映画",
+"the netflix movie the further misadventures of cliff booth has started streaming": "Netflix映画『ザ・ファーザー…』が配信を始めた",
+"the netflix movie the further misadventures of cliff booth has started streaming worldwide": "Netflix映画『ザ・ファーザー…』が世界中で配信を始めた",
+"the story": "物語",
+"the story is set in los angeles in 1977": "物語は1977年のロサンゼルスが舞台",
+"the story of cliff booth is": "クリフ・ブースの物語は〜",
+"the story of cliff booth is not over": "クリフ・ブースの物語は終わっていない",
+"time": "時",
+"upon": "〜の上に",
+"worldwide": "世界中で",
+"wrote": "書いた",
+"years": "年",
+"yet": "まだ"
+},
+"grad": [
+{
+"q1": "{The Netflix movie} 『ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース』の {worldwide} 独占配信が始まりました。",
+"q2": "{The Netflix movie The Further Misadventures of Cliff Booth has started streaming} 、{worldwide} 独占で。",
+"q3": "{The Netflix movie The Further Misadventures of Cliff Booth has started streaming worldwide,} 独占 {on Netflix.}"
+},
+{
+"q1": "{Brad Pitt} が主演、{David Fincher} が監督です。",
+"q2": "{Brad Pitt stars in it}、そして {David Fincher} が監督しました。",
+"q3": "{Brad Pitt stars in it, and David Fincher} 監督した {it.}"
+},
+{
+"q1": "この映画の {script} は、{Quentin Tarantino} が書きました。",
+"q2": "{Quentin Tarantino wrote the script} 、この映画の。",
+"q3": "{Quentin Tarantino wrote the script for the} 映画。"
+},
+{
+"q1": "{The story} は {1977} 年の {Los Angeles} で、『ワンス・アポン・ア・タイム・イン・ハリウッド』の約8年後です。",
+"q2": "{The story is set in Los Angeles in 1977}、『ワンス・アポン・ア・タイム・イン・ハリウッド』の約8年後です。",
+"q3": "{The story is set in Los Angeles in 1977,} 約 {eight years after Once Upon a Time in Hollywood.}"
+},
+{
+"q1": "{Cliff Booth} の {story} は、まだ終わっていません。",
+"q2": "{The story of Cliff Booth is} まだ終わっていません。",
+"q3": "{The story of Cliff Booth is not over} まだ。"
+}
+],
+"grammar": {
+"body": "「〜の物語」は the story of 〜 と言います。of のあとに人や作品の名前を置きます。「まだ終わっていない」は is not over yet です。",
+"ex": [
+{
+"en": "This is the story of a young boy.",
+"ja": "これは、ある少年の物語です。"
+},
+{
+"en": "I like the story of Cinderella.",
+"ja": "私はシンデレラの物語が好きです。"
+}
+],
+"title": "the story of ＋ 人「〜の物語」"
+},
+"id": "20261223-netflix-cliff-booth",
+"level": 3,
+"lines": [
+{
+"en": "The Netflix movie The Further Misadventures of Cliff Booth has started streaming worldwide, only on Netflix.",
+"ja": "Netflix映画『ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース』の世界独占配信が始まりました。",
+"mix": "Netflix {movie} 『ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース』の {worldwide} 独占配信が始まりました。"
+},
+{
+"en": "Brad Pitt stars in it, and David Fincher directed it.",
+"ja": "主演はブラッド・ピット、監督はデヴィッド・フィンチャーです。",
+"mix": "{Brad Pitt} が主演、デヴィッド・フィンチャーが監督です。"
+},
+{
+"en": "Quentin Tarantino wrote the script for the movie.",
+"ja": "この映画の脚本は、クエンティン・タランティーノが書きました。",
+"mix": "この映画の {script} は、クエンティン・タランティーノが書きました。"
+},
+{
+"en": "The story is set in Los Angeles in 1977, about eight years after Once Upon a Time in Hollywood.",
+"ja": "舞台は1977年のロサンゼルスで、『ワンス・アポン・ア・タイム・イン・ハリウッド』の約8年後です。",
+"mix": "舞台は1977年の {Los Angeles} で、『ワンス・アポン・ア・タイム・イン・ハリウッド』の約8年後です。"
+},
+{
+"en": "The story of Cliff Booth is not over yet.",
+"ja": "クリフ・ブースの物語は、まだ終わっていません。",
+"mix": "クリフ・ブースの {story} は、まだ終わっていません。"
+}
+],
+"post": {
+"account": "NetflixJP",
+"date": "2026-12-23",
+"likes": 1102,
+"name": "Netflix Japan | ネットフリックス",
+"url": "https://x.com/NetflixJP/status/2135654143771455592"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"2026年の東京",
+"1977年のロサンゼルス",
+"1969年のパリ"
+],
+"q": "この映画の舞台は、いつ、どこですか？",
+"why": "4つ目の文に is set in Los Angeles in 1977 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"ひとりで",
+"毎日",
+"世界中で"
+],
+"q": "worldwide の意味は？",
+"why": "worldwide は「世界中で」。1つ目の文の「世界独占配信」の「世界」にあたります。"
+},
+{
+"a": 0,
+"choices": [
+"of",
+"at",
+"on"
+],
+"q": "This is the story ___ a young boy.（ある少年の物語）",
+"why": "「〜の物語」は the story of 〜 です。"
+}
+],
+"summary": "Netflix映画『ザ・ファーザー・ミスアドベンチャー・オブ・クリフ・ブース』の世界独占配信が始まりました。主演はブラッド・ピット、監督はデヴィッド・フィンチャー、脚本はクエンティン・タランティーノです。舞台は『ワンス・アポン・ア・タイム・イン・ハリウッド』の約8年後、1977年のロサンゼルスです。",
+"talk": {
+"hint": "I like ___.",
+"ja": "どの映画スターが好きですか？",
+"q": "Which movie star do you like?"
+},
+"title": "Netflix映画『クリフ・ブース』世界独占配信スタート",
+"toeic": [
+{
+"a": 0,
+"cat": "前置詞・接続詞",
+"ch": [
+"after",
+"later",
+"since",
+"ago"
+],
+"chx": [
+"(A) after＝前置詞「〜のあとで」。eight years after 〜 で「〜の8年後」◯",
+"(B) later＝副詞。eight years later なら言えるが、後ろに名詞を続けられない ✕",
+"(C) since＝「〜から（ずっと）」。過去の1点から今までを表すので、この文の意味に合わない ✕",
+"(D) ago＝「（今から）〜前」。後ろに名詞を続けられない ✕"
+],
+"ja": "舞台は1977年のロサンゼルスで、『ワンス・アポン・ア・タイム・イン・ハリウッド』の約8年後です。",
+"lv": 2,
+"q": "The story is set in Los Angeles in 1977, about eight years ------- Once Upon a Time in Hollywood.",
+"steps": "① 空欄の前に eight years（8年）、後ろに映画の題名（名詞）。② 「〜の8年後」＝期間＋after＋名詞。③ later は副詞で、後ろに名詞を続けられない → ✕。④ since は「〜から」、ago は「〜前」で意味が合わない。",
+"struct": "主語 The story（物語は）／ 動詞 is set（舞台になっている）／ in Los Angeles in 1977（1977年のロサンゼルスで）／ about eight years after 〜（〜の約8年後）",
+"tip": "「〜の8年後」＝ 8 years after 〜（later は後ろに名詞を置けない）",
+"why": "「〜の○年後」は、期間のあとに after をおいて、そのあとに基準になるもの（ここでは映画名）を続けます。later は単独で使う副詞で、あとに名詞を続けられません。since は「〜から（ずっと）」、ago は「いまから〜前」で、意味が合いません。",
+"words": [
+{
+"m": "その",
+"r": "冠詞",
+"w": "The"
+},
+{
+"m": "物語",
+"r": "名詞（主語）",
+"w": "story"
+},
+{
+"m": "〜である",
+"r": "be動詞",
+"w": "is"
+},
+{
+"m": "設定されている",
+"r": "過去分詞（is set で受け身）",
+"w": "set"
+},
+{
+"m": "〜に・〜で",
+"r": "前置詞",
+"w": "in"
+},
+{
+"m": "ロサンゼルス",
+"r": "地名",
+"w": "Los Angeles"
+},
+{
+"m": "〜に",
+"r": "前置詞（年の前）",
+"w": "in"
+},
+{
+"m": "1977年",
+"r": "数（年）",
+"w": "1977"
+},
+{
+"m": "約",
+"r": "副詞（数の前）",
+"w": "about"
+},
+{
+"m": "8",
+"r": "数",
+"w": "eight"
+},
+{
+"m": "年",
+"r": "名詞（複数）",
+"w": "years"
+},
+{
+"ans": 1,
+"m": "〜のあとで",
+"r": "前置詞（← 空欄・正解）",
+"w": "after"
+},
+{
+"m": "ワンス・アポン・ア・タイム・イン・ハリウッド",
+"r": "映画の題名",
+"w": "Once Upon a Time in Hollywood"
+}
+]
+}
+],
+"words": [
+{
+"ja": "配信する",
+"note": "ポストの「配信スタート」は has started streaming。",
+"w": "stream"
+},
+{
+"ja": "世界中で",
+"note": "ポストの「世界独占配信」の「世界」にあたる語。",
+"w": "worldwide"
+},
+{
+"ja": "脚本",
+"note": "ポストの「脚本」は script。",
+"w": "script"
+},
+{
+"ja": "監督する",
+"note": "ポストの「監督」。「監督」という人は director。",
+"w": "direct"
+},
+{
+"ja": "（物語の）舞台になっている",
+"note": "ポストの「舞台は〜」は is set in 〜。",
+"w": "set"
+}
+]
+},
+{
+"added": "2026-12-23T16:00",
+"addedAt": "2026-12-24T08:04",
+"cat": "art",
+"gloss": {
+"40th": "40周年の",
+"alongside": "〜といっしょに・〜と並べて",
+"alongside hokusai's ukiyo-e prints": "北斎の浮世絵と並べて",
+"alongside hokusai's ukiyo-e prints and haniwa clay figures": "北斎の浮世絵や埴輪といっしょに",
+"and": "〜と・そして",
+"anniversary": "記念日・〜周年",
+"april": "4月",
+"at": "〜で",
+"at the tokyo national museum from january 8": "1月8日から東京国立博物館で",
+"be": "〜される（be heldなどで）",
+"building": "建物",
+"clay": "粘土の・土の",
+"cultural": "文化の",
+"cultural properties": "文化財",
+"exhibition": "展覧会",
+"famous": "有名な",
+"famous scenes": "名シーン",
+"famous scenes and music": "名シーンと音楽",
+"famous scenes and music from the": "〜の名シーンと音楽",
+"fantasy": "ファンタジー（作品名の一部）",
+"figures": "人形・像",
+"final": "ファイナル（作品名の一部）",
+"first": "最初の",
+"from": "〜から",
+"from january 8": "1月8日から",
+"from january 8 to april 4 2027": "2027年1月8日から4月4日まで",
+"games": "ゲーム（複数）",
+"haniwa": "埴輪",
+"haniwa clay figures": "埴輪（土の人形）",
+"has": "〜している・持っている",
+"held": "開催される（holdの過去分詞）",
+"hokusai's": "北斎の",
+"hyokeikan": "表慶館",
+"is": "〜です",
+"it": "それは",
+"it is the first time": "初めてのことです",
+"it is the first time that the series has": "シリーズが〜したのは初めてです",
+"january": "1月",
+"museum": "博物館",
+"music": "音楽",
+"national": "国立の",
+"numbered": "ナンバリングの・番号つきの",
+"of": "〜の",
+"prints": "版画",
+"properties": "財産・文化財",
+"run": "続く・開かれる",
+"scenes": "場面・シーン",
+"series": "シリーズ",
+"show": "見せる・展示する",
+"shown": "展示される（showの過去分詞）",
+"that": "〜ということ",
+"the": "その",
+"the exhibition": "その展覧会",
+"the exhibition will": "展覧会は〜する",
+"the final fantasy 40th anniversary exhibition will": "ファイナルファンタジー40周年記念展は〜する予定",
+"the games": "ゲームの世界",
+"the games will be": "ゲームは〜される",
+"the hyokeikan building of the museum will": "博物館の表慶館は〜する",
+"the series": "このシリーズ",
+"the series has": "このシリーズは〜してきた",
+"the tokyo national museum": "東京国立博物館",
+"time": "回・とき",
+"titles": "作品（titleの複数形）",
+"to": "〜まで・〜へ",
+"tokyo": "東京",
+"tokyo national museum": "東京国立博物館",
+"ukiyo-e": "浮世絵",
+"ukiyo-e prints": "浮世絵の版画",
+"will": "〜するだろう（未来）",
+"with": "〜と",
+"with cultural properties": "文化財と",
+"worked": "共演した・取り組んだ（workの過去分詞）"
+},
+"grad": [
+{
+"q1": "「ファイナルファンタジー40周年記念 {Exhibition}」が、1月8日から {Tokyo National Museum} で開催されます。",
+"q2": "{The Final Fantasy 40th Anniversary Exhibition will} 開催される、{the Tokyo National Museum} で、1月8日から。",
+"q3": "{The Final Fantasy 40th Anniversary Exhibition will} 開催される {at the Tokyo National Museum from January 8.}"
+},
+{
+"q1": "{The games} が、北斎の {ukiyo-e prints} や埴輪といっしょに展示されます。",
+"q2": "{The games} が、{alongside Hokusai's ukiyo-e prints} や {haniwa clay figures} と展示されます。",
+"q3": "{The games will be} 展示される {alongside Hokusai's ukiyo-e prints and haniwa clay figures.}"
+},
+{
+"q1": "{cultural properties} との共演は、{the series} では初めてです。",
+"q2": "{It is the first time} {the series has} 、{cultural properties} と共演。",
+"q3": "{It is the first time that the series has} 共演した {with cultural properties.}"
+},
+{
+"q1": "博物館の {Hyokeikan} では、ナンバリング作品の {famous scenes} と {music} が展示されます。",
+"q2": "{The Hyokeikan building of the museum will} 展示する {famous scenes and music}、ナンバリング作品の。",
+"q3": "{The Hyokeikan building of the museum will} 展示する {famous scenes and music from the} ナンバリング {titles.}"
+},
+{
+"q1": "{The exhibition} は、2027年1月8日から4月4日までです。",
+"q2": "{The exhibition will} 続く {from January 8} 4月4日まで、2027年。",
+"q3": "{The exhibition will} 続く {from January 8 to April 4, 2027.}"
+}
+],
+"grammar": {
+"body": "alongside は「〜のとなりに・〜といっしょに」の意味の前置詞です。ちがう種類のものを同じ場所に並べるときに使います。A is shown alongside B で「A は B と並べて展示される」。",
+"ex": [
+{
+"en": "The photos are displayed alongside the paintings.",
+"ja": "写真は絵画と並べて展示されています。"
+},
+{
+"en": "She worked alongside her friends.",
+"ja": "彼女は友人たちといっしょに働きました。"
+}
+],
+"title": "alongside 〜「〜と並んで・〜といっしょに」"
+},
+"id": "20261223-art-ff40-tnm",
+"level": 3,
+"lines": [
+{
+"en": "The Final Fantasy 40th Anniversary Exhibition will be held at the Tokyo National Museum from January 8.",
+"ja": "「ファイナルファンタジー40周年記念展」が、1月8日から東京国立博物館で開催されます。",
+"mix": "「ファイナルファンタジー40周年記念 {exhibition}」が、1月8日から東京国立 {museum} で開催されます。"
+},
+{
+"en": "The games will be shown alongside Hokusai's ukiyo-e prints and haniwa clay figures.",
+"ja": "ゲームの世界が、北斎の浮世絵や埴輪といっしょに展示されます。",
+"mix": "ゲームの世界が、北斎の {ukiyo-e prints} や埴輪といっしょに展示されます。"
+},
+{
+"en": "It is the first time that the series has worked with cultural properties.",
+"ja": "文化財との共演は、このシリーズでは初めてです。",
+"mix": "{cultural properties} との共演は、このシリーズでは初めてです。"
+},
+{
+"en": "The Hyokeikan building of the museum will show famous scenes and music from the numbered titles.",
+"ja": "博物館の表慶館では、ナンバリング作品の名シーンと音楽が展示されます。",
+"mix": "博物館の表慶館では、ナンバリング作品の {famous scenes} と音楽が展示されます。"
+},
+{
+"en": "The exhibition will run from January 8 to April 4, 2027.",
+"ja": "展覧会は、2027年1月8日から4月4日までです。",
+"mix": "{exhibition} は、2027年1月8日から4月4日までです。"
+}
+],
+"post": {
+"account": "TimeOutTokyoJP",
+"date": "2026-12-23",
+"likes": 5616,
+"name": "Time Out Tokyo JP",
+"url": "https://x.com/TimeOutTokyoJP/status/2135631561378672909"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"1月8日",
+"4月4日",
+"2月19日"
+],
+"q": "展覧会はいつ始まりますか？",
+"why": "1文目に from January 8 とあります。4月4日は終わる日です。"
+},
+{
+"a": 2,
+"choices": [
+"音楽を展示すること",
+"北斎の絵を見ること",
+"文化財といっしょに展示すること"
+],
+"q": "シリーズで初めてのことは？",
+"why": "3文目に the first time that the series has worked with cultural properties とあります。"
+},
+{
+"a": 0,
+"choices": [
+"alongside",
+"among of",
+"besides of"
+],
+"q": "The games will be shown ___ Hokusai's prints.（〜と並べて）",
+"why": "「〜と並べて」は alongside。あとにそのまま名詞を置きます。"
+}
+],
+"summary": "「ファイナルファンタジー40周年記念展」が、2027年1月8日から4月4日まで東京国立博物館の表慶館で開かれます。北斎の浮世絵や埴輪がゲームの世界と共演し、文化財とのコラボはシリーズで初めてです。",
+"talk": {
+"hint": "I like ___ the best because ___.",
+"ja": "どのゲームシリーズがいちばん好きですか？",
+"q": "Which game series do you like the best?"
+},
+"title": "「ファイナルファンタジー40周年記念展」が東京国立博物館で開催",
+"toeic": [
+{
+"a": 2,
+"cat": "動詞の形",
+"ch": [
+"holding",
+"hold",
+"held",
+"holds"
+],
+"chx": [
+"(A) holding＝-ing 形。will be holding だと「開催しているところだろう」になり、展覧会が主語では意味が合わない ✕",
+"(B) hold＝原形。will be のあとに原形は置けない ✕",
+"(C) held＝過去分詞。will be held で「開催される」◯",
+"(D) holds＝三人称単数の現在形。will be のあとには置けない ✕"
+],
+"ja": "「ファイナルファンタジー40周年記念展」が、1月8日から東京国立博物館で開催されます。",
+"lv": 1,
+"q": "The Final Fantasy 40th Anniversary Exhibition will be ------- at the Tokyo National Museum from January 8.",
+"steps": "① 空欄の前に will be、後ろに at the Tokyo National Museum。② 展覧会は「開催される」側なので受け身（be ＋ 過去分詞）。③ will be のあとに -ing や原形は置けない。④ hold の過去分詞 held を選ぶ。",
+"struct": "主語 The Final Fantasy 40th Anniversary Exhibition（ファイナルファンタジー40周年記念展は）／ 動詞 will be held（開催される）／ at the Tokyo National Museum（東京国立博物館で）／ from January 8（1月8日から）",
+"tip": "will be のあとの動詞は過去分詞で受け身（「〜される」）",
+"why": "空欄の前に will be があります。展覧会は「開催する」のではなく「開催される」ものなので、受け身（be ＋ 過去分詞）にします。hold（開く）の過去分詞 held が正解です。",
+"words": [
+{
+"m": "その",
+"r": "冠詞",
+"w": "The"
+},
+{
+"m": "ファイナルファンタジー",
+"r": "作品名",
+"w": "Final Fantasy"
+},
+{
+"m": "40番目の",
+"r": "序数（形容詞）",
+"w": "40th"
+},
+{
+"m": "記念日・〜周年",
+"r": "名詞",
+"w": "Anniversary"
+},
+{
+"m": "展覧会",
+"r": "名詞（主語）",
+"w": "Exhibition"
+},
+{
+"m": "〜だろう・〜する予定だ",
+"r": "助動詞（未来）",
+"w": "will"
+},
+{
+"m": "〜される（受け身の一部）",
+"r": "be動詞の原形",
+"w": "be"
+},
+{
+"ans": 1,
+"m": "開催された",
+"r": "過去分詞（will be held で受け身）（← 空欄・正解）",
+"w": "held"
+},
+{
+"m": "〜で",
+"r": "前置詞（場所）",
+"w": "at"
+},
+{
+"m": "その",
+"r": "冠詞",
+"w": "the"
+},
+{
+"m": "東京国立博物館",
+"r": "名詞（場所）",
+"w": "Tokyo National Museum"
+},
+{
+"m": "〜から",
+"r": "前置詞（始まりの日）",
+"w": "from"
+},
+{
+"m": "1月8日",
+"r": "日付",
+"w": "January 8"
+}
+]
+}
+],
+"toeic6": {
+"ja": "「ファイナルファンタジー40周年記念展」が、1月8日から東京国立博物館で開催されます。ゲームの世界が、北斎の浮世絵や埴輪といっしょに展示されます。文化財との共演は、このシリーズでは初めてです。博物館の表慶館では、ナンバリング作品の名シーンと音楽が展示されます。展覧会は、2027年1月8日から4月4日までです。",
+"kind": "post",
+"lv": 2,
+"qs": [
+{
+"a": 1,
+"ch": [
+"since",
+"from",
+"during",
+"within"
+],
+"chx": [
+"(A) since＝「〜以来」。過去から続く話で使い、未来の will be held とは合わない ✕",
+"(B) from＝「〜から」。始まりの日 January 8 に合う ◯",
+"(C) during＝「〜のあいだ」。あとに期間の名詞が必要で、日付とは合わない ✕",
+"(D) within＝「〜以内に」。日付の前には置かない ✕"
+],
+"type": "前置詞・接続詞",
+"why": "空欄のあとは January 8（日付）です。展覧会は1月8日に始まるので、始まりの日を表す from が正解です。since は過去から今までを表し、will be held（未来）と合いません。",
+"words": [
+{
+"m": "〜から",
+"w": "from"
+},
+{
+"m": "〜以来",
+"w": "since"
+},
+{
+"m": "〜のあいだ",
+"w": "during"
+},
+{
+"m": "〜以内に",
+"w": "within"
+},
+{
+"m": "開催される",
+"w": "held"
+}
+]
+},
+{
+"a": 0,
+"ch": [
+"has worked",
+"have worked",
+"working",
+"to work"
+],
+"chx": [
+"(A) has worked＝現在完了。主語 the series（単数）に合い、「初めてだ」の言い方にも合う ◯",
+"(B) have worked＝主語が複数のときの形。the series は単数なので ✕",
+"(C) working＝-ing 形だけでは動詞にならない ✕",
+"(D) to work＝that のあとに to 不定詞だけは置けない ✕"
+],
+"type": "動詞の形",
+"why": "前に the series（単数）があり、It is the first time that ... で「〜したのは初めてだ」と言うので、現在完了の has worked が正解です。主語が単数なので have ではなく has です。",
+"words": [
+{
+"m": "初めて",
+"w": "the first time"
+},
+{
+"m": "シリーズ（単数・複数同じ形）",
+"w": "series"
+},
+{
+"m": "（これまでに）共演した・取り組んだ",
+"w": "has worked"
+},
+{
+"m": "文化財",
+"w": "cultural properties"
+}
+]
+},
+{
+"a": 2,
+"ch": [
+"famously",
+"fame",
+"famous",
+"fames"
+],
+"chx": [
+"(A) famously＝副詞。名詞 scenes を説明できない ✕",
+"(B) fame＝名詞（名声）。scenes の前に置くと意味が合わない ✕",
+"(C) famous＝形容詞。scenes を説明して「名シーン」になる ◯",
+"(D) fames＝fame の複数形のような形で、ふつう使わない ✕"
+],
+"type": "品詞",
+"why": "空欄のあとは scenes（名詞）です。名詞を前から説明するのは形容詞なので、famous（有名な）が正解です。",
+"words": [
+{
+"m": "有名な",
+"w": "famous"
+},
+{
+"m": "場面・シーン",
+"w": "scenes"
+},
+{
+"m": "ナンバリング作品",
+"w": "numbered titles"
+},
+{
+"m": "名声",
+"w": "fame"
+}
+]
+},
+{
+"a": 2,
+"ch": [
+"by",
+"at",
+"to",
+"of"
+],
+"chx": [
+"(A) by＝「〜までに」。from とは組まない ✕",
+"(B) at＝「〜で」。日付の範囲を表せない ✕",
+"(C) to＝「〜まで」。from A to B で「A から B まで」◯",
+"(D) of＝「〜の」。範囲を表せない ✕"
+],
+"type": "前置詞・接続詞",
+"why": "from January 8 の形に合わせて、「1月8日から4月4日まで」と言うので、from A to B の to が正解です。",
+"words": [
+{
+"m": "A から B まで",
+"w": "from A to B"
+},
+{
+"m": "（催しが）続く",
+"w": "run"
+},
+{
+"m": "展覧会",
+"w": "exhibition"
+}
+]
+}
+],
+"sents": [
+{
+"en": "The Final Fantasy 40th Anniversary Exhibition will be held at the Tokyo National Museum from January 8.",
+"ja": "「ファイナルファンタジー40周年記念展」が、1月8日から東京国立博物館で開催されます。",
+"words": [
+{
+"m": "記念日・〜周年",
+"w": "anniversary"
+},
+{
+"m": "展覧会",
+"w": "exhibition"
+},
+{
+"m": "開催される",
+"w": "will be held"
+},
+{
+"m": "〜から",
+"w": "from"
+}
+]
+},
+{
+"en": "The games will be shown alongside Hokusai's ukiyo-e prints and haniwa clay figures.",
+"ja": "ゲームの世界が、北斎の浮世絵や埴輪といっしょに展示されます。",
+"words": [
+{
+"m": "〜といっしょに",
+"w": "alongside"
+},
+{
+"m": "版画",
+"w": "prints"
+},
+{
+"m": "埴輪",
+"w": "haniwa"
+},
+{
+"m": "土の人形",
+"w": "clay figures"
+}
+]
+},
+{
+"en": "It is the first time that the series has worked with cultural properties.",
+"ja": "文化財との共演は、このシリーズでは初めてです。",
+"words": [
+{
+"m": "初めて",
+"w": "the first time"
+},
+{
+"m": "シリーズ",
+"w": "series"
+},
+{
+"m": "〜と共演した",
+"w": "has worked with"
+},
+{
+"m": "文化財",
+"w": "cultural properties"
+}
+]
+},
+{
+"en": "The Hyokeikan building of the museum will show famous scenes and music from the numbered titles.",
+"ja": "博物館の表慶館では、ナンバリング作品の名シーンと音楽が展示されます。",
+"words": [
+{
+"m": "建物",
+"w": "building"
+},
+{
+"m": "有名な",
+"w": "famous"
+},
+{
+"m": "場面",
+"w": "scenes"
+},
+{
+"m": "ナンバリング作品",
+"w": "numbered titles"
+}
+]
+},
+{
+"en": "The exhibition will run from January 8 to April 4, 2027.",
+"ja": "展覧会は、2027年1月8日から4月4日までです。",
+"words": [
+{
+"m": "続く",
+"w": "run"
+},
+{
+"m": "A から B まで",
+"w": "from A to B"
+}
+]
+}
+],
+"text": "The Final Fantasy 40th Anniversary Exhibition will be held at the Tokyo National Museum [[1]] January 8. The games will be shown alongside Hokusai's ukiyo-e prints and haniwa clay figures. It is the first time that the series [[2]] with cultural properties. The Hyokeikan building of the museum will show [[3]] scenes and music from the numbered titles. The exhibition will run from January 8 [[4]] April 4, 2027.",
+"title": "「ファイナルファンタジー40周年記念展」が東京国立博物館で開催"
+},
+"words": [
+{
+"ja": "記念日・〜周年",
+"note": "ポストの「40周年」は 40th anniversary。",
+"w": "anniversary"
+},
+{
+"ja": "〜といっしょに・〜と並んで",
+"note": "ポストの「コラボ・共演」を、並べて展示すると読みかえて表しました。",
+"w": "alongside"
+},
+{
+"ja": "文化財",
+"note": "ポストの「文化財」。複数なら cultural properties。",
+"w": "cultural property"
+},
+{
+"ja": "場面・シーン",
+"note": "ポストの「名シーン」は famous scenes。",
+"w": "scene"
+},
+{
+"ja": "（催しが）続く・開かれる",
+"note": "展覧会が会期のあいだ続くことを run と言います。",
+"w": "run"
+}
+]
+},
+{
 "added": "2026-12-23T12:00",
 "addedAt": "2026-12-23T14:52",
 "cat": "art",
@@ -409,6 +2489,426 @@ window.LESSONS = [
 "ja": "人気のある",
 "note": "ポストの「人気アニメ」は popular anime。",
 "w": "popular"
+}
+]
+},
+{
+"added": "2026-12-23T10:11",
+"addedAt": "2026-12-24T08:04",
+"cat": "movie",
+"gloss": {
+"4 3": "4.3",
+"4 3 stars": "星4.3",
+"4 stars": "星4",
+"500 reviews": "500件のレビュー",
+"a": "1つの",
+"about": "およそ・〜くらい",
+"almost": "ほとんど",
+"almost no movies": "ほとんどの映画が〜ない",
+"almost no movies have": "ほとんどの映画に〜がない",
+"and": "そして",
+"asks": "聞く（askの3単現）",
+"conte": "コント（作品名の一部）",
+"even": "〜でさえ",
+"even princess mononoke": "『もののけ姫』でさえ",
+"even princess mononoke has": "『もののけ姫』でさえ〜がある",
+"go": "行く",
+"going": "進んでいる（go のing形）",
+"has": "〜がある・持っている",
+"have": "〜がある",
+"high": "高い",
+"high rating": "高い評価",
+"i": "私は",
+"is": "〜です・〜である",
+"it": "それは",
+"it has": "それには〜がある",
+"it has 500": "それには500の",
+"jinsei": "人生（作品名の一部）",
+"jinsei o kaeta conte": "『人生を変えたコント』",
+"jinsei o kaeta conte has a": "『人生を変えたコント』には〜がある",
+"kaeta": "変えた（作品名の一部）",
+"maybe": "もしかしたら",
+"mononoke": "もののけ（作品名の一部）",
+"more": "より多い",
+"movies": "映画（movieの複数形）",
+"no": "ひとつも〜ない",
+"o": "を（作品名の一部）",
+"on": "〜の上で（going onで「起きている」）",
+"poster": "投稿した人",
+"princess": "姫（作品名の一部）",
+"rating": "評価",
+"reviews": "レビュー（reviewの複数形）",
+"stars": "星（starの複数形）",
+"surprised": "おどろいている",
+"than": "〜より",
+"the": "その",
+"the poster": "投稿した人",
+"the poster is surprised": "投稿した人はおどろいている",
+"the poster is surprised and": "投稿した人はおどろいて、そして",
+"the poster thinks": "投稿した人は思っている",
+"the poster thinks maybe i will": "投稿した人は「もしかして〜しようかな」と思う",
+"thinks": "思う（thinkの3単現）",
+"very": "とても",
+"what": "何",
+"what is going on": "どうなってるの",
+"will": "〜しようかな（意志）"
+},
+"grad": [
+{
+"q1": "『人生を変えたコント』は、とても {high rating} があります。",
+"q2": "{Jinsei o Kaeta Conte} は、とても {high rating} があります。",
+"q3": "{Jinsei o Kaeta Conte has a} とても {high rating.}"
+},
+{
+"q1": "{500} 件以上の {reviews} があります。",
+"q2": "{It has 500} 以上の {reviews}。",
+"q3": "{It has} 以上 {500 reviews.}"
+},
+{
+"q1": "『もののけ姫』でも、{stars} は {4.3} くらいです。",
+"q2": "{Even Princess Mononoke} は {4.3 stars} くらいです。",
+"q3": "{Even Princess Mononoke has} くらい {4.3 stars.}"
+},
+{
+"q1": "{4 stars} 以上の {movies} は、ほとんどありません。",
+"q2": "{Almost no movies} は、{4 stars} 以上です。",
+"q3": "{Almost no movies have} 以上 {4 stars.}"
+},
+{
+"q1": "{The poster} は {surprised} で、「どうなってるの？」と聞いています。",
+"q2": "{The poster is surprised} と、「{What is going on?}」と聞いています。",
+"q3": "{The poster is surprised and} 聞く、{“What is going on?”}"
+},
+{
+"q1": "{The poster} は「行こうかな」と思っています。",
+"q2": "{The poster thinks,} 「行こうかな」",
+"q3": "{The poster thinks, “Maybe I will} 行く{.”}"
+}
+],
+"grammar": {
+"body": "「ほとんど〜ない」は almost no のあとに名詞を置きます。no があるので、動詞は ふつうの形で not はつけません。",
+"ex": [
+{
+"en": "Almost no students are here.",
+"ja": "ほとんど生徒はここにいません。"
+},
+{
+"en": "Almost no cats like water.",
+"ja": "水がすきなネコはほとんどいません。"
+}
+],
+"title": "Almost no ＋ 名詞「ほとんど〜ない」"
+},
+"id": "20261223-koshinozero-comedy-rating",
+"level": 1,
+"lines": [
+{
+"en": "Jinsei o Kaeta Conte has a very high rating.",
+"ja": "『人生を変えたコント』は、とても高い評価があります。",
+"mix": "『人生を変えたコント』は、とても高い {rating} があります。"
+},
+{
+"en": "It has more than 500 reviews.",
+"ja": "500件以上のレビューがあります。",
+"mix": "500件以上の {reviews} があります。"
+},
+{
+"en": "Even Princess Mononoke has about 4.3 stars.",
+"ja": "『もののけ姫』でも、星は4.3くらいです。",
+"mix": "『もののけ姫』でも、{stars} は4.3くらいです。"
+},
+{
+"en": "Almost no movies have more than 4 stars.",
+"ja": "星4以上の映画は、ほとんどありません。",
+"mix": "星4以上の {movies} は、ほとんどありません。"
+},
+{
+"en": "The poster is surprised and asks, “What is going on?”",
+"ja": "投稿者はおどろいて、「どうなってるの？」と聞いています。",
+"mix": "投稿者は {surprised} で、「どうなってるの？」と聞いています。"
+},
+{
+"en": "The poster thinks, “Maybe I will go.”",
+"ja": "投稿者は「行こうかな」と思っています。",
+"mix": "{poster} は「行こうかな」と思っています。"
+}
+],
+"post": {
+"account": "koshinozero",
+"date": "2026-12-23",
+"likes": 2150,
+"name": "コシノゼロオ",
+"url": "https://x.com/koshinozero/status/2135543835447140777"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"4.3",
+"4.7",
+"3.7"
+],
+"q": "『人生を変えたコント』の評価はいくつ？",
+"why": "1文目と2文目のあたりに、4.7 stars とあります。『もののけ姫』は4.3です。"
+},
+{
+"a": 2,
+"choices": [
+"映画館",
+"予約",
+"レビュー・感想"
+],
+"q": "review の意味は？",
+"why": "review は「レビュー・感想」。It has more than 500 reviews. と使われています。"
+},
+{
+"a": 0,
+"choices": [
+"movies",
+"movie",
+"a movie"
+],
+"q": "Almost no ___ have more than 4 stars.（★4以上の映画はほとんどない）",
+"why": "almost no のあとは、ふつう複数形の名詞（movies）にします。"
+}
+],
+"summary": "『人生を変えたコント』のレビュー評価が、500件以上で★4.7とすごく高くてびっくり。『もののけ姫』でも4.3くらいで、★4以上の映画はほとんど無いのに、どうなっているのか。投稿した人は「行こうかな」と思っています。",
+"talk": {
+"hint": "Yes, I do. / No, I do not. I ___.",
+"ja": "映画を見る前に、レビューを見ますか？",
+"q": "Do you check reviews before you watch a movie?"
+},
+"title": "『人生を変えたコント』の評価が★4.7、どうなってるの？",
+"words": [
+{
+"ja": "評価・点数",
+"note": "ポストの「評価★4.7」は rating of 4.7 stars。",
+"w": "rating"
+},
+{
+"ja": "レビュー・感想",
+"note": "ポストの「500以上レビュー」は500 reviews。",
+"w": "review"
+},
+{
+"ja": "星（★）",
+"note": "評価の★は star。4.7 stars のように複数形で言います。",
+"w": "star"
+},
+{
+"ja": "ほとんど〜ない",
+"note": "ポストの「ほとんど無い」を almost no ＋ 名詞で表しました。",
+"w": "almost no"
+},
+{
+"ja": "おどろいている",
+"note": "ポストの「どうなってんの！？」のおどろきを表すことば。",
+"w": "surprised"
+}
+]
+},
+{
+"added": "2026-12-23T08:03",
+"addedAt": "2026-12-24T08:04",
+"cat": "art",
+"gloss": {
+"150th": "150番目の",
+"150th anniversary": "150周年",
+"a": "ひとつの",
+"and": "〜と・そして",
+"anniversary": "記念日・〜周年",
+"at": "〜で",
+"be": "〜される（be heldなどで）",
+"celebration": "お祝い・記念",
+"dinosaur": "恐竜",
+"dinosaur expo": "恐竜博",
+"exhibition": "展覧会",
+"expo": "博覧会（exposition の短縮）",
+"first": "最初の",
+"for": "〜のための",
+"from": "〜から",
+"from march 13": "3月13日から",
+"from march 13 to june 13 2027": "2027年3月13日から6月13日まで",
+"held": "開催される（holdの過去分詞）",
+"in": "〜で（場所）",
+"in ueno": "上野で",
+"is": "〜です",
+"it": "それは",
+"it is": "それは〜です",
+"it is a special exhibition": "それは特別展です",
+"it is a special exhibition at the national museum of nature and": "国立科学博物館で開かれる特別展",
+"it is in": "それは〜にあたる",
+"japan": "日本",
+"june": "6月",
+"march": "3月",
+"museum": "博物館",
+"museum's": "博物館の",
+"national": "国立の",
+"nature": "自然",
+"of": "〜の",
+"of the museum's 150th anniversary": "博物館の開館150周年の",
+"real": "本物の・実物の",
+"real specimens": "実物の標本",
+"runs": "続く・開かれる",
+"science": "科学",
+"shown": "展示される（showの過去分詞）",
+"some": "いくつかの",
+"some real specimens will be shown": "実物の標本が展示される",
+"some real specimens will be shown in japan for": "実物の標本が日本で〜として展示される",
+"special": "特別な",
+"special exhibition": "特別展",
+"specimens": "標本（specimenの複数形）",
+"the": "その",
+"the dinosaur expo 2027 will": "恐竜博2027は〜する予定",
+"the dinosaur expo 2027 will be": "恐竜博2027は〜される",
+"the expo": "その博覧会",
+"the museum's 150th anniversary": "博物館の開館150周年",
+"time": "回・とき",
+"to": "〜まで・〜へ",
+"ueno": "上野",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "『{Dinosaur Expo}2027』が、{Ueno} で開催されます。",
+"q2": "{The Dinosaur Expo 2027 will} 開催される、{Ueno} で。",
+"q3": "{The Dinosaur Expo 2027 will be} 開かれる {in Ueno.}"
+},
+{
+"q1": "国立科学 {museum} で開かれる {special exhibition} です。",
+"q2": "{It is a special exhibition}、国立科学 {museum} で開かれる。",
+"q3": "{It is a special exhibition at the National Museum of Nature and} 科学。"
+},
+{
+"q1": "{museum's} 開館 {150th anniversary} を記念した展覧会です。",
+"q2": "{It is} 記念 {the museum's 150th anniversary}。",
+"q3": "{It is in} 記念 {of the museum's 150th anniversary.}"
+},
+{
+"q1": "日本で初めて公開される、{real specimens} もあります。",
+"q2": "{Some real specimens will be shown} 日本で初めて。",
+"q3": "{Some real specimens will be shown in Japan for} 初めて。"
+},
+{
+"q1": "{The expo} の会期は、2027年3月13日から6月13日までです。",
+"q2": "{The expo} 続く {from March 13} 6月13日まで、2027年。",
+"q3": "{The expo} 続く {from March 13 to June 13, 2027.}"
+}
+],
+"grammar": {
+"body": "「〜を記念して」は in celebration of 〜 と言います。of のあとに、お祝いする出来事（150周年など）を置きます。",
+"ex": [
+{
+"en": "We had a party in celebration of her birthday.",
+"ja": "私たちは彼女の誕生日を祝ってパーティーをしました。"
+},
+{
+"en": "The sale is in celebration of our 10th anniversary.",
+"ja": "このセールは10周年を記念したものです。"
+}
+],
+"title": "in celebration of 〜「〜を記念して」"
+},
+"id": "20261223-art-dinoexpo-2027",
+"level": 2,
+"lines": [
+{
+"en": "The Dinosaur Expo 2027 will be held in Ueno.",
+"ja": "『恐竜博2027』が、上野で開催されます。",
+"mix": "『恐竜博2027』が、{Ueno} で開催されます。"
+},
+{
+"en": "It is a special exhibition at the National Museum of Nature and Science.",
+"ja": "国立科学博物館で開かれる特別展です。",
+"mix": "国立科学博物館で開かれる {special exhibition} です。"
+},
+{
+"en": "It is in celebration of the museum's 150th anniversary.",
+"ja": "博物館の開館150周年を記念した展覧会です。",
+"mix": "博物館の開館 {150th anniversary} を記念した展覧会です。"
+},
+{
+"en": "Some real specimens will be shown in Japan for the first time.",
+"ja": "日本で初めて公開される、実物の標本もあります。",
+"mix": "日本で初めて公開される、実物の {specimens} もあります。"
+},
+{
+"en": "The expo runs from March 13 to June 13, 2027.",
+"ja": "会期は、2027年3月13日から6月13日までです。",
+"mix": "{expo} の会期は、2027年3月13日から6月13日までです。"
+}
+],
+"post": {
+"account": "TokyoArtBeat_JP",
+"date": "2026-12-23",
+"likes": 2276,
+"name": "Tokyo Art Beat",
+"url": "https://x.com/TokyoArtBeat_JP/status/2135511698094067945"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"博物館の開館150周年",
+"恐竜の発見",
+"上野の開園"
+],
+"q": "このイベントは何を記念していますか？",
+"why": "3文目に in celebration of the museum's 150th anniversary とあります。"
+},
+{
+"a": 1,
+"choices": [
+"切符",
+"標本",
+"地図"
+],
+"q": "specimen の意味は？",
+"why": "specimen は生き物や石などの「標本」です。"
+},
+{
+"a": 2,
+"choices": [
+"celebrate",
+"celebrating",
+"celebration"
+],
+"q": "It is in ___ of the 150th anniversary.（〜を記念して）",
+"why": "in celebration of 〜 の形です。celebration は名詞で、in のあとに置けます。"
+}
+],
+"summary": "「恐竜博2027」が上野の国立科学博物館で開かれます。開館150周年を記念する特別展で、日本で初めて公開される実物の標本もあります。会期は2027年3月13日から6月13日までです。",
+"talk": {
+"hint": "Yes, I like ___. / No, but I like ___.",
+"ja": "恐竜は好きですか？",
+"q": "Do you like dinosaurs?"
+},
+"title": "「恐竜博2027」が上野で開催、国立科学博物館の開館150周年を記念",
+"words": [
+{
+"ja": "博覧会・展覧会",
+"note": "ポストの「恐竜博」の「博」。exposition を短くした形。",
+"w": "expo"
+},
+{
+"ja": "お祝い・記念",
+"note": "ポストの「〜を記念する」は in celebration of 〜。",
+"w": "celebration"
+},
+{
+"ja": "〜周年・記念日",
+"note": "ポストの「開館150周年」は 150th anniversary。",
+"w": "anniversary"
+},
+{
+"ja": "標本",
+"note": "ポストの「実物標本」は real specimens。",
+"w": "specimen"
+},
+{
+"ja": "本物の・実物の",
+"note": "ポストの「実物」。",
+"w": "real"
 }
 ]
 },
@@ -4084,6 +6584,233 @@ window.LESSONS = [
 "ja": "扇・うちわ",
 "note": "応援する人の「ファン」と同じつづりですが、ここは「扇」の意味。",
 "w": "fan"
+}
+]
+},
+{
+"added": "2026-12-22T12:00",
+"addedAt": "2026-12-24T08:04",
+"cat": "art",
+"gloss": {
+"an": "ひとつの",
+"and": "〜と・そして",
+"are": "〜です・〜される",
+"art": "芸術・アート",
+"art center": "アートセンター",
+"artists": "作家たち",
+"available": "手に入る・もらえる",
+"celebrate": "記念して・祝って",
+"center": "センター（美術館の名前）",
+"each": "それぞれの",
+"each person": "1人ひとり",
+"each person gets one sticker": "1人にステッカー1枚",
+"each person gets one sticker and it ends when they": "1人1枚で、〜のとき終わる",
+"ends": "終わる",
+"exhibition": "展覧会",
+"for": "〜のための",
+"from": "〜から",
+"gets": "もらう",
+"give": "あげる",
+"gone": "なくなって",
+"hagio": "萩尾（人名）",
+"include": "〜を含む",
+"infinity": "インフィニティ（作品名の一部）",
+"is": "〜です",
+"is available": "もらえる",
+"is available from january 6 to january 31 2027": "2027年1月6日から1月31日までもらえる",
+"it": "それは",
+"it ends": "終わる",
+"it is": "それは〜です",
+"january": "1月",
+"january 31": "1月31日",
+"manga": "マンガ（作品名の一部）",
+"moto": "望都（人名）",
+"moto hagio": "萩尾望都",
+"moto hagio ryoko yamagishi and waki yamato": "萩尾望都、山岸凉子、大和和紀",
+"museum": "美術館・博物館",
+"national": "国立の",
+"national art center": "国立新美術館（National Art Center）",
+"on": "〜に（日付）・〜の上の",
+"on january 21 2027": "2027年1月21日に",
+"one": "1つの",
+"one sticker": "ステッカー1枚",
+"original": "オリジナルの・もとの",
+"person": "人",
+"ryoko": "凉子（人名）",
+"ryoko yamagishi": "山岸凉子",
+"shojo": "少女（作品名の一部）",
+"sticker": "ステッカー",
+"the": "その",
+"the artists": "作家たち",
+"the exhibition": "その展覧会",
+"the museum": "美術館",
+"the national art center tokyo will turn": "国立新美術館は〜になる",
+"they": "かれら・それら",
+"to": "〜まで・〜へ",
+"to celebrate the museum will give": "記念して、美術館は〜をあげる",
+"to celebrate the museum will give visitors an": "記念して、美術館は来場者に〜をあげる",
+"tokyo": "東京",
+"turn": "〜になる（年齢・節目）",
+"visitors": "来場者（visitorの複数形）",
+"visitors to the exhibition": "展覧会に来る人",
+"visitors to the exhibition shojo manga infinity": "『少女漫画・インフィニティ』に来る人",
+"waki": "和紀（人名）",
+"when": "〜するとき",
+"will": "〜するだろう（未来）",
+"yamagishi": "山岸（人名）",
+"yamato": "大和（人名）"
+},
+"grad": [
+{
+"q1": "{National Art Center} は、2027年1月21日に開館20周年をむかえます。",
+"q2": "{The National Art Center, Tokyo will turn} 開館20周年、2027年1月21日に。",
+"q3": "{The National Art Center, Tokyo will turn} 20周年 {on January 21, 2027.}"
+},
+{
+"q1": "記念して、{the museum} は来場者にオリジナル {sticker} をプレゼントします。",
+"q2": "{To celebrate, the museum will give} 来場者にオリジナル {sticker}。",
+"q3": "{To celebrate, the museum will give visitors an} オリジナル {sticker.}"
+},
+{
+"q1": "対象は、{the exhibition}「少女漫画・インフィニティ」を見る {visitors} です。",
+"q2": "{It is} 対象 {visitors to the exhibition} 少女漫画・インフィニティ。",
+"q3": "{It is} 対象 {visitors to the exhibition Shojo Manga Infinity.}"
+},
+{
+"q1": "{artists} には、{Moto Hagio} さん、山岸凉子さん、大和和紀さんたちがいます。",
+"q2": "{The artists} には、{Moto Hagio} さん、{Ryoko Yamagishi} さん、大和和紀さんたちがいます。",
+"q3": "{The artists} 含む {Moto Hagio, Ryoko Yamagishi, and Waki Yamato.}"
+},
+{
+"q1": "配布は、2027年1月6日から {January 31} まで {available} です。",
+"q2": "配布は {is available} 、1月6日から {January 31}、2027年まで。",
+"q3": "配布は {is available from January 6 to January 31, 2027.}"
+},
+{
+"q1": "{Each person} は {one sticker} で、なくなり次第終了します。",
+"q2": "{Each person gets one sticker}、{it ends} なくなり次第。",
+"q3": "{Each person gets one sticker, and it ends when they} なくなる。"
+}
+],
+"grammar": {
+"body": "give は「人」のあとに「もの」を置いて、「人にものをあげる」と言えます。give visitors a sticker で「来場者にステッカーをあげる」。",
+"ex": [
+{
+"en": "She gave me a gift.",
+"ja": "彼女は私にプレゼントをくれました。"
+},
+{
+"en": "The shop gives children a toy.",
+"ja": "その店は子どもにおもちゃをあげます。"
+}
+],
+"title": "give ＋ 人 ＋ もの「人にものをあげる」"
+},
+"id": "20261222-art-nact-20th-sticker",
+"level": 2,
+"lines": [
+{
+"en": "The National Art Center, Tokyo will turn 20 on January 21, 2027.",
+"ja": "国立新美術館は、2027年1月21日に開館20周年をむかえます。",
+"mix": "国立新 {Art Center} は、2027年1月21日に開館20周年をむかえます。"
+},
+{
+"en": "To celebrate, the museum will give visitors an original sticker.",
+"ja": "記念して、美術館は来場者にオリジナルステッカーをプレゼントします。",
+"mix": "記念して、美術館は来場者にオリジナル {sticker} をプレゼントします。"
+},
+{
+"en": "It is for visitors to the exhibition Shojo Manga Infinity.",
+"ja": "x",
+"mix": "対象は、展覧会「少女漫画・インフィニティ」を見る {visitors} です。"
+},
+{
+"en": "The artists include Moto Hagio, Ryoko Yamagishi, and Waki Yamato.",
+"ja": "作家には、萩尾望都さん、山岸凉子さん、大和和紀さんたちがいます。",
+"mix": "{artists} には、萩尾望都さん、山岸凉子さん、大和和紀さんたちがいます。"
+},
+{
+"en": "It is available from January 6 to January 31, 2027.",
+"ja": "配布は、2027年1月6日から1月31日までです。",
+"mix": "配布は、2027年1月6日から1月31日まで {available} です。"
+},
+{
+"en": "Each person gets one sticker, and it ends when they are gone.",
+"ja": "1人1枚で、なくなり次第終了します。",
+"mix": "1人 {one sticker} で、なくなり次第終了します。"
+}
+],
+"post": {
+"account": "shojomangaten",
+"date": "2026-12-22",
+"likes": 845,
+"name": "【公式】少女漫画・インフィニティ",
+"url": "https://x.com/shojomangaten/status/2135208728383140056"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"1月6日",
+"1月21日",
+"1月31日"
+],
+"q": "ステッカーをもらえるのは、いつまでですか？",
+"why": "5文目に from January 6 to January 31 とあります。終わりは31日です。"
+},
+{
+"a": 1,
+"choices": [
+"2枚",
+"1枚",
+"3枚"
+],
+"q": "1人に何枚もらえますか？",
+"why": "最後の文に Each person gets one sticker とあります。"
+},
+{
+"a": 0,
+"choices": [
+"visitors",
+"to visitors of",
+"visiting"
+],
+"q": "The museum will give ___ a sticker.（来場者に）",
+"why": "give のあとに「人」→「もの」の順で並べます。give visitors a sticker。"
+}
+],
+"summary": "国立新美術館は2027年1月21日に開館20周年をむかえます。記念して、1月6日から1月31日まで、展覧会「少女漫画・インフィニティ」を見た人にオリジナルステッカーをプレゼントします。1人1枚で、なくなり次第終了です。",
+"talk": {
+"hint": "Yes, I like ___. / No, I like collecting ___.",
+"ja": "ステッカーを集めるのは好きですか？",
+"q": "Do you like collecting stickers?"
+},
+"title": "国立新美術館が開館20周年、「少女漫画・インフィニティ」でステッカー配布",
+"words": [
+{
+"ja": "ステッカー・シール",
+"note": "ポストの「ステッカー」。",
+"w": "sticker"
+},
+{
+"ja": "来場者・見に来た人",
+"note": "ポストの「鑑賞者」は visitors（visit する人）で表しました。",
+"w": "visitor"
+},
+{
+"ja": "オリジナルの",
+"note": "ポストの「オリジナルステッカー」は an original sticker。",
+"w": "original"
+},
+{
+"ja": "手に入る・もらえる",
+"note": "ポストの「プレゼント期間」を「もらえる期間」と読みかえました。",
+"w": "available"
+},
+{
+"ja": "なくなって",
+"note": "ポストの「なくなり次第」は when they are gone。",
+"w": "gone"
 }
 ]
 },
