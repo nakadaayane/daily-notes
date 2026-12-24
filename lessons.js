@@ -1,5 +1,1445 @@
 window.LESSONS = [
 {
+"added": "2026-12-24T12:05",
+"addedAt": "2026-12-24T14:51",
+"cat": "movie",
+"gloss": {
+"all": "すべての",
+"announced": "発表した（announceの過去形）",
+"be": "〜される（受け身の be）",
+"by": "〜による",
+"february": "2月",
+"february 19": "2月19日",
+"for": "〜の",
+"hiko": "飛行（曲名の一部）",
+"in": "〜で",
+"in theaters all over japan": "日本全国の映画館で",
+"is": "〜です・ある",
+"is out": "公開された",
+"it": "それ",
+"it will be": "それは〜される",
+"it yesterday": "それを昨日",
+"japan": "日本",
+"kitani": "キタニ（人名）",
+"main": "本・主な",
+"main trailer": "本予告映像",
+"medalist": "メダリスト（作品名）",
+"movie": "映画",
+"of": "〜の",
+"of the movie is yakan hiko by tatsuya kitani": "映画の、キタニタツヤさんの「夜間飛行」です",
+"on": "〜に（日付）",
+"on february 19 2027": "2027年2月19日に",
+"opens": "公開される（openの3単現）",
+"out": "公開されて",
+"over": "〜じゅうで",
+"shown": "上映される（showの過去分詞）",
+"song": "歌",
+"tatsuya": "タツヤ（人名）",
+"the": "その",
+"the main trailer for": "〜の本予告映像",
+"the main trailer for the medalist": "『メダリスト』の本予告映像",
+"the movie": "その映画",
+"theaters": "映画館（複数）",
+"theme": "主題",
+"trailer": "予告映像",
+"we": "私たち",
+"will": "〜するだろう（未来）",
+"yakan": "夜間（曲名の一部）",
+"yakan hiko": "夜間飛行",
+"yakan hiko by tatsuya kitani": "キタニタツヤさんの「夜間飛行」",
+"yesterday": "昨日"
+},
+"grad": [
+{
+"q1": "劇場版『メダリスト』の {main trailer} が公開されました。",
+"q2": "{The main trailer for} 劇場版『メダリスト』{is out}。",
+"q3": "{The main trailer for the Medalist} 映画 {is out.}"
+},
+{
+"q1": "{We} は {yesterday}、それを発表しました。",
+"q2": "{We} は {yesterday}、{it} を発表しました。",
+"q3": "{We} 発表した {it yesterday.}"
+},
+{
+"q1": "{The movie} の主題歌は、キタニタツヤさんの {Yakan Hiko} です。",
+"q2": "{The movie} の主題歌は、{Yakan Hiko by Tatsuya Kitani} です。",
+"q3": "{The} 主題歌 {of the movie is Yakan Hiko by Tatsuya Kitani.}"
+},
+{
+"q1": "{The movie} は2027年2月19日に公開されます。",
+"q2": "{The movie} は2027年 {February 19} に公開されます。",
+"q3": "{The movie} 公開される {on February 19, 2027.}"
+},
+{
+"q1": "{It} は {Japan} 全国の {theaters} で上映されます。",
+"q2": "{It} は {in theaters all over Japan} 上映されます。",
+"q3": "{It will be} 上映される {in theaters all over Japan.}"
+}
+],
+"grammar": {
+"body": "すんだことは動詞を過去形にします。ふつうの動詞は ed をつけます（announce → announced）。「昨日」の yesterday といっしょによく使います。",
+"ex": [
+{
+"en": "We watched the trailer yesterday.",
+"ja": "私たちは昨日、予告映像を見ました。"
+},
+{
+"en": "She announced a new movie.",
+"ja": "彼女は新しい映画を発表しました。"
+}
+],
+"title": "過去形「〜しました」"
+},
+"id": "20261224-medalist-main-trailer",
+"level": 1,
+"lines": [
+{
+"en": "The main trailer for the Medalist movie is out.",
+"ja": "劇場版『メダリスト』の本予告映像が公開されました。",
+"mix": "劇場版『メダリスト』の本 {trailer} が公開されました。"
+},
+{
+"en": "We announced it yesterday.",
+"ja": "私たちは昨日、それを発表しました。",
+"mix": "私たちは {yesterday}、それを発表しました。"
+},
+{
+"en": "The theme song of the movie is Yakan Hiko by Tatsuya Kitani.",
+"ja": "映画の主題歌は、キタニタツヤさんの「夜間飛行」です。",
+"mix": "映画の主題歌は、キタニタツヤさんの {Yakan Hiko} です。"
+},
+{
+"en": "The movie opens on February 19, 2027.",
+"ja": "映画は2027年2月19日に公開されます。",
+"mix": "{movie} は2027年2月19日に公開されます。"
+},
+{
+"en": "It will be shown in theaters all over Japan.",
+"ja": "日本全国の映画館で上映されます。",
+"mix": "日本全国の {theaters} で上映されます。"
+}
+],
+"post": {
+"account": "medalist_PR",
+"date": "2026-12-24",
+"likes": 2165,
+"name": "劇場版『メダリスト』公式",
+"url": "https://x.com/medalist_PR/status/2135934740934836568"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"2027年2月9日",
+"2027年2月19日",
+"2027年3月19日"
+],
+"q": "映画が公開されるのはいつ？",
+"why": "4文目に The movie opens on February 19, 2027. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"予告映像",
+"主題歌",
+"映画館"
+],
+"q": "trailer の意味は？",
+"why": "trailer は映画の予告映像のことです。"
+},
+{
+"a": 2,
+"choices": [
+"will announce",
+"announce",
+"announced"
+],
+"q": "We ___ it yesterday.（昨日発表しました）",
+"why": "yesterday（昨日）は過去の話なので、過去形の announced を使います。"
+}
+],
+"series": "medalist",
+"summary": "劇場版『メダリスト』の本予告映像が公開されました。昨日の発表に続くものです。主題歌はキタニタツヤさんの「夜間飛行」で、2027年2月19日に全国ロードショーです。",
+"talk": {
+"hint": "Yes, I will because ___. / No, I will not because ___.",
+"ja": "劇場版『メダリスト』を見ますか？",
+"q": "Will you watch the Medalist movie?"
+},
+"title": "劇場版『メダリスト』の本予告が公開",
+"words": [
+{
+"ja": "予告映像",
+"note": "ポストの「本予告映像」は the main trailer です。",
+"w": "trailer"
+},
+{
+"ja": "発表する",
+"note": "ポストの「発表させていただきました」は announced。過去の話なので過去形にします。",
+"w": "announce"
+},
+{
+"ja": "主題歌",
+"note": "ポストの「主題歌」は theme song。",
+"w": "theme song"
+},
+{
+"ja": "（映画が）公開される",
+"note": "ポストの「ロードショー」は、映画が opens on 〜（〜に公開される）で表せます。",
+"w": "open"
+},
+{
+"ja": "映画館",
+"note": "in theaters ＝ 映画館で。",
+"w": "theater"
+}
+]
+},
+{
+"added": "2026-12-24T10:58",
+"addedAt": "2026-12-24T14:51",
+"cat": "manga",
+"gloss": {
+"a": "ひとつの",
+"a side story": "番外編",
+"author": "作者",
+"be": "〜される（be releasedで）",
+"come": "来る",
+"episode": "エピソード・話",
+"final": "最後の",
+"final episode": "完結エピソード",
+"for": "〜のための・〜に対して",
+"hopes": "願う（hopeの三単現）",
+"horoyoi": "ほろよい（作品名）",
+"in": "〜で",
+"in march": "3月に",
+"in march a side story will": "3月に番外編が〜する",
+"is": "〜です",
+"last": "最後の",
+"little": "小さな",
+"long": "長い",
+"longer": "もっと長く",
+"manga": "マンガ",
+"manga park": "マンガpark",
+"march": "3月",
+"march 5": "3月5日",
+"now": "いま",
+"of": "〜の",
+"on": "〜に・〜について",
+"on manga park": "マンガparkで",
+"on march 5": "3月5日に",
+"one": "1つの",
+"out": "外へ（come outで発売）",
+"park": "パーク",
+"readers": "読者たち",
+"reading": "読むこと",
+"side": "わき・番外",
+"side story": "番外編",
+"so": "とても",
+"start": "始まる",
+"stay": "とどまる・付き合う",
+"story": "物語",
+"thanks": "感謝する（thankの三単現）",
+"the": "その",
+"the author": "作者",
+"the author hopes readers will stay": "作者は読者に付き合ってほしいと願う",
+"the author hopes readers will stay a little": "作者は読者にもう少し付き合ってほしいと願う",
+"the author thanks readers for reading": "作者は読んでくれた読者に感謝する",
+"the author thanks readers for reading the manga for": "作者は〜の間マンガを読んでくれた読者に感謝する",
+"the final episode of horoyoi is": "『ほろよい』の最終話は〜です",
+"the manga": "そのマンガ",
+"the side story will be": "その番外編は〜になる",
+"the side story will be one volume": "その番外編は1冊分〜",
+"volume": "巻",
+"volume 16": "16巻",
+"volume 16 the last one will": "最終の16巻は〜する",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "『トナリはなにを食う人ぞ ほろよい』の {final episode} が、いま {Manga Park} で更新されています。",
+"q2": "{The final episode of Horoyoi is} 、{Manga Park} で。",
+"q3": "{The final episode of Horoyoi is} 今 {on Manga Park.}"
+},
+{
+"q1": "作者は、長い間 {the manga} を読んでくれた {readers} に感謝しています。",
+"q2": "{The author thanks readers for reading} {the manga} 、長い間。",
+"q3": "{The author thanks readers for reading the manga for} 長い間。"
+},
+{
+"q1": "最終巻の {Volume 16} は、{March 5} に発売されます。",
+"q2": "{Volume 16, the last one, will} 発売、{March 5} に。",
+"q3": "{Volume 16, the last one, will} 発売 {on March 5.}"
+},
+{
+"q1": "{March} から、{side story} の連載が始まります。",
+"q2": "{In March,} {a side story} の連載が始まります。",
+"q3": "{In March, a side story will} 始まる。"
+},
+{
+"q1": "その {side story} は、{one} 冊分の長さです。",
+"q2": "{The side story will be} 、{one} 冊分の長さ。",
+"q3": "{The side story will be one volume} 長い。"
+},
+{
+"q1": "{The author} は、{readers} がもう少しだけ付き合ってくれることを願っています。",
+"q2": "{The author hopes readers will stay} 、もう少しだけ。",
+"q3": "{The author hopes readers will stay a little} 長く。"
+}
+],
+"grammar": {
+"body": "thank のあとに人、for のあとに動詞の ing 形を置くと「〜してくれてありがとう」の意味になります。",
+"ex": [
+{
+"en": "I thank you for helping me.",
+"ja": "手伝ってくれてありがとう。"
+},
+{
+"en": "She thanked him for coming.",
+"ja": "彼女は来てくれたことに感謝しました。"
+}
+],
+"title": "thank 人 for 〜ing「〜してくれてありがとう」"
+},
+"id": "20261224-tonari-horoyoi-finale",
+"level": 2,
+"lines": [
+{
+"en": "The final episode of Horoyoi is now on Manga Park.",
+"ja": "『トナリはなにを食う人ぞ ほろよい』の完結エピソードが、いまマンガparkで更新されています。",
+"mix": "『トナリはなにを食う人ぞ ほろよい』の {final episode} が、いまマンガparkで更新されています。"
+},
+{
+"en": "The author thanks readers for reading the manga for so long.",
+"ja": "作者は、長い間マンガを読んでくれた読者に感謝しています。",
+"mix": "作者は、長い間マンガを読んでくれた {readers} に感謝しています。"
+},
+{
+"en": "Volume 16, the last one, will come out on March 5.",
+"ja": "最終巻の16巻は、3月5日に発売されます。",
+"mix": "最終巻の16巻は、{March 5} に発売されます。"
+},
+{
+"en": "In March, a side story will start.",
+"ja": "3月から、番外編の連載が始まります。",
+"mix": "3月から、{side story} の連載が始まります。"
+},
+{
+"en": "The side story will be one volume long.",
+"ja": "その番外編は、一冊分の長さです。",
+"mix": "その {side story} は、一冊分の長さです。"
+},
+{
+"en": "The author hopes readers will stay a little longer.",
+"ja": "作者は、読者がもう少しだけ付き合ってくれることを願っています。",
+"mix": "作者は、{readers} がもう少しだけ付き合ってくれることを願っています。"
+}
+],
+"post": {
+"account": "milmill",
+"date": "2026-12-24",
+"likes": 1290,
+"name": "ふじつか雪",
+"url": "https://x.com/milmill/status/2135918013799137397"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"2月5日",
+"3月5日",
+"3月16日"
+],
+"q": "最終16巻の発売日は？",
+"why": "3文目に will come out on March 5 とあります。"
+},
+{
+"a": 0,
+"choices": [
+"番外編",
+"新連載",
+"最終回"
+],
+"q": "side story の意味は？",
+"why": "side story は「番外編」です。"
+},
+{
+"a": 2,
+"choices": [
+"to",
+"with",
+"for"
+],
+"q": "The author thanks readers ___ reading.",
+"why": "「〜してくれてありがとう」は thank 人 for 〜ing です。"
+}
+],
+"summary": "マンガparkで『トナリはなにを食う人ぞ ほろよい』の完結エピソードが更新されました。作者のふじつか雪さんは、長い間の読者に感謝しています。最終16巻は3月5日発売で、3月から番外編が一冊分連載されます。",
+"talk": {
+"hint": "I want to read ___ again.",
+"ja": "どのマンガをもう一度読みたいですか？",
+"q": "Which manga do you want to read again?"
+},
+"title": "『トナリはなにを食う人ぞ ほろよい』完結",
+"words": [
+{
+"ja": "最後の・最終の",
+"note": "ポストの「完結エピソード」は the final episode。",
+"w": "final"
+},
+{
+"ja": "（本の）巻",
+"note": "ポストの「最終16巻」は Volume 16, the last one。",
+"w": "volume"
+},
+{
+"ja": "作者",
+"note": "マンガを描いた人。",
+"w": "author"
+},
+{
+"ja": "番外編",
+"note": "ポストの「番外編」を side story で表しました。",
+"w": "side story"
+},
+{
+"ja": "感謝する",
+"note": "ポストの「ありがとうございました」の気持ち。",
+"w": "thank"
+}
+]
+},
+{
+"added": "2026-12-24T10:44",
+"addedAt": "2026-12-24T14:51",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"avengers": "アベンジャーズ",
+"avengers doomsday has received harsh reviews": "『ドゥームズデイ』は厳しい批評を受けている",
+"avengers doomsday has received harsh reviews from": "『ドゥームズデイ』は〜から厳しい批評を受けている",
+"children": "子供たち",
+"cinema": "シネマ",
+"cinema today": "シネマトゥデイ",
+"cinema today reported": "シネマトゥデイが報じた",
+"comment": "コメント",
+"commented": "コメントした",
+"commented on the harsh reviews": "その厳しい批評にコメントした",
+"critics": "批評家たち",
+"director": "監督",
+"doomsday": "ドゥームズデイ",
+"for": "〜のための・〜に対して",
+"from": "〜から",
+"harsh": "厳しい",
+"harsh reviews": "厳しい批評",
+"has": "〜した（現在完了）",
+"he": "彼は",
+"his": "彼の",
+"is": "〜です",
+"it": "それ",
+"movie": "映画",
+"on": "〜に・〜について",
+"received": "受けた（receiveの過去形）",
+"reported": "報じた",
+"reviews": "批評（reviewの複数形）",
+"said": "言った",
+"said that it is a movie": "それは映画だと言った",
+"said that it is a movie for children": "それは子供向けの映画だと言った",
+"that": "〜ということ",
+"the": "その",
+"today": "トゥデイ"
+},
+"grad": [
+{
+"q1": "『アベンジャーズ／ドゥームズデイ』は、批評家から {harsh reviews} を受けています。",
+"q2": "{Avengers: Doomsday has received harsh reviews} 、批評家から。",
+"q3": "{Avengers: Doomsday has received harsh reviews from} 批評家。"
+},
+{
+"q1": "監督は、その {harsh reviews} にコメントしました。",
+"q2": "監督は、{commented on the harsh reviews}。",
+"q3": "{The} 監督 {commented on the harsh reviews.}"
+},
+{
+"q1": "彼は「これは {children} 向けの {movie} だ」と述べました。",
+"q2": "彼は {said that it is a movie} 、{children} 向け。",
+"q3": "彼は {said that it is a movie for children.}"
+},
+{
+"q1": "{Cinema Today} が、彼の {comment} を報じました。",
+"q2": "{Cinema Today reported} 、彼の {comment}。",
+"q3": "{Cinema Today reported} 彼の {comment.}"
+}
+],
+"grammar": {
+"body": "said のあとに that ＋ 文を置くと、「〜と言った」と人の言葉を伝えられます。that は省略もできます。",
+"ex": [
+{
+"en": "She said that she was happy.",
+"ja": "彼女はうれしいと言いました。"
+},
+{
+"en": "He said that the movie is long.",
+"ja": "彼はその映画は長いと言いました。"
+}
+],
+"title": "said that 〜「〜と言った」"
+},
+"id": "20261224-avengers-doomsday-critics",
+"level": 3,
+"lines": [
+{
+"en": "Avengers: Doomsday has received harsh reviews from critics.",
+"ja": "『アベンジャーズ／ドゥームズデイ』は、批評家から厳しい批評を受けています。",
+"mix": "『アベンジャーズ／ドゥームズデイ』は、批評家から厳しい {reviews} を受けています。"
+},
+{
+"en": "The director commented on the harsh reviews.",
+"ja": "監督は、その厳しい批評にコメントしました。",
+"mix": "監督は、その厳しい {reviews} にコメントしました。"
+},
+{
+"en": "He said that it is a movie for children.",
+"ja": "彼は「これは子供向けの映画だ」と述べました。",
+"mix": "彼は「これは {children} 向けの映画だ」と述べました。"
+},
+{
+"en": "Cinema Today reported his comment.",
+"ja": "シネマトゥデイが、彼のコメントを報じました。",
+"mix": "シネマトゥデイが、彼の {comment} を報じました。"
+}
+],
+"post": {
+"account": "cinematoday",
+"date": "2026-12-24",
+"likes": 1068,
+"name": "シネマトゥデイ",
+"url": "https://x.com/cinematoday/status/2135914355623682488"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"大人向けの映画だ",
+"もう見たくない",
+"子供向けの映画だ"
+],
+"q": "監督は映画について何と述べましたか？",
+"why": "3文目に He said that it is a movie for children. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"批評家",
+"監督",
+"観客"
+],
+"q": "critic の意味は？",
+"why": "critic は「批評家」です。"
+},
+{
+"a": 1,
+"choices": [
+"of",
+"that",
+"by"
+],
+"q": "He said ___ it is a movie for children.",
+"why": "「〜と言った」は said that ＋ 文 の形です。"
+}
+],
+"summary": "『アベンジャーズ／ドゥームズデイ』への厳しい批評に、監督がコメントしました。監督は「これは子供向けの映画」と述べたと、シネマトゥデイが伝えています。",
+"talk": {
+"hint": "Yes, I do. / No, I don't because ___.",
+"ja": "映画を見る前に、批評を読みますか？",
+"q": "Do you read movie reviews before you watch a film?"
+},
+"title": "『ドゥームズデイ』への厳しい批評に監督がコメント",
+"words": [
+{
+"ja": "批評家",
+"note": "ポストの「批評」を書く人。review は批評そのもの。",
+"w": "critic"
+},
+{
+"ja": "批評・レビュー",
+"note": "ポストの「厳しい批評」は harsh reviews。",
+"w": "review"
+},
+{
+"ja": "厳しい・辛口の",
+"note": "ポストの「厳しい」を harsh で表しました。",
+"w": "harsh"
+},
+{
+"ja": "コメント（する）",
+"note": "comment on 〜 ＝ 〜にコメントする。",
+"w": "comment"
+},
+{
+"ja": "監督",
+"note": "映画の「監督」。",
+"w": "director"
+}
+]
+},
+{
+"added": "2026-12-24T10:00",
+"addedAt": "2026-12-24T14:51",
+"cat": "anime",
+"gloss": {
+"anime": "アニメ",
+"april": "4月",
+"april 18": "4月18日",
+"arc": "編（物語のまとまり）",
+"around": "〜ごろ",
+"around golden week 2027": "2027年のゴールデンウィークごろに",
+"around golden week 2027 at the marui imai sapporo main store": "2027年のゴールデンウィークごろ、丸井今井札幌本店で",
+"as": "〜と同じ",
+"at": "〜で",
+"at sunshine city in ikebukuro": "池袋のサンシャインシティで",
+"be": "〜される",
+"been": "〜された",
+"celebrate": "記念する",
+"city": "シティ（施設名）",
+"confirmed": "決定した",
+"day": "日",
+"early": "先行の",
+"end": "終わり・完結",
+"exhibition": "展覧会",
+"first": "初の",
+"for": "〜の",
+"from": "〜から",
+"from march 26 to april 18": "3月26日から4月18日まで",
+"golden": "ゴールデン（作品名の一部）",
+"golden kamuy": "ゴールデンカムイ",
+"golden week": "ゴールデンウィーク",
+"golden week 2027": "2027年のゴールデンウィーク",
+"has": "〜した（現在完了）",
+"held": "開催された（holdの過去分詞）",
+"ikebukuro": "池袋",
+"imai": "今井（店名）",
+"in": "〜の中の",
+"it": "それは",
+"it will": "それは〜する",
+"january": "1月",
+"january 28 2027": "2027年1月28日",
+"kamuy": "カムイ（作品名の一部）",
+"main": "本の・主な",
+"march": "3月",
+"march 26": "3月26日",
+"marui": "丸井（店名）",
+"of": "〜の",
+"on": "〜に（日付）",
+"on january 28 2027 at ticket pia": "2027年1月28日にチケットぴあで",
+"on the same day as the early theatrical release of runaway train arc": "『暴走列車編』の劇場先行公開と同じ日に",
+"opens": "開幕する（openの3単現）",
+"pia": "ぴあ（サイト名）",
+"place": "場所（take place＝開かれる）",
+"release": "公開",
+"runaway": "暴走する",
+"runs": "開催される（runの3単現）",
+"sales": "販売",
+"same": "同じ",
+"same day": "同じ日",
+"sapporo": "札幌",
+"show": "展覧会・ショー",
+"start": "始まる",
+"store": "店",
+"sunshine": "サンシャイン（施設名）",
+"sunshine city": "サンシャインシティ",
+"take": "行う",
+"the": "その",
+"the end of the anime": "アニメの完結",
+"the first golden kamuy anime exhibition has been confirmed": "『ゴールデンカムイ』初のアニメ展覧会が決定した",
+"the first golden kamuy anime exhibition has been confirmed to": "『ゴールデンカムイ』初のアニメ展覧会が〜するために決定した",
+"the marui imai sapporo main store": "丸井今井札幌本店",
+"the same day as the early theatrical release of": "〜の劇場先行公開と同じ日",
+"the sapporo show": "札幌会場",
+"the sapporo show will": "札幌会場は〜する",
+"the tokyo exhibition": "東京会場の展覧会",
+"the tokyo show": "東京会場",
+"theatrical": "劇場の",
+"ticket": "チケット",
+"ticket pia": "チケットぴあ",
+"ticket sales": "チケット販売",
+"ticket sales for tokyo": "東京会場のチケット販売",
+"ticket sales for tokyo will": "東京会場のチケット販売は〜する",
+"to": "〜するために・〜まで",
+"tokyo": "東京",
+"train": "列車",
+"week": "週",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "アニメの {end} を記念して、{Golden Kamuy} 初のアニメ {exhibition} が開催決定しました。",
+"q2": "{The first Golden Kamuy anime exhibition has been confirmed} 、アニメの {end} を記念して。",
+"q3": "{The first Golden Kamuy anime exhibition has been confirmed to} 記念する {the end of the anime.}"
+},
+{
+"q1": "{The Tokyo exhibition} は、3月26日から4月18日まで開催されます。",
+"q2": "{The Tokyo exhibition} は {March 26} から {April 18} まで開催されます。",
+"q3": "{The Tokyo exhibition} 開催される {from March 26 to April 18.}"
+},
+{
+"q1": "{Ikebukuro} の {Sunshine City} で開かれます。",
+"q2": "{It} は {at Sunshine City in Ikebukuro} 開かれます。",
+"q3": "{It will} 開催される {at Sunshine City in Ikebukuro.}"
+},
+{
+"q1": "{Ticket sales for Tokyo} は、2027年1月28日にチケットぴあで始まります。",
+"q2": "{Ticket sales for Tokyo} は、{January 28, 2027} に {Ticket Pia} で始まります。",
+"q3": "{Ticket sales for Tokyo will} 始まる {on January 28, 2027, at Ticket Pia.}"
+},
+{
+"q1": "{The Tokyo show} は、劇場先行版『暴走列車編』の {release} と {same day} に開幕します。",
+"q2": "{The Tokyo show} は、{the same day as the early theatrical release of} 『暴走列車編』に開幕します。",
+"q3": "{The Tokyo show} 開幕する {on the same day as the early theatrical release of Runaway Train Arc.}"
+},
+{
+"q1": "{The Sapporo show} は、{Golden Week 2027} ごろ、丸井今井札幌本店で開催されます。",
+"q2": "{The Sapporo show} は {around Golden Week 2027} に、{the Marui Imai Sapporo main store} で開催されます。",
+"q3": "{The Sapporo show will} 開催される {around Golden Week 2027 at the Marui Imai Sapporo main store.}"
+}
+],
+"grammar": {
+"body": "期間や場所の「〜から…まで」は from A to B で表します。日付にも時間にも使えます。",
+"ex": [
+{
+"en": "The shop is open from nine to five.",
+"ja": "その店は9時から5時まで開いています。"
+},
+{
+"en": "I will be in Tokyo from Monday to Friday.",
+"ja": "私は月曜から金曜まで東京にいます。"
+}
+],
+"title": "from A to B「AからBまで」"
+},
+"id": "20261224-kamuy-anime-exhibition",
+"level": 3,
+"lines": [
+{
+"en": "The first Golden Kamuy anime exhibition has been confirmed to celebrate the end of the anime.",
+"ja": "アニメの完結を記念して、『ゴールデンカムイ』初のアニメ展覧会が開催決定しました。",
+"mix": "アニメの {end} を記念して、『ゴールデンカムイ』初のアニメ {exhibition} が開催決定しました。"
+},
+{
+"en": "The Tokyo exhibition runs from March 26 to April 18.",
+"ja": "東京会場の展覧会は、3月26日から4月18日まで開催されます。",
+"mix": "{Tokyo} 会場の {exhibition} は、3月26日から4月18日まで開催されます。"
+},
+{
+"en": "It will take place at Sunshine City in Ikebukuro.",
+"ja": "池袋のサンシャインシティで開かれます。",
+"mix": "{Ikebukuro} の サンシャインシティで開かれます。"
+},
+{
+"en": "Ticket sales for Tokyo will start on January 28, 2027, at Ticket Pia.",
+"ja": "東京会場のチケット販売は、2027年1月28日にチケットぴあで始まります。",
+"mix": "東京会場の {ticket sales} は、2027年1月28日にチケットぴあで始まります。"
+},
+{
+"en": "The Tokyo show opens on the same day as the early theatrical release of Runaway Train Arc.",
+"ja": "東京会場は、劇場先行版『暴走列車編』の公開と同じ日に開幕します。",
+"mix": "東京会場は、劇場先行版『暴走列車編』の {release} と {same day} に開幕します。"
+},
+{
+"en": "The Sapporo show will be held around Golden Week 2027 at the Marui Imai Sapporo main store.",
+"ja": "札幌会場は、2027年のゴールデンウィークごろ、丸井今井札幌本店で開催されます。",
+"mix": "{Sapporo} 会場は、2027年の {Golden Week} ごろ、丸井今井札幌本店で開催されます。"
+}
+],
+"post": {
+"account": "kamuy_anime",
+"date": "2026-12-24",
+"likes": 15478,
+"name": "TVアニメ『ゴールデンカムイ』公式",
+"url": "https://x.com/kamuy_anime/status/2135903287635231224"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"2027年1月28日",
+"2027年3月26日",
+"2027年4月18日"
+],
+"q": "東京会場のチケット販売が始まるのはいつ？",
+"why": "4文目に Ticket sales for Tokyo will start on January 28, 2027 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"作品",
+"日付",
+"展覧会"
+],
+"q": "exhibition の意味は？",
+"why": "exhibition は絵・作品などを見せる「展覧会」です。"
+},
+{
+"a": 1,
+"choices": [
+"at / on",
+"from / to",
+"since / for"
+],
+"q": "The show runs ___ March 26 ___ April 18.",
+"why": "「3月26日から4月18日まで」は from A to B です。"
+}
+],
+"summary": "アニメ『ゴールデンカムイ』の完結を記念して、初のアニメ展覧会が開催決定しました。東京会場は2027年3月26日から池袋・サンシャインシティで、札幌会場は2027年のゴールデンウィークごろ、丸井今井札幌本店で開かれます。",
+"talk": {
+"hint": "I want to visit ___ because ___.",
+"ja": "東京と札幌、どちらの展覧会に行きたいですか？",
+"q": "Which show do you want to visit, Tokyo or Sapporo?"
+},
+"title": "『ゴールデンカムイ』初のアニメ展が決定",
+"words": [
+{
+"ja": "展覧会",
+"note": "ポストの「アニメ展覧会」は anime exhibition。",
+"w": "exhibition"
+},
+{
+"ja": "祝う・記念する",
+"note": "ポストの「完結記念」は to celebrate the end で表せます。",
+"w": "celebrate"
+},
+{
+"ja": "チケット販売",
+"note": "ポストの「受付開始」は ticket sales will start（販売が始まる）で表します。",
+"w": "ticket sales"
+},
+{
+"ja": "劇場先行公開",
+"note": "ポストの「劇場先行版」。early は「早い・先行の」。",
+"w": "early theatrical release"
+},
+{
+"ja": "開かれる",
+"note": "イベントが「開かれる」ときに使います。held と近い意味です。",
+"w": "take place"
+}
+]
+},
+{
+"added": "2026-12-24T07:00",
+"addedAt": "2026-12-24T14:51",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"a beautiful": "華麗な",
+"appears": "登場する",
+"as": "〜として",
+"as a little giant": "小さな巨人として",
+"be": "〜される（be releasedで）",
+"beautiful": "華麗な・美しい",
+"by": "〜によって",
+"family": "家族",
+"giant": "巨人",
+"haikyu": "ハイキュー!!",
+"he": "彼は",
+"he appears": "彼は登場する",
+"he appears as a kinodoku high school": "彼は木乃独高校の〜として登場する",
+"he will": "彼は〜する",
+"he will hit a beautiful": "彼は華麗な〜を放つ",
+"he will join": "彼は参戦する",
+"he will join the": "彼は〜に参戦する",
+"high": "高等の",
+"high school family as a little giant": "『高校生家族』に小さな巨人として",
+"hinata": "日向（人名）",
+"his": "彼の",
+"hit": "打つ",
+"ichiro": "一郎（人名）",
+"in": "〜で",
+"is": "〜です",
+"is ichiro": "一郎である",
+"is ichiro played by shingo katori": "香取慎吾演じる一郎である",
+"january": "1月",
+"january 8": "1月8日",
+"join": "加わる・参戦する",
+"katori": "香取（人名）",
+"kenta": "健太（人名）",
+"kenta suga played hinata": "須賀健太が日向を演じた",
+"kenta suga played hinata in the haikyu": "須賀健太が『ハイキュー!!』の日向を演じた",
+"kinodoku": "木乃独（学校名）",
+"kinodoku high school": "木乃独高校",
+"little": "小さな",
+"little giant": "小さな巨人",
+"movie": "映画",
+"on": "〜に・〜について",
+"on january 8": "1月8日に",
+"opponent": "対戦相手",
+"play": "劇・演じる",
+"played": "演じた（playの過去形）",
+"player": "選手・部員",
+"released": "公開された（releaseの過去分詞）",
+"school": "学校",
+"serve": "サーブ",
+"shingo": "慎吾（人名）",
+"shingo katori": "香取慎吾（人名）",
+"stage": "舞台",
+"suga": "須賀（人名）",
+"the": "その",
+"the movie will": "映画は〜する",
+"the movie will be": "映画は〜される",
+"volleyball": "バレーボール",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "須賀健太さんは、舞台『{Haikyu}』で {Hinata} を演じました。",
+"q2": "{Kenta Suga played Hinata} 、舞台『{Haikyu}』で。",
+"q3": "{Kenta Suga played Hinata in the Haikyu} 舞台。"
+},
+{
+"q1": "{He} は映画『高校生家族』に「{Little Giant}」として参戦します。",
+"q2": "{He will join} 映画『高校生家族』に、{as a Little Giant}。",
+"q3": "{He will join the} 映画 {High School Family as a Little Giant.}"
+},
+{
+"q1": "{movie} は {January 8} に公開されます。",
+"q2": "{The movie will} 公開 {January 8} に。",
+"q3": "{The movie will be} 公開 {on January 8.}"
+},
+{
+"q1": "彼の対戦相手は、{Shingo Katori} さん演じる {Ichiro} です。",
+"q2": "{His} 対戦相手 {is Ichiro,} {Shingo Katori} さん演じる。",
+"q3": "{His} 対戦相手 {is Ichiro, played by Shingo Katori.}"
+},
+{
+"q1": "彼は {Kinodoku High School} のバレー部員として登場します。",
+"q2": "{He appears} 、{Kinodoku High School} のバレー {player} として。",
+"q3": "{He appears as a Kinodoku High School} バレー {player.}"
+},
+{
+"q1": "{He} は {beautiful} なサーブを放ちます。",
+"q2": "{He will} 放つ {a beautiful} サーブ。",
+"q3": "{He will hit a beautiful} サーブ。"
+}
+],
+"grammar": {
+"body": "as のあとに役割や立場を置くと「〜として」の意味になります。a や an をつけるのがふつうです。",
+"ex": [
+{
+"en": "She works as a nurse.",
+"ja": "彼女は看護師として働いています。"
+},
+{
+"en": "He is famous as a singer.",
+"ja": "彼は歌手として有名です。"
+}
+],
+"title": "as 〜「〜として」"
+},
+"id": "20261224-koukousei-kazoku-suga",
+"level": 2,
+"lines": [
+{
+"en": "Kenta Suga played Hinata in the Haikyu stage play.",
+"ja": "須賀健太さんは、舞台『ハイキュー!!』で日向を演じました。",
+"mix": "須賀健太さんは、舞台『ハイキュー!!』で {Hinata} を演じました。"
+},
+{
+"en": "He will join the movie High School Family as a Little Giant.",
+"ja": "彼は映画『高校生家族』に「小さな巨人」として参戦します。",
+"mix": "彼は映画『高校生家族』に「{Little Giant}」として参戦します。"
+},
+{
+"en": "The movie will be released on January 8.",
+"ja": "映画は1月8日に公開されます。",
+"mix": "{movie} は1月8日に公開されます。"
+},
+{
+"en": "His opponent is Ichiro, played by Shingo Katori.",
+"ja": "彼の対戦相手は、香取慎吾さん演じる一郎です。",
+"mix": "彼の対戦相手は、香取慎吾さん演じる {Ichiro} です。"
+},
+{
+"en": "He appears as a Kinodoku High School volleyball player.",
+"ja": "彼は木乃独高校のバレー部員として登場します。",
+"mix": "彼は {Kinodoku} 高校のバレー部員として登場します。"
+},
+{
+"en": "He will hit a beautiful serve.",
+"ja": "彼は華麗なサーブを放ちます。",
+"mix": "彼は {beautiful} なサーブを放ちます。"
+}
+],
+"post": {
+"account": "kokosei_kazoku",
+"date": "2026-12-24",
+"likes": 3724,
+"name": "「高校生家族」映画公式",
+"url": "https://x.com/kokosei_kazoku/status/2135857986707071456"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"1月8日",
+"1月18日",
+"12月24日"
+],
+"q": "映画『高校生家族』の公開日は？",
+"why": "3文目に will be released on January 8 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"味方",
+"ファン",
+"対戦相手"
+],
+"q": "opponent の意味は？",
+"why": "opponent は「対戦相手」です。"
+},
+{
+"a": 1,
+"choices": [
+"by",
+"as",
+"on"
+],
+"q": "He appears ___ a volleyball player.（バレー部員として）",
+"why": "「〜として」は as を使います。"
+}
+],
+"summary": "舞台版『ハイキュー!!』で日向翔陽を演じた須賀健太さんが、映画『高校生家族』（1月8日公開）に「小さな巨人」として参戦します。香取慎吾さん演じる一郎の対戦相手、木乃独高校のバレー部員として華麗なサーブを放ちます。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "ハイキュー!!で、どのキャラクターが好きですか？",
+"q": "Which Haikyu character do you like?"
+},
+"title": "須賀健太さんが映画『高校生家族』に参戦",
+"words": [
+{
+"ja": "加わる・参戦する",
+"note": "ポストの「参戦」は join で表せます。",
+"w": "join"
+},
+{
+"ja": "対戦相手",
+"note": "ポストの「対戦相手」。味方は teammate。",
+"w": "opponent"
+},
+{
+"ja": "サーブ（を打つ）",
+"note": "ポストの「華麗なサーブ」は a beautiful serve。",
+"w": "serve"
+},
+{
+"ja": "（映画の）公開",
+"note": "be released ＝ 公開される。ポストの「公開」。",
+"w": "release"
+},
+{
+"ja": "一員・メンバー",
+"note": "ポストの「バレー部員」は volleyball player と言いかえました。",
+"w": "member"
+}
+]
+},
+{
+"added": "2026-12-24T06:00",
+"addedAt": "2026-12-24T14:51",
+"cat": "art",
+"gloss": {
+"a": "1つの",
+"a full retrospective": "本格的な回顧展",
+"a full retrospective in tokyo": "東京での本格的な回顧展",
+"aims": "めざす（aimの3単現）",
+"and": "と",
+"art": "芸術・美術",
+"at": "〜で",
+"at the museum of contemporary art tokyo": "東京都現代美術館で",
+"be": "ある・開かれる",
+"both": "両方",
+"both music and visual art": "音楽と視覚芸術の両方",
+"brian": "ブライアン（人名）",
+"brian eno": "ブライアン・イーノ",
+"brian eno will": "ブライアン・イーノは〜する",
+"connect": "つなぐ",
+"contemporary": "現代の",
+"eno": "イーノ（人名）",
+"explore": "探る・迫る",
+"full": "本格的な",
+"full retrospective": "本格的な回顧展",
+"have": "持つ・開く",
+"ideas": "考え方（ideaの複数形）",
+"in": "〜で",
+"in both music and visual art": "音楽と視覚芸術の両方で",
+"in tokyo": "東京で",
+"museum": "美術館",
+"music": "音楽",
+"of": "〜の",
+"retrospective": "回顧展",
+"show": "展覧会",
+"that": "〜するところの",
+"the": "その",
+"the ideas that connect them": "その両方をつなぐ考え方",
+"the show": "その展覧会",
+"the show will": "展覧会は〜する",
+"them": "それら",
+"to": "〜すること",
+"to explore the ideas that connect them": "その両方をつなぐ考え方に迫ること",
+"tokyo": "東京",
+"visual": "視覚の",
+"visual art": "視覚芸術",
+"will": "〜するだろう（未来）",
+"works": "活動する（workの3単現）"
+},
+"grad": [
+{
+"q1": "ブライアン・イーノの {full retrospective} が、{Tokyo} で開かれます。",
+"q2": "{Brian Eno} の {a full retrospective} が {in Tokyo} 開かれます。",
+"q3": "{Brian Eno will} 開く {a full retrospective in Tokyo.}"
+},
+{
+"q1": "{The show} は、{Tokyo} 都現代美術館で開かれます。",
+"q2": "{The show} は {at the Museum of Contemporary Art Tokyo} 開かれます。",
+"q3": "{The show will} 開かれる {at the Museum of Contemporary Art Tokyo.}"
+},
+{
+"q1": "イーノは、{music} と {visual art} の両方で活動しています。",
+"q2": "{Eno} は {both music and visual art} で活動しています。",
+"q3": "{Eno} 活動する {in both music and visual art.}"
+},
+{
+"q1": "{The show} は、その両方をつなぐ {ideas} に迫ることをめざします。",
+"q2": "{The show} は {the ideas that connect them} に迫ることをめざします。",
+"q3": "{The show} めざす {to explore the ideas that connect them.}"
+}
+],
+"grammar": {
+"body": "to のあとに動詞の原形を置くと「〜すること」「〜するために」の意味になります。aim to 〜 は「〜することをめざす」です。",
+"ex": [
+{
+"en": "I want to see the show.",
+"ja": "私はその展覧会を見たいです。"
+},
+{
+"en": "She likes to draw pictures.",
+"ja": "彼女は絵をかくのが好きです。"
+}
+],
+"title": "to ＋ 動詞「〜すること・〜するために」"
+},
+"id": "20261224-eno-retrospective-moct",
+"level": 2,
+"lines": [
+{
+"en": "Brian Eno will have a full retrospective in Tokyo.",
+"ja": "ブライアン・イーノの本格的な回顧展が、東京で開かれます。",
+"mix": "ブライアン・イーノの本格的な {retrospective} が、東京で開かれます。"
+},
+{
+"en": "The show will be at the Museum of Contemporary Art Tokyo.",
+"ja": "展覧会は、東京都現代美術館で開かれます。",
+"mix": "展覧会は、{Tokyo} 都現代美術館で開かれます。"
+},
+{
+"en": "Eno works in both music and visual art.",
+"ja": "イーノは、音楽と視覚芸術の両方で活動しています。",
+"mix": "イーノは、{music} と視覚芸術の両方で活動しています。"
+},
+{
+"en": "The show aims to explore the ideas that connect them.",
+"ja": "展覧会は、その両方をつなぐ考え方に迫ることをめざします。",
+"mix": "展覧会は、その両方をつなぐ {ideas} に迫ることをめざします。"
+}
+],
+"post": {
+"account": "bijutsutecho_",
+"date": "2026-12-24",
+"likes": 1246,
+"name": "美術手帖 ウェブ版",
+"url": "https://x.com/bijutsutecho_/status/2135842884926476614"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"森美術館",
+"東京都現代美術館",
+"国立新美術館"
+],
+"q": "展覧会はどこで開かれる？",
+"why": "2文目に at the Museum of Contemporary Art Tokyo とあります。"
+},
+{
+"a": 0,
+"choices": [
+"回顧展",
+"新作展",
+"野外展"
+],
+"q": "retrospective の意味は？",
+"why": "retrospective は、ある人の長い活動をふり返る「回顧展」です。"
+},
+{
+"a": 2,
+"choices": [
+"at",
+"for",
+"to"
+],
+"q": "The show aims ___ explore ideas.",
+"why": "aim to ＋ 動詞の原形 ＝ 〜することをめざす。"
+}
+],
+"summary": "ブライアン・イーノの本格的な回顧展が、東京都現代美術館で開かれます。音楽と視覚芸術をつらぬく考え方に迫る展覧会です。",
+"talk": {
+"hint": "Yes, I do because ___. / No, I do not because ___.",
+"ja": "イーノの展覧会に行きたいですか？",
+"q": "Do you want to go to the Eno show?"
+},
+"title": "ブライアン・イーノの回顧展が東京都現代美術館で",
+"words": [
+{
+"ja": "回顧展",
+"note": "ポストの「回顧展」。ある人の長い活動をふり返る展覧会です。",
+"w": "retrospective"
+},
+{
+"ja": "現代の",
+"note": "Museum of Contemporary Art ＝ 現代美術館。",
+"w": "contemporary"
+},
+{
+"ja": "視覚芸術",
+"note": "ポストの「視覚芸術」は visual art。",
+"w": "visual art"
+},
+{
+"ja": "探る・迫る",
+"note": "ポストの「思想に迫る」を explore the ideas で表しました。",
+"w": "explore"
+},
+{
+"ja": "考え・思想",
+"note": "ポストの「思想」は ideas（考え方）で表せます。",
+"w": "idea"
+}
+]
+},
+{
+"added": "2026-12-24T06:00",
+"addedAt": "2026-12-24T14:51",
+"cat": "movie",
+"gloss": {
+"a": "1つの",
+"and": "と",
+"announced": "発表された",
+"azkaban": "アズカバン",
+"be": "〜される",
+"chamber": "部屋",
+"february": "2月",
+"february 12": "2月12日",
+"february 19": "2月19日",
+"february 5": "2月5日",
+"for": "〜の間・〜の",
+"for four weeks in a row": "4週連続で",
+"four": "4つの",
+"four weeks": "4週間",
+"harry": "ハリー",
+"harry potter": "ハリー・ポッター",
+"harry potter and the philosopher's stone": "『ハリー・ポッターと賢者の石』",
+"harry potter for four weeks in a row": "『ハリー・ポッター』を4週連続で",
+"in": "〜で",
+"it": "それは",
+"january": "1月",
+"january 29": "1月29日",
+"kinyo": "金曜（番組名の一部）",
+"kinyo road show": "金曜ロードショー",
+"kinyo road show will": "金曜ロードショーは〜する",
+"later": "あとで・後日",
+"movie": "映画・作品",
+"of": "〜の",
+"on": "〜に（日付）",
+"on february 12": "2月12日に",
+"on february 12 it": "2月12日、それは",
+"on february 12 it will": "2月12日、それは〜する",
+"on february 5": "2月5日に",
+"on february 5 it": "2月5日、それは",
+"on february 5 it will": "2月5日、それは〜する",
+"on january 29": "1月29日に",
+"on january 29 it": "1月29日、それは",
+"on january 29 it will": "1月29日、それは〜する",
+"philosopher's": "賢者の",
+"potter": "ポッター",
+"prisoner": "囚人",
+"road": "ロード（番組名の一部）",
+"row": "列（in a row＝連続で）",
+"secrets": "秘密",
+"show": "放送する・ショー（番組名の一部）",
+"starts": "始まる（startの3単現）",
+"stone": "石",
+"the": "その",
+"the chamber of secrets": "『秘密の部屋』",
+"the movie for february 19": "2月19日の作品",
+"the movie for february 19 will be": "2月19日の作品は〜される",
+"the prisoner of azkaban": "『アズカバンの囚人』",
+"weeks": "週（複数形）",
+"will": "〜するだろう（未来）"
+},
+"grad": [
+{
+"q1": "{Kinyo Road Show} が、{four weeks} 連続で『ハリー・ポッター』を放送します。",
+"q2": "{Kinyo Road Show} が、{Harry Potter} を {for four weeks in a row} 放送します。",
+"q3": "{Kinyo Road Show will} 放送する {Harry Potter for four weeks in a row.}"
+},
+{
+"q1": "{It} は {January 29} に始まります。",
+"q2": "{It} は {on January 29} 始まります。",
+"q3": "{It} 始まる {on January 29.}"
+},
+{
+"q1": "{On January 29}、『ハリー・ポッターと賢者の石』を放送します。",
+"q2": "{On January 29, it} は {Harry Potter and the Philosopher's Stone} を放送します。",
+"q3": "{On January 29, it will} 放送する {Harry Potter and the Philosopher's Stone.}"
+},
+{
+"q1": "{On February 5}、『秘密の部屋』を放送します。",
+"q2": "{On February 5, it} は {the Chamber of Secrets} を放送します。",
+"q3": "{On February 5, it will} 放送する {the Chamber of Secrets.}"
+},
+{
+"q1": "{On February 12}、『アズカバンの囚人』を放送します。",
+"q2": "{On February 12, it} は {the Prisoner of Azkaban} を放送します。",
+"q3": "{On February 12, it will} 放送する {the Prisoner of Azkaban.}"
+},
+{
+"q1": "{February 19} の作品は、{later} 発表されます。",
+"q2": "{The movie for February 19} は、{later} 発表されます。",
+"q3": "{The movie for February 19 will be} 発表 {later.}"
+}
+],
+"grammar": {
+"body": "ものが2つ以上のときは名詞の最後に s をつけます。four weeks（4週間）のように、数字のあとの名詞は複数形にします。",
+"ex": [
+{
+"en": "I watched three movies.",
+"ja": "私は映画を3本見ました。"
+},
+{
+"en": "She read two books.",
+"ja": "彼女は本を2冊読みました。"
+}
+],
+"title": "数が2以上のときは複数形「4週間」"
+},
+"id": "20261224-harry-potter-kinro",
+"level": 1,
+"lines": [
+{
+"en": "Kinyo Road Show will show Harry Potter for four weeks in a row.",
+"ja": "金曜ロードショーが、4週連続で『ハリー・ポッター』を放送します。",
+"mix": "金曜ロードショーが、{four weeks} 連続で『ハリー・ポッター』を放送します。"
+},
+{
+"en": "It starts on January 29.",
+"ja": "放送は1月29日に始まります。",
+"mix": "放送は {January 29} に始まります。"
+},
+{
+"en": "On January 29, it will show Harry Potter and the Philosopher's Stone.",
+"ja": "1月29日は『ハリー・ポッターと賢者の石』を放送します。",
+"mix": "{January 29} は『ハリー・ポッターと賢者の石』を放送します。"
+},
+{
+"en": "On February 5, it will show the Chamber of Secrets.",
+"ja": "2月5日は『秘密の部屋』を放送します。",
+"mix": "{February 5} は『秘密の部屋』を放送します。"
+},
+{
+"en": "On February 12, it will show the Prisoner of Azkaban.",
+"ja": "2月12日は『アズカバンの囚人』を放送します。",
+"mix": "{February 12} は『アズカバンの囚人』を放送します。"
+},
+{
+"en": "The movie for February 19 will be announced later.",
+"ja": "2月19日の作品は、後日発表されます。",
+"mix": "{February 19} の作品は、後日発表されます。"
+}
+],
+"post": {
+"account": "livedoornews",
+"date": "2026-12-24",
+"likes": 1674,
+"name": "ライブドアニュース",
+"url": "https://x.com/livedoornews/status/2135842885517914125"
+},
+"quiz": [
+{
+"a": 2,
+"choices": [
+"賢者の石",
+"秘密の部屋",
+"アズカバンの囚人"
+],
+"q": "2月12日に放送するのは？",
+"why": "5文目に On February 12, it will show the Prisoner of Azkaban. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"連続で",
+"列に",
+"後で"
+],
+"q": "in a row の意味は？",
+"why": "for four weeks in a row ＝ 4週連続で。"
+},
+{
+"a": 1,
+"choices": [
+"week",
+"weeks",
+"weeked"
+],
+"q": "for four ___（4週間）",
+"why": "four のあとの名詞は複数形なので weeks です。"
+}
+],
+"summary": "金曜ロードショーで、2027年1月29日から4週連続で『ハリー・ポッター』を放送します。1月29日は『賢者の石』、2月5日は『秘密の部屋』、2月12日は『アズカバンの囚人』で、2月19日の作品は後日発表されます。",
+"talk": {
+"hint": "I like ___ the best because ___.",
+"ja": "ハリー・ポッターのどの映画がいちばん好きですか？",
+"q": "Which Harry Potter movie do you like the best?"
+},
+"title": "金曜ロードショー、ハリー・ポッターを4週連続",
+"words": [
+{
+"ja": "連続で",
+"note": "ポストの「4週連続」は for four weeks in a row。",
+"w": "in a row"
+},
+{
+"ja": "週",
+"note": "four weeks のように、数が2以上なら weeks になります。",
+"w": "week"
+},
+{
+"ja": "あとで・後日",
+"note": "ポストの「後日発表」は announced later。",
+"w": "later"
+},
+{
+"ja": "発表する",
+"note": "will be announced ＝ 発表される。",
+"w": "announce"
+},
+{
+"ja": "始まる",
+"note": "ポストの「〜から放送」は starts on 〜（〜に始まる）で表せます。",
+"w": "start"
+}
+]
+},
+{
 "added": "2026-12-23T21:08",
 "addedAt": "2026-12-24T08:04",
 "cat": "movie",
