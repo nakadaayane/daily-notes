@@ -1,5 +1,918 @@
 window.LESSONS = [
 {
+"added": "2026-12-25T12:52",
+"addedAt": "2026-12-25T14:52",
+"cat": "anime",
+"gloss": {
+"2 meters": "2メートル",
+"7 5 meters": "7.5メートル",
+"a": "ひとつの",
+"and": "そして",
+"appears": "登場する",
+"be": "〜である",
+"block": "さまたげる",
+"careful": "気をつける",
+"city": "市",
+"construction": "工事",
+"east": "東側",
+"east of nigiwai square": "にぎわいの広場の東側",
+"fence": "仮囲い・柵",
+"fence east of nigiwai square in kotodai park": "勾当台公園のにぎわいの広場の東の仮囲い",
+"for": "〜の",
+"from": "〜から",
+"from today the teaser visual": "今日から、ティザービジュアルが",
+"from today the teaser visual for the haikyu movie": "今日から、ハイキュー映画のティザービジュアルが",
+"haikyu": "ハイキュー",
+"in": "〜に・〜で",
+"in sendai city": "仙台市に",
+"is": "〜です",
+"it": "それは",
+"it is on": "それは〜の上にある",
+"it is on a": "それは〜の上にある",
+"june": "6月",
+"june 4 2027": "2027年6月4日",
+"kotodai": "勾当台（地名）",
+"kotodai park": "勾当台公園",
+"meters": "メートル",
+"movie": "映画",
+"nigiwai": "にぎわい（広場の名前）",
+"not": "〜ない",
+"of": "〜の",
+"of the settings of the story": "この物語の舞台の",
+"on": "〜の上に・〜に",
+"on june 4 2027": "2027年6月4日に",
+"one": "ひとつ",
+"other": "ほかの",
+"other people": "ほかの人たち",
+"park": "公園",
+"people": "人々",
+"photos": "写真",
+"please": "どうか〜してください",
+"please be careful not to block other people": "ほかの人をさまたげないよう気をつけて",
+"please be careful not to block other people when you": "〜するとき、ほかの人をさまたげないよう気をつけて",
+"released": "公開される（releaseの過去分詞）",
+"sendai": "仙台",
+"sendai city": "仙台市",
+"sendai is": "仙台は〜です",
+"settings": "舞台（settingの複数）",
+"square": "広場",
+"story": "物語",
+"take": "撮る（take photos）",
+"tall": "高さが〜の",
+"teaser": "ティザー（予告）",
+"teaser visual": "ティザービジュアル",
+"the": "その",
+"the movie": "その映画",
+"the movie will be released": "映画は公開される予定",
+"the movie will be released in": "映画は〜で公開される予定",
+"the visual": "そのビジュアル",
+"the visual is 7 5 meters wide": "ビジュアルは幅7.5メートル",
+"the visual is 7 5 meters wide and 2 meters": "ビジュアルは幅7.5メートル、高さ2メートル",
+"theaters": "劇場（複数）",
+"to": "〜すること",
+"today": "今日",
+"visual": "ビジュアル",
+"when": "〜とき",
+"wide": "幅が〜の",
+"will": "〜する予定（未来）",
+"you": "あなたが"
+},
+"grad": [
+{
+"q1": "{Today}、『ハイキュー!!』の映画の {teaser visual} が、{Sendai City} に登場します。",
+"q2": "{From today, the teaser visual} が、『ハイキュー!!』の {movie} の、{Sendai City} に登場します。",
+"q3": "{From today, the teaser visual for the Haikyu movie} 登場する {in Sendai City.}"
+},
+{
+"q1": "{Sendai} は、この {story} の {settings} の一つです。",
+"q2": "{Sendai is} この {story} の {settings} の一つ。",
+"q3": "{Sendai is} 一つ {of the settings of the story.}"
+},
+{
+"q1": "{Kotodai Park} のにぎわいの広場の東側にある、工事用の {fence} です。",
+"q2": "{It is on} 工事用の {fence} 、{east of Nigiwai Square} 、{Kotodai Park}。",
+"q3": "{It is on a} 工事用 {fence, east of Nigiwai Square in Kotodai Park.}"
+},
+{
+"q1": "{The visual} は、幅 {7.5 meters}、高さ2メートルです。",
+"q2": "{The visual is 7.5 meters wide} で、高さは {2 meters}。",
+"q3": "{The visual is 7.5 meters wide and 2 meters} 高い。"
+},
+{
+"q1": "{photos} を撮るときは、{other people} をさまたげないように気をつけてください。",
+"q2": "{Please be careful not to block other people} 、{photos} を撮るとき。",
+"q3": "{Please be careful not to block other people when you} 撮る {photos.}"
+},
+{
+"q1": "{The movie} は、2027年6月4日に、劇場で公開されます。",
+"q2": "{The movie will be released} 、{June 4, 2027} に、劇場で。",
+"q3": "{The movie will be released in} 劇場 {on June 4, 2027.}"
+}
+],
+"grammar": {
+"body": "be careful の後ろに not to ＋ 動詞の原形を置くと、「〜しないように気をつける」という意味になります。注意するときによく使います。",
+"ex": [
+{
+"en": "Be careful not to fall.",
+"ja": "転ばないように気をつけてください。"
+},
+{
+"en": "I am careful not to be late.",
+"ja": "私は遅れないように気をつけています。"
+}
+],
+"title": "be careful not to 〜「〜しないよう気をつける」"
+},
+"id": "20261225-haikyu-sendai-karibei",
+"level": 2,
+"lines": [
+{
+"en": "From today, the teaser visual for the Haikyu movie appears in Sendai City.",
+"ja": "今日から、『ハイキュー!!』の映画のティザービジュアルが、仙台市に登場します。",
+"mix": "今日から、『ハイキュー!!』の映画の {teaser visual} が、仙台市に登場します。"
+},
+{
+"en": "Sendai is one of the settings of the story.",
+"ja": "仙台は、この作品の舞台の一つです。",
+"mix": "仙台は、この作品の {settings} の一つです。"
+},
+{
+"en": "It is on a construction fence, east of Nigiwai Square in Kotodai Park.",
+"ja": "勾当台公園のにぎわいの広場の東側にある、工事用の仮囲いです。",
+"mix": "勾当台公園のにぎわいの広場の東側にある、工事用の {fence} です。"
+},
+{
+"en": "The visual is 7.5 meters wide and 2 meters tall.",
+"ja": "ビジュアルは、幅7.5メートル、高さ2メートルです。",
+"mix": "{visual} は、幅7.5メートル、高さ2メートルです。"
+},
+{
+"en": "Please be careful not to block other people when you take photos.",
+"ja": "撮影のときは、ほかの人をさまたげないように気をつけてください。",
+"mix": "{photos} を撮るときは、ほかの人をさまたげないように気をつけてください。"
+},
+{
+"en": "The movie will be released in theaters on June 4, 2027.",
+"ja": "映画は、2027年6月4日に、劇場で公開されます。",
+"mix": "{movie} は、2027年6月4日に、劇場で公開されます。"
+}
+],
+"post": {
+"account": "animehaikyu_com",
+"date": "2026-12-25",
+"likes": 3900,
+"name": "『ハイキュー!!』アニメ公式",
+"url": "https://x.com/animehaikyu_com/status/2136309013105291350"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"仙台市の公園",
+"東京の映画館",
+"大阪の駅"
+],
+"q": "ビジュアルが出ているのはどこ？",
+"why": "3文目に Kotodai Park、1文目に Sendai City とあります。"
+},
+{
+"a": 1,
+"choices": [
+"2027年4月6日",
+"2027年6月4日",
+"2026年6月4日"
+],
+"q": "映画はいつ公開される？",
+"why": "最後の文に June 4, 2027 とあります。"
+},
+{
+"a": 0,
+"choices": [
+"not",
+"no",
+"don't"
+],
+"q": "Be careful ___ to block other people.（ほかの人をさまたげないように）",
+"why": "「〜しないように」は be careful not to ＋ 動詞です。"
+}
+],
+"series": "haikyu",
+"summary": "仙台市の勾当台公園に、『劇場版ハイキュー!! VS小さな巨人』のティザービジュアルを使った仮囲いが登場しました。近くの方は見に行けます。映画は2027年6月4日に公開です。",
+"talk": {
+"hint": "I want to see ___.",
+"ja": "『ハイキュー!!』の映画で、どんな場面を見たいですか？",
+"q": "Which scene from the Haikyu movie do you want to see?"
+},
+"title": "仙台に『ハイキュー!!』映画の巨大ビジュアル",
+"words": [
+{
+"ja": "ティザービジュアル",
+"note": "ポストの「ティザービジュアル」は、そのまま teaser visual といいます。",
+"w": "teaser visual"
+},
+{
+"ja": "（物語の）舞台",
+"note": "ポストの「作品の舞台」は the setting of the story。",
+"w": "setting"
+},
+{
+"ja": "工事用の仮囲い",
+"note": "ポストの「仮囲い」にあたる言い方です。",
+"w": "construction fence"
+},
+{
+"ja": "じゃまをする・ふさぐ",
+"note": "ポストの「通行の妨げにならないよう」は not to block other people で表せます。",
+"w": "block"
+},
+{
+"ja": "公開される",
+"note": "ポストの「公開」は、映画なら be released。",
+"w": "released"
+}
+]
+},
+{
+"added": "2026-12-25T12:30",
+"addedAt": "2026-12-25T14:52",
+"cat": "anime",
+"gloss": {
+"20 minutes": "20分",
+"a": "ひとつの",
+"a comment from keiichiro ochi the series composer has arrived": "シリーズ構成の大知慶一郎さんのコメントが届いた",
+"a comment from keiichiro ochi the series composer has arrived on the": "大知慶一郎さんのコメントが〜に届いた",
+"and": "そして・〜と",
+"arrived": "届いた",
+"at": "〜に（時刻）",
+"be": "〜される・ある",
+"because": "なぜなら",
+"black": "ブラック（作品名）",
+"can": "〜できる",
+"clover": "クローバー（作品名）",
+"comment": "コメント",
+"composer": "構成する人・作曲家",
+"day": "日",
+"december": "12月",
+"december 26": "12月26日",
+"episode": "話・エピソード",
+"episode 13 will be on tv tokyo": "第13話はテレ東で放送される",
+"episode 13 will be on tv tokyo and": "第13話はテレ東と〜で放送される",
+"final": "最後の",
+"final episode": "最終回",
+"from": "〜からの",
+"has": "〜している（現在完了）",
+"is": "〜です・〜がある",
+"it": "それは（第13話）",
+"it will": "それは〜する",
+"keiichiro": "慶一郎（人名）",
+"later": "もっと遅い",
+"left": "残っている",
+"m": "m（p.m.の一部）",
+"minutes": "分（複数）",
+"ochi": "大知（人名）",
+"of": "〜の",
+"official": "公式の",
+"on": "〜に・〜で",
+"on saturday december 26": "12月26日（土）に",
+"on saturday december 26 at 11 20 p m": "12月26日（土）の午後11時20分に",
+"one": "1つの",
+"one day": "1日",
+"other": "ほかの",
+"p": "p（p.m.の一部）",
+"read": "読む",
+"saturday": "土曜日",
+"schedule": "編成・予定表",
+"season": "シーズン・期",
+"series": "シリーズ",
+"series composer": "シリーズ構成の人",
+"start": "始まる",
+"stations": "放送局（複数）",
+"synopsis": "あらすじ",
+"than": "〜より",
+"than usual": "いつもより",
+"than usual because of the schedule": "編成の都合で、いつもより",
+"that": "それは",
+"that is 20 minutes": "それは20分",
+"the": "その",
+"the final episode": "最終回",
+"the schedule": "編成・予定",
+"the synopsis": "あらすじ",
+"the synopsis on the official website": "公式サイトのあらすじ",
+"there": "（There isで）〜がある",
+"there is one day": "1日ある",
+"tokyo": "東京",
+"tv": "テレビ",
+"tv tokyo": "テレビ東京（テレ東）",
+"until": "〜まで",
+"until the final episode of black clover season 2": "ブラッククローバー2期の最終回まで",
+"usual": "いつも・ふだん",
+"website": "ウェブサイト",
+"will": "〜する（未来）",
+"you": "あなたは",
+"you can": "〜できる"
+},
+"grad": [
+{
+"q1": "『ブラッククローバー』シーズン2の {the final episode} まで、あと {one day} です。",
+"q2": "『ブラッククローバー』シーズン2の {the final episode} まで、{there is one day} 残っています。",
+"q3": "{There is one day} 残り {until the final episode of Black Clover Season 2.}"
+},
+{
+"q1": "{series composer} の大知慶一郎さんの {comment} が、公式 {website} に届きました。",
+"q2": "{A comment from Keiichiro Ochi, the series composer, has arrived}、公式 {website} に。",
+"q3": "{A comment from Keiichiro Ochi, the series composer, has arrived on the} 公式 {website.}"
+},
+{
+"q1": "第13話は、{TV Tokyo} などの {stations} で放送されます。",
+"q2": "{Episode 13 will be on TV Tokyo} と、ほかの {stations}。",
+"q3": "{Episode 13 will be on TV Tokyo and} ほかの {stations.}"
+},
+{
+"q1": "{December 26}（{Saturday}）の午後11時20分に始まります。",
+"q2": "{On Saturday, December 26,} 午後11時20分に始まります。",
+"q3": "{It will} 始まる {on Saturday, December 26, at 11:20 p.m.}"
+},
+{
+"q1": "{the schedule} の都合で、いつもより {20 minutes} 遅い時間です。",
+"q2": "{That is 20 minutes} 遅い {than usual}、{the schedule} の都合で。",
+"q3": "{That is 20 minutes} 遅い {than usual because of the schedule.}"
+},
+{
+"q1": "{The synopsis} は、公式 {website} で読めます。",
+"q2": "{The synopsis on the official website} は読めます。",
+"q3": "{You can} 読む {the synopsis on the official website.}"
+}
+],
+"grammar": {
+"body": "than は「〜より」という意味で、late の比較級 later のあとに置きます。than usual は「いつもより」。20 minutes later than usual のように、差の長さ（20 minutes）を later の前に置くこともできます。",
+"ex": [
+{
+"en": "I got up earlier than usual today.",
+"ja": "今日は、いつもより早く起きました。"
+},
+{
+"en": "The train was ten minutes later than usual.",
+"ja": "電車はいつもより10分遅れでした。"
+}
+],
+"title": "later than usual「いつもより遅い」"
+},
+"id": "20261225-bclover-final-staff-comment",
+"level": 2,
+"lines": [
+{
+"en": "There is one day left until the final episode of Black Clover Season 2.",
+"ja": "『ブラッククローバー』シーズン2の最終回まで、あと1日です。",
+"mix": "『ブラッククローバー』シーズン2の {final episode} まで、あと1日です。"
+},
+{
+"en": "A comment from Keiichiro Ochi, the series composer, has arrived on the official website.",
+"ja": "シリーズ構成の大知慶一郎さんのコメントが、公式サイトに届きました。",
+"mix": "シリーズ構成の大知慶一郎さんの {comment} が、公式 {website} に届きました。"
+},
+{
+"en": "Episode 13 will be on TV Tokyo and other stations.",
+"ja": "第13話は、テレ東などの局で放送されます。",
+"mix": "第13話は、テレ東などの {stations} で放送されます。"
+},
+{
+"en": "It will start on Saturday, December 26, at 11:20 p.m.",
+"ja": "12月26日（土）の午後11時20分に始まります。",
+"mix": "12月26日（{Saturday}）の午後11時20分に始まります。"
+},
+{
+"en": "That is 20 minutes later than usual because of the schedule.",
+"ja": "編成の都合で、いつもより20分遅い時間です。",
+"mix": "{schedule} の都合で、いつもより20分遅い時間です。"
+},
+{
+"en": "You can read the synopsis on the official website.",
+"ja": "あらすじは、公式サイトで読めます。",
+"mix": "{synopsis} は、公式 {website} で読めます。"
+}
+],
+"post": {
+"account": "bclover_PR",
+"date": "2026-12-25",
+"likes": 600,
+"name": "TVアニメ『ブラッククローバー』公式",
+"url": "https://x.com/bclover_PR/status/2136303421787394062"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"12月25日（金）",
+"12月26日（土）",
+"12月27日（日）"
+],
+"q": "第13話はいつ始まりますか？",
+"why": "4文目に on Saturday, December 26, at 11:20 p.m. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"あらすじ",
+"主題歌",
+"予告編"
+],
+"q": "synopsis の意味は？",
+"why": "6文目の You can read the synopsis は「あらすじが読めます」です。"
+},
+{
+"a": 2,
+"choices": [
+"late",
+"lately",
+"later"
+],
+"q": "It will start 20 minutes ___ than usual.（いつもより20分遅く始まります）",
+"why": "あとに than があるので、比較級の later を使います。"
+}
+],
+"summary": "TVアニメ『ブラッククローバー』2nd Season の最終回まで、あと1日になりました。シリーズ構成・大知慶一郎さんのコメントが公式サイトに届いています。第13話は12月26日（土）23時20分から、通常より20分遅れで放送開始です。",
+"talk": {
+"hint": "I watch anime ___.",
+"ja": "アニメは、テレビで見ますか？ネットで見ますか？",
+"q": "Do you watch anime on TV or online?"
+},
+"title": "ブラクロ2期、最終回まであと1日",
+"words": [
+{
+"ja": "最終回",
+"note": "ポストの「最終回」は the final episode。",
+"w": "final episode"
+},
+{
+"ja": "シリーズ構成（の人）",
+"note": "ポストの「シリーズ構成」の担当者を the series composer と表しました。",
+"w": "series composer"
+},
+{
+"ja": "放送局",
+"note": "ポストの「テレ東系列ほか」は TV Tokyo and other stations。",
+"w": "station"
+},
+{
+"ja": "編成・予定表",
+"note": "ポストの「編成の都合」は because of the schedule。",
+"w": "schedule"
+},
+{
+"ja": "あらすじ",
+"note": "ポストの「あらすじ」は synopsis（story summary ともいう）。",
+"w": "synopsis"
+}
+]
+},
+{
+"added": "2026-12-25T11:25",
+"addedAt": "2026-12-25T14:52",
+"cat": "movie",
+"gloss": {
+"4d": "4D（体感型の上映）",
+"7 billion yen": "70億円",
+"also": "〜も",
+"and": "そして・と",
+"are": "〜です・〜にある",
+"are back": "戻ってきた",
+"are back at some theaters": "一部の劇場で復活した",
+"as": "〜として",
+"as of december 24": "12月24日時点で",
+"at": "〜で",
+"back": "戻って",
+"billion": "10億",
+"box": "ボックス",
+"box office": "興行収入",
+"box office revenue": "興行収入",
+"days": "日間",
+"december": "12月",
+"drawn": "集めた（drawの過去分詞）",
+"everyone": "みんな",
+"fans": "ファン（複数）",
+"fans to the theaters over the year-end and new year holidays": "年末年始にファンを劇場へ",
+"figures": "数字",
+"film": "映画",
+"godzilla": "ゴジラ",
+"godzilla minus zero": "ゴジラ-0.0",
+"godzilla minus zero has": "ゴジラ-0.0は〜した",
+"has": "〜した（現在完了のhas）",
+"holidays": "休み",
+"imax": "IMAX（大型スクリーン方式）",
+"imax and 4d": "IMAXと4D",
+"in": "〜で・〜の間に",
+"invites": "さそう",
+"its": "その",
+"its box office revenue": "その興行収入",
+"its box office revenue has also": "その興行収入も〜した",
+"japan": "日本",
+"million": "100万",
+"minus": "マイナス",
+"more": "もっと多く",
+"more than 4 4 million viewers": "440万人より多い観客",
+"more than 4 4 million viewers in japan in 52 days": "52日間で国内440万人以上の観客",
+"new": "新しい",
+"new year": "新年",
+"of": "〜の",
+"office": "事務所・窓口",
+"over": "〜の間ずっと",
+"over the year-end and new year holidays": "年末年始の間",
+"revenue": "収入",
+"screenings": "上映（複数）",
+"some": "いくつかの",
+"some theaters": "一部の劇場",
+"starting": "〜から始まって",
+"starting today": "今日から",
+"starting today imax and 4d": "今日から、IMAXと4D",
+"team": "チーム",
+"than": "〜より",
+"thanked": "感謝した",
+"the": "その",
+"the film": "その映画",
+"the team": "チーム",
+"the team also thanked everyone": "チームは、みんなにも感謝した",
+"the team also thanked everyone who has": "チームは〜した人みんなに感謝した",
+"the theaters": "その劇場",
+"theaters": "劇場（複数）",
+"these": "これらの",
+"these figures": "これらの数字",
+"these figures are": "これらの数字は〜です",
+"these figures are the": "これらの数字は〜の",
+"to": "〜へ",
+"today": "今日",
+"topped": "超えた（topの過去形）",
+"totals": "合計",
+"viewers": "観客",
+"watched": "見た",
+"who": "〜する人",
+"year": "年",
+"year-end": "年末",
+"yen": "円",
+"zero": "ゼロ"
+},
+"grad": [
+{
+"q1": "{Godzilla Minus Zero} は、52日間で、国内で440万人以上の {viewers} を動員しました。",
+"q2": "{Godzilla Minus Zero} は、{more than 4.4 million viewers} を、{Japan} で動員しました。",
+"q3": "{Godzilla Minus Zero has} 動員した {more than 4.4 million viewers in Japan in 52 days.}"
+},
+{
+"q1": "{box office revenue} も、70億円を超えました。",
+"q2": "{Its box office revenue} も、{7 billion yen} を超えました。",
+"q3": "{Its box office revenue has also} 超えた {7 billion yen.}"
+},
+{
+"q1": "{These figures} は、12月24日時点の合計です。",
+"q2": "{These figures are} 合計、{as of December 24}。",
+"q3": "{These figures are the} 合計 {as of December 24.}"
+},
+{
+"q1": "{The team} は、この {film} を見た {everyone} に感謝しています。",
+"q2": "{The team also thanked everyone} 、この {film} を見た。",
+"q3": "{The team also thanked everyone who has} 見た {the film.}"
+},
+{
+"q1": "今日から、一部の {theaters} で、{IMAX} と {4D} の上映が復活します。",
+"q2": "{Starting today}、{IMAX and 4D} の上映が {are back}、{some theaters} で。",
+"q3": "{Starting today, IMAX and 4D} 上映 {are back at some theaters.}"
+},
+{
+"q1": "チームは、{year-end} と {New Year} も、{fans} を映画館にさそっています。",
+"q2": "{The team} は、{fans} を {the theaters} に、{over the year-end and New Year holidays} さそっています。",
+"q3": "{The team} さそう {fans to the theaters over the year-end and New Year holidays.}"
+}
+],
+"grammar": {
+"body": "in ＋ 期間で、「その期間のうちに」という意味になります。ここでは in 52 days が「52日間で」です。",
+"ex": [
+{
+"en": "I finished the book in three days.",
+"ja": "私は3日で本を読み終えました。"
+},
+{
+"en": "The movie made money in a week.",
+"ja": "その映画は1週間でお金を稼ぎました。"
+}
+],
+"title": "in ＋ 期間「〜で・〜かかって」"
+},
+"id": "20261225-godzilla0-70oku",
+"level": 3,
+"lines": [
+{
+"en": "Godzilla Minus Zero has drawn more than 4.4 million viewers in Japan in 52 days.",
+"ja": "『ゴジラ-0.0』は、52日間で、国内で440万人以上の観客を動員しました。",
+"mix": "『ゴジラ-0.0』は、52日間で、国内で440万人以上の {viewers} を動員しました。"
+},
+{
+"en": "Its box office revenue has also topped 7 billion yen.",
+"ja": "興行収入も、70億円を超えました。",
+"mix": "{box office} 収入も、70億円を超えました。"
+},
+{
+"en": "These figures are the totals as of December 24.",
+"ja": "この数字は、12月24日時点の合計です。",
+"mix": "この {figures} は、12月24日時点の合計です。"
+},
+{
+"en": "The team also thanked everyone who has watched the film.",
+"ja": "チームは、この映画を見た人みんなに感謝しています。",
+"mix": "チームは、この {film} を見た人みんなに感謝しています。"
+},
+{
+"en": "Starting today, IMAX and 4D screenings are back at some theaters.",
+"ja": "今日から、一部の劇場で、IMAXと4Dの上映が復活します。",
+"mix": "今日から、一部の {theaters} で、IMAXと4Dの上映が復活します。"
+},
+{
+"en": "The team invites fans to the theaters over the year-end and New Year holidays.",
+"ja": "チームは、年末年始も、ファンを映画館にさそっています。",
+"mix": "チームは、{year-end} と {New Year} も、ファンを映画館にさそっています。"
+}
+],
+"post": {
+"account": "g_minus_zero",
+"date": "2026-12-25",
+"likes": 3000,
+"name": "『ゴジラ-0.0』公式",
+"url": "https://x.com/g_minus_zero/status/2136287294588100843"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"12月1日",
+"12月24日",
+"12月25日"
+],
+"q": "このポストの数字は、いつの時点のもの？",
+"why": "3文目に as of December 24 とあります。"
+},
+{
+"a": 0,
+"choices": [
+"興行収入",
+"観客の数",
+"上映時間"
+],
+"q": "box office revenue の意味は？",
+"why": "box office は映画の売り上げ、revenue は収入の意味です。"
+},
+{
+"a": 2,
+"choices": [
+"on",
+"at",
+"in"
+],
+"q": "It took 52 days. → The movie drew viewers ___ 52 days.（52日間で）",
+"why": "期間で「〜で」は in を使います。"
+}
+],
+"summary": "『ゴジラ-0.0』が、12月24日までの52日間で、国内の観客動員440万人、興行収入70億円を超えました。今日から一部の劇場で、IMAXと4Dの上映も復活します。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "『ゴジラ-0.0』を見ましたか？どの上映方式が好きですか？",
+"q": "Have you seen Godzilla Minus Zero? Which theater format do you like?"
+},
+"title": "『ゴジラ-0.0』国内440万人・70億円を突破",
+"words": [
+{
+"ja": "（観客を）集める",
+"note": "ポストの「観客動員」は、映画が人を集めること。draw viewers と言えます。",
+"w": "draw"
+},
+{
+"ja": "興行収入",
+"note": "ポストの「興行収入」は box office（revenue をつけてもよい）。",
+"w": "box office"
+},
+{
+"ja": "〜を超える",
+"note": "ポストの「突破」は topped や passed で表せます。",
+"w": "top"
+},
+{
+"ja": "〜時点で",
+"note": "ポストの「12/24まで」の数字は、as of December 24 のように日付を示せます。",
+"w": "as of"
+},
+{
+"ja": "上映",
+"note": "ポストの「上映」は screening（映画の上映会・1回の上映）。",
+"w": "screening"
+}
+]
+},
+{
+"added": "2026-12-25T11:00",
+"addedAt": "2026-12-25T14:52",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a collaboration with shima spain village a resort complex": "複合リゾートの志摩スペイン村とのコラボ",
+"about": "〜について",
+"about the collaboration on the same day": "同じ日にコラボについて",
+"account": "アカウント",
+"also": "〜も",
+"an": "ひとつの",
+"an exotic atmosphere": "異国の雰囲気",
+"and": "そして・と",
+"anime": "アニメ",
+"around": "〜のあちこちを",
+"atmosphere": "雰囲気",
+"be": "〜である",
+"collaboration": "コラボ・協力",
+"come": "来る",
+"complex": "複合施設",
+"day": "日",
+"exotic": "異国情緒のある",
+"february": "2月",
+"february 13": "2月13日",
+"friends": "友だち（複数）",
+"frieren": "フリーレン（人名）",
+"frieren and her friends": "フリーレンと仲間たち",
+"from": "〜から",
+"from february 13 to may 5 2027": "2027年2月13日から5月5日まで",
+"has": "持っている（haveの三単現）",
+"have": "持つ・行う",
+"held": "開催された（holdの過去分詞）",
+"her": "彼女の",
+"it": "それは",
+"it will be": "それは〜される予定",
+"may": "5月",
+"may 5": "5月5日",
+"may 5 2027": "2027年5月5日",
+"official": "公式の",
+"official account": "公式アカウント",
+"on": "〜に（日付・日）",
+"posted": "投稿した",
+"resort": "リゾート",
+"same": "同じ",
+"shima": "志摩（地名）",
+"spain": "スペイン",
+"the": "その",
+"the collaboration": "そのコラボ",
+"the frieren anime": "アニメ『フリーレン』",
+"the frieren anime will": "アニメ『フリーレン』が〜する",
+"the same day": "同じ日",
+"the village": "その村",
+"the village's official account also": "村の公式アカウントも",
+"to": "〜まで",
+"travel": "旅する",
+"travel around the village": "村を旅してまわる",
+"travel around the village with frieren and her friends": "フリーレンたちと村を旅してまわる",
+"village": "村",
+"village's": "村の",
+"will": "〜する予定（未来）",
+"with": "〜と"
+},
+"grad": [
+{
+"q1": "{The Frieren anime} が、複合リゾート施設の志摩スペイン村と、{collaboration} を行います。",
+"q2": "{The Frieren anime} が、{a collaboration with Shima Spain Village, a resort complex} を行います。",
+"q3": "{The Frieren anime will} 行う {a collaboration with Shima Spain Village, a resort complex.}"
+},
+{
+"q1": "{The village} には、{exotic} な雰囲気があります。",
+"q2": "{The village} には、{an exotic atmosphere} があります。",
+"q3": "{The village} 持つ {an exotic atmosphere.}"
+},
+{
+"q1": "{Frieren} たちといっしょに、{the village} を旅しに来てください。",
+"q2": "{Frieren and her friends} といっしょに、{travel around the village} 来てください。",
+"q3": "来て {travel around the village with Frieren and her friends.}"
+},
+{
+"q1": "2027年{February 13} から {May 5} まで、開催されます。",
+"q2": "{It} は、{February 13} から {May 5, 2027} まで、開催されます。",
+"q3": "{It will be} 開催される {from February 13 to May 5, 2027.}"
+},
+{
+"q1": "志摩スペイン村の {official account} も、同じ日に {collaboration} について投稿しました。",
+"q2": "{The village's official account also} 投稿しました、{the collaboration} について、{the same day} に。",
+"q3": "{The village's official account also} 投稿した {about the collaboration on the same day.}"
+}
+],
+"grammar": {
+"body": "Come and ＋ 動詞の原形で、「〜しに来てください」とさそう言い方になります。人をさそうときによく使います。",
+"ex": [
+{
+"en": "Come and see the new movie.",
+"ja": "新しい映画を見に来てください。"
+},
+{
+"en": "Come and eat with us.",
+"ja": "いっしょに食べに来てください。"
+}
+],
+"title": "Come and 〜「〜しに来て」"
+},
+"id": "20261225-frieren-shima-spain-collab",
+"level": 2,
+"lines": [
+{
+"en": "The Frieren anime will have a collaboration with Shima Spain Village, a resort complex.",
+"ja": "アニメ『葬送のフリーレン』が、複合リゾート施設の志摩スペイン村と、コラボを行います。",
+"mix": "{anime}『葬送のフリーレン』が、複合リゾート施設の志摩スペイン村と、{collaboration} を行います。"
+},
+{
+"en": "The village has an exotic atmosphere.",
+"ja": "その村には、異国の雰囲気があります。",
+"mix": "その村には、{exotic} な雰囲気があります。"
+},
+{
+"en": "Come and travel around the village with Frieren and her friends.",
+"ja": "フリーレンたちといっしょに、村を旅しに来てください。",
+"mix": "フリーレンたちといっしょに、{village} を旅しに来てください。"
+},
+{
+"en": "It will be held from February 13 to May 5, 2027.",
+"ja": "2027年2月13日から5月5日まで、開催されます。",
+"mix": "2027年{February 13} から5月5日まで、開催されます。"
+},
+{
+"en": "The village's official account also posted about the collaboration on the same day.",
+"ja": "志摩スペイン村の公式アカウントも、同じ日にコラボについて投稿しました。",
+"mix": "志摩スペイン村の {official account} も、同じ日にコラボについて投稿しました。"
+}
+],
+"post": {
+"account": "Anime_Frieren",
+"date": "2026-12-25",
+"likes": 4300,
+"name": "TVアニメ『葬送のフリーレン』公式",
+"url": "https://x.com/Anime_Frieren/status/2136280769047974363"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"2027年2月13日から5月5日まで",
+"2027年5月5日から2月13日まで",
+"2026年2月13日から5月5日まで"
+],
+"q": "コラボがおこなわれる期間は？",
+"why": "4文目に from February 13 to May 5, 2027 とあります。"
+},
+{
+"a": 1,
+"choices": [
+"古い",
+"異国情緒のある",
+"とても大きい"
+],
+"q": "exotic の意味は？",
+"why": "an exotic atmosphere は「異国の雰囲気」です。"
+},
+{
+"a": 2,
+"choices": [
+"Goes",
+"Going",
+"Come"
+],
+"q": "___ and travel around the village.（村を旅しに来てください）",
+"why": "「〜しに来て」は Come and ＋ 動詞の原形です。"
+}
+],
+"series": "frieren",
+"summary": "『葬送のフリーレン』と志摩スペイン村のコラボが決まりました。フリーレンたちと異国情緒あふれる村を旅しよう、と呼びかけています。開催は2027年2月13日から5月5日までです。",
+"talk": {
+"hint": "I want to travel to ___.",
+"ja": "フリーレンといっしょに、どこを旅したいですか？",
+"q": "Which place do you want to travel to with Frieren?"
+},
+"title": "フリーレン×志摩スペイン村、コラボ決定",
+"words": [
+{
+"ja": "コラボ・協力",
+"note": "ポストの「コラボ」は collaboration（collab とも短くいう）。",
+"w": "collaboration"
+},
+{
+"ja": "異国情緒のある",
+"note": "ポストの「異国情緒あふれる」を exotic で表しました。",
+"w": "exotic"
+},
+{
+"ja": "雰囲気",
+"note": "「村の異国情緒」は、ここでは an exotic atmosphere（異国の雰囲気）。",
+"w": "atmosphere"
+},
+{
+"ja": "複合リゾート施設",
+"note": "ポストの「複合リゾート施設」にあたる言い方です。",
+"w": "resort complex"
+},
+{
+"ja": "開催される",
+"note": "ポストの「開催」は、イベントなら will be held で表します。",
+"w": "be held"
+}
+]
+},
+{
 "added": "2026-12-25T00:05",
 "addedAt": "2026-12-25T08:03",
 "cat": "anime",
@@ -5424,6 +6337,241 @@ window.LESSONS = [
 "ja": "スクリーン・画面",
 "note": "ポストの「スクリーンへ」。on the screen なら「画面に」。",
 "w": "screen"
+}
+]
+},
+{
+"added": "2026-12-23T18:00",
+"addedAt": "2026-12-25T14:52",
+"cat": "art",
+"gloss": {
+"and": "そして",
+"area": "周辺・地域",
+"artizon": "アーティゾン（美術館名）",
+"artizon museum": "アーティゾン美術館",
+"artizon museum will": "アーティゾン美術館は〜する",
+"artizon museum will start": "アーティゾン美術館は始める",
+"at": "〜で（場所）",
+"at artizon museum it will be": "アーティゾン美術館では〜される",
+"at each museum": "各館で",
+"at the ticket counter on the first floor from january 5": "1月5日から1階のチケット窓口で",
+"be": "〜される（be soldで）",
+"can": "〜できる",
+"choice": "選択・好み",
+"counter": "窓口・カウンター",
+"each": "それぞれの",
+"each museum": "各美術館",
+"exhibition": "展覧会",
+"first": "最初の（first floorで1階）",
+"five": "5つの",
+"five museums": "5つの美術館",
+"floor": "階・フロア",
+"for": "〜の間",
+"from": "〜から",
+"from january 5": "1月5日から",
+"including": "〜を含めて",
+"is": "〜です",
+"it": "それは（共通券）",
+"january": "1月",
+"january 5": "1月5日",
+"last": "続く・なくならない",
+"museum": "美術館",
+"museums": "美術館（複数）",
+"near": "〜の近くの",
+"of": "〜の",
+"on": "〜に（日付）",
+"on sale": "販売中",
+"one": "1つの",
+"one exhibition of your choice at each museum": "各館で好きな展覧会を1つ",
+"pass": "共通券・パス",
+"price": "価格",
+"sale": "販売（on saleで販売中）",
+"see": "見る・鑑賞する",
+"selling": "販売すること（sellの-ing形）",
+"sold": "販売される（sellの過去分詞）",
+"start": "始める",
+"station": "駅",
+"supplies": "在庫・数量",
+"tax": "税・税金",
+"the": "その",
+"the pass": "共通券",
+"the pass is valid for one year": "共通券は1年間有効",
+"the pass is valid for one year and you can": "共通券は1年有効で、〜できる",
+"the pass will be on sale at each museum": "共通券は各館で販売される",
+"the pass will be on sale at each museum while supplies": "共通券は在庫があるあいだ各館で販売",
+"the price": "価格",
+"the price is": "価格は〜です",
+"the price is 5 500 yen": "価格は5,500円",
+"the tokyo station area museum pass": "東京駅周辺美術館共通券",
+"the tokyo station area museum pass on january 5 2027": "2027年1月5日の東京駅周辺美術館共通券",
+"this": "この",
+"ticket": "チケット",
+"ticket counter": "チケット窓口",
+"tokyo": "東京",
+"tokyo station": "東京駅",
+"valid": "有効な",
+"visit": "訪れる",
+"while": "〜するあいだ",
+"will": "〜する（未来）",
+"with": "〜で・〜があれば",
+"with this pass you can visit five museums": "この共通券で5つの美術館を訪れられる",
+"year": "年・1年",
+"yen": "円",
+"you": "あなたは",
+"you can visit": "訪れることができる",
+"your": "あなたの"
+},
+"grad": [
+{
+"q1": "{Artizon Museum} は、2027年 {January 5} から「東京駅周辺美術館共通券」の販売を始めます。",
+"q2": "{Artizon Museum will} 、2027年 {January 5} から {the Tokyo Station Area Museum Pass} の販売を始めます。",
+"q3": "{Artizon Museum will start} 販売 {the Tokyo Station Area Museum Pass on January 5, 2027.}"
+},
+{
+"q1": "この {pass} で、{Tokyo Station} の近くにある5つの {museums} を訪れることができます。",
+"q2": "この {pass} で、{you can visit} {five museums}、{Tokyo Station} の近く。",
+"q3": "{With this pass, you can visit five museums} 近くの {Tokyo Station.}"
+},
+{
+"q1": "{The pass} は1年間 {valid} で、{each museum} で好きな {exhibition} を1つずつ鑑賞できます。",
+"q2": "{The pass is valid for one year}、{at each museum} 好きな {exhibition} を1つずつ鑑賞できます。",
+"q3": "{The pass is valid for one year, and you can} 鑑賞する {one exhibition of your choice at each museum.}"
+},
+{
+"q1": "{The price} は {tax} 込みで5,500円です。",
+"q2": "{The price is} 5,500円、{tax} 込み。",
+"q3": "{The price is 5,500 yen,} 含む {tax.}"
+},
+{
+"q1": "共通券は各館で {on sale} ですが、{supplies} に限りがあり、なくなり次第終了です。",
+"q2": "{The pass will be on sale at each museum} が、{supplies} に限りがあり、なくなり次第終了です。",
+"q3": "{The pass will be on sale at each museum while supplies} 残る。"
+},
+{
+"q1": "{Artizon Museum} では、{January 5} から1階の {ticket counter} で販売されます。",
+"q2": "{At Artizon Museum, it will be} {from January 5}、1階の {ticket counter} で販売。",
+"q3": "{At Artizon Museum, it will be} 販売される {at the ticket counter on the first floor from January 5.}"
+}
+],
+"grammar": {
+"body": "while は「〜しているあいだ」という意味の接続詞で、あとに「主語 ＋ 動詞」が続きます。while supplies last は「在庫（数量）が残っているあいだ」、つまり「数量限定・なくなり次第終了」という決まった言い方です。",
+"ex": [
+{
+"en": "I listen to music while I study.",
+"ja": "私は勉強しているあいだ、音楽を聞きます。"
+},
+{
+"en": "Please wait here while I call him.",
+"ja": "彼に電話するあいだ、ここで待っていてください。"
+}
+],
+"title": "while ＋ 主語 ＋ 動詞「〜するあいだ」"
+},
+"id": "20261223-art-tokyo-station-museum-pass",
+"level": 3,
+"lines": [
+{
+"en": "Artizon Museum will start selling the Tokyo Station Area Museum Pass on January 5, 2027.",
+"ja": "アーティゾン美術館は、2027年1月5日から「東京駅周辺美術館共通券」の販売を始めます。",
+"mix": "アーティゾン美術館は、2027年{January 5}から「東京駅周辺美術館共通券」の販売を始めます。"
+},
+{
+"en": "With this pass, you can visit five museums near Tokyo Station.",
+"ja": "この共通券で、東京駅の近くにある5つの美術館を訪れることができます。",
+"mix": "この共通券で、{Tokyo Station} の近くにある5つの {museums} を訪れることができます。"
+},
+{
+"en": "The pass is valid for one year, and you can see one exhibition of your choice at each museum.",
+"ja": "共通券は1年間有効で、各館で好きな展覧会を1つずつ鑑賞できます。",
+"mix": "共通券は1年間 {valid} で、各館で好きな {exhibition} を1つずつ鑑賞できます。"
+},
+{
+"en": "The price is 5,500 yen, including tax.",
+"ja": "価格は税込5,500円です。",
+"mix": "価格は {tax} 込みで5,500円です。"
+},
+{
+"en": "The pass will be on sale at each museum while supplies last.",
+"ja": "共通券は各館で販売されますが、数量に限りがあり、なくなり次第終了です。",
+"mix": "共通券は各館で {on sale} ですが、数量に限りがあり、なくなり次第終了です。"
+},
+{
+"en": "At Artizon Museum, it will be sold at the ticket counter on the first floor from January 5.",
+"ja": "アーティゾン美術館では、1月5日から1階のチケットカウンターで販売されます。",
+"mix": "アーティゾン美術館では、1月5日から1階の {ticket counter} で販売されます。"
+}
+],
+"post": {
+"account": "artizonmuseumJP",
+"date": "2026-12-23",
+"likes": 308,
+"name": "アーティゾン美術館",
+"url": "https://x.com/artizonmuseumJP/status/2135661749504483358"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"半年",
+"1年",
+"2年"
+],
+"q": "共通券は何年間有効ですか？",
+"why": "3文目に The pass is valid for one year とあります。"
+},
+{
+"a": 2,
+"choices": [
+"無料の",
+"安い",
+"有効な"
+],
+"q": "valid の意味は？",
+"why": "valid for one year は「1年間有効」です。"
+},
+{
+"a": 0,
+"choices": [
+"while",
+"during",
+"for"
+],
+"q": "The pass is on sale ___ supplies last.（数量があるあいだ販売されます）",
+"why": "あとに「主語 ＋ 動詞」（supplies last）が続くので、接続詞の while を使います。"
+}
+],
+"summary": "アーティゾン美術館が、「東京駅周辺美術館共通券」を2027年1月5日（火）から販売します。東京駅周辺の5つの美術館で、1年間のうちに各館の好きな展覧会を1つずつ見られて、価格は税込5,500円です。数量限定で、なくなり次第終了です。",
+"talk": {
+"hint": "I want to visit ___ because ___.",
+"ja": "この共通券で、どの美術館に行きたいですか？",
+"q": "Which museum do you want to visit with this pass?"
+},
+"title": "東京駅周辺美術館共通券、1月5日に販売開始",
+"words": [
+{
+"ja": "共通券・パス",
+"note": "ポストの「共通券」は a pass。the Tokyo Station Area Museum Pass が正式名の英語。",
+"w": "pass"
+},
+{
+"ja": "有効な",
+"note": "ポストの「1年間有効」は valid for one year。",
+"w": "valid"
+},
+{
+"ja": "展覧会",
+"note": "ポストの「展覧会」は exhibition。",
+"w": "exhibition"
+},
+{
+"ja": "税・税金",
+"note": "ポストの「税込」は including tax で表せます。",
+"w": "tax"
+},
+{
+"ja": "在庫・供給分",
+"note": "ポストの「数量限定・なくなり次第終了」は while supplies last（在庫があるあいだ）。",
+"w": "supplies"
 }
 ]
 },
