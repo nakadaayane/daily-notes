@@ -1,5 +1,405 @@
 window.LESSONS = [
 {
+"added": "2026-12-28T10:03",
+"addedAt": "2026-12-28T14:46",
+"cat": "movie",
+"gloss": {
+"almost": "ほとんど",
+"gives": "くれる",
+"good": "よい",
+"has": "持っている",
+"hathaway": "hathaway（絵の中の文字）",
+"hope": "希望",
+"in": "〜の中に",
+"is": "〜です",
+"it": "それ",
+"live": "生きる",
+"most": "いちばん",
+"movie": "映画",
+"over": "終わって",
+"person": "人",
+"picture": "絵・写真",
+"popular": "人気の",
+"popular picture": "人気の絵",
+"says": "言っている",
+"sequel": "続編",
+"shared": "投稿した（shareの過去形）",
+"so": "だから／とても",
+"the": "その",
+"the person says the movie": "その人は、映画が〜と言っている",
+"the person says the movie was": "その人は、映画は〜だったと言っている",
+"the picture": "その絵",
+"the picture has": "その絵には〜がある",
+"the picture has the word hathaway": "その絵には「hathaway」という文字がある",
+"the sequel": "続編",
+"the sequel gives": "続編は〜をくれる",
+"the sequel gives this person hope to": "続編はこの人に〜する希望をくれる",
+"the year": "今年",
+"the year is almost over": "今年はもうすぐ終わる",
+"the year is almost over so the person shared": "今年はもうすぐ終わるので、その人は投稿した",
+"this": "この・これ",
+"this is": "これは〜です",
+"this is the most popular picture": "これはいちばん人気の絵です",
+"to": "〜へ・〜するために",
+"was": "〜だった",
+"word": "ことば・文字",
+"year": "年"
+},
+"grad": [
+{
+"q1": "これは、今年いちばん {popular} な {picture} です。",
+"q2": "{This is} 今年いちばん {popular picture}。",
+"q3": "{This is the most popular picture} 今年。"
+},
+{
+"q1": "{The year} もあとわずかなので、その {person} は絵を投稿しました。",
+"q2": "{The year is almost over,} その {person} が {shared} 絵を。",
+"q3": "{The year is almost over, so the person shared} 絵を。"
+},
+{
+"q1": "その {person} は、{movie} がとてもよかったと言っています。",
+"q2": "{The person says the movie} は {good}、とても。",
+"q3": "{The person says the movie was} とても {good.}"
+},
+{
+"q1": "{The picture} の中には、「hathaway」という {word} があります。",
+"q2": "{The picture has} 「{hathaway}」という {word}。",
+"q3": "{The picture has the word hathaway} 中に。"
+},
+{
+"q1": "{The sequel} が、この人に生きる {hope} をくれます。",
+"q2": "{The sequel gives} この {person} に {hope} を。",
+"q3": "{The sequel gives this person hope to} 生きる。"
+}
+],
+"grammar": {
+"body": "so は形容詞の前に置いて「とても」という意味をそえます。「最高すぎた」のような強い気持ちも so good で伝えられます。",
+"ex": [
+{
+"en": "This manga is so funny.",
+"ja": "このマンガはとてもおもしろいです。"
+},
+{
+"en": "The song was so beautiful.",
+"ja": "その歌はとても美しかったです。"
+}
+],
+"title": "so ＋ 形容詞「とても〜」"
+},
+"id": "20261228-year-best-drawing-sequel",
+"level": 2,
+"lines": [
+{
+"en": "This is the most popular picture this year.",
+"ja": "これは、今年いちばん人気の絵です。",
+"mix": "これは、今年いちばん {popular} な絵です。"
+},
+{
+"en": "The year is almost over, so the person shared it.",
+"ja": "今年もあとわずかなので、その人はこの絵を投稿しました。",
+"mix": "{year} もあとわずかなので、その人は絵を投稿しました。"
+},
+{
+"en": "The person says the movie was so good.",
+"ja": "その人は、映画がとてもよかったと言っています。",
+"mix": "その人は、{movie} がとてもよかったと言っています。"
+},
+{
+"en": "The picture has the word hathaway in it.",
+"ja": "絵の中には、「hathaway」という文字があります。",
+"mix": "{picture} の中には、「hathaway」という文字があります。"
+},
+{
+"en": "The sequel gives this person hope to live.",
+"ja": "続編が、この人に生きる希望をくれます。",
+"mix": "{sequel} が、この人に生きる {hope} をくれます。"
+}
+],
+"post": {
+"account": "Onigiritakusan",
+"date": "2026-12-28",
+"likes": 2540,
+"name": "小倉",
+"url": "https://x.com/Onigiritakusan/status/2137353676197073297"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"続編",
+"新しいゲーム",
+"夏休み"
+],
+"q": "この人が「生きる希望」と言っているのは？",
+"why": "最後の文に The sequel gives this person hope to live. とあります。"
+},
+{
+"a": 1,
+"choices": [
+"始まったばかり",
+"もうすぐ終わる",
+"ずっと続く"
+],
+"q": "almost over の意味は？",
+"why": "almost は「ほとんど」、over は「終わって」。"
+},
+{
+"a": 2,
+"choices": [
+"very much",
+"too many",
+"so"
+],
+"q": "The song was ___ beautiful.（とても美しかった）",
+"why": "形容詞の前で「とても」は so（または very）。"
+}
+],
+"summary": "「今年一番伸びた絵」のハッシュタグをつけて絵を投稿した人が、映画が最高すぎたこと、そして続編が生きる希望になっていることを書いています。絵の中には「hathaway」という文字があります。",
+"talk": {
+"hint": "I want to see the sequel of ___.",
+"ja": "続編が見たい映画はどれですか？",
+"q": "Which movie has a sequel you want to see?"
+},
+"title": "今年いちばん伸びた絵：映画が最高すぎて、続編が生きる希望",
+"words": [
+{
+"ja": "人気のある",
+"note": "ポストの「一番伸びた」は、ここでは the most popular と言いかえました。",
+"w": "popular"
+},
+{
+"ja": "もうすぐ終わる",
+"note": "ポストの「残りわずか」。",
+"w": "almost over"
+},
+{
+"ja": "投稿する・共有する",
+"note": "ポストの「貼る」。share a picture ＝ 絵を投稿する。",
+"w": "share"
+},
+{
+"ja": "続編",
+"note": "ポストの「続編」。",
+"w": "sequel"
+},
+{
+"ja": "希望",
+"note": "ポストの「生きる希望」は hope to live。",
+"w": "hope"
+}
+]
+},
+{
+"added": "2026-12-28T00:05",
+"addedAt": "2026-12-28T14:46",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"according": "〜によると",
+"according to": "〜によると",
+"according to the": "〜によると",
+"account": "アカウント",
+"again": "また",
+"also": "〜も・さらに",
+"at": "〜で・〜に",
+"at the movie theater": "映画館で",
+"be": "〜になる",
+"drama's": "ドラマの",
+"everyone": "みんな",
+"fans": "ファン",
+"for": "〜に対して・〜のための",
+"graduation": "卒業",
+"graduation trip": "卒業旅行",
+"happy": "幸せな",
+"has": "持っている",
+"it": "それ",
+"it says it was happy": "幸せだったと言っている",
+"it says it was happy to take a wonderful trip with everyone again": "みんなとすてきな旅ができてまた幸せだったと言っている",
+"its": "その",
+"its fans": "そのファン",
+"its fans for their support": "そのファンの応援に",
+"likes": "いいね",
+"more": "もっと・より多く",
+"more than 16 000 likes": "16,000以上のいいね",
+"movie": "映画",
+"movie theater": "映画館",
+"next": "次の",
+"next trip": "次の旅",
+"official": "公式の",
+"official account": "公式アカウント",
+"post": "ポスト・投稿",
+"received": "受け取った・集めた",
+"says": "言っている",
+"see": "見る",
+"support": "応援",
+"take": "する（旅をする）",
+"than": "〜より",
+"thanked": "感謝した",
+"the": "その",
+"the drama's official account": "ドラマの公式アカウント",
+"the next trip": "次の旅",
+"the next trip will be a graduation trip": "次の旅は卒業旅行になる",
+"the post": "そのポスト",
+"the post also says": "ポストは〜とも言っている",
+"the post has": "そのポストは〜を持っている",
+"theater": "劇場・映画館",
+"their": "彼らの",
+"this": "この・これ",
+"to": "〜へ・〜するために",
+"trip": "旅",
+"was": "〜だった",
+"will": "〜するだろう",
+"with": "〜と一緒に",
+"wonderful": "すばらしい・素敵な",
+"wonderful trip": "すばらしい旅",
+"year": "年",
+"you": "あなた"
+},
+"grad": [
+{
+"q1": "ドラマの {official account} が、{fans} の {support} に感謝しました。",
+"q2": "{The drama's official account} が、{its fans} の {support} に 感謝。",
+"q3": "{The drama's official account} 感謝した {its fans for their support.}"
+},
+{
+"q1": "ポストは、今年も {everyone} と素敵な {trip} ができて、{happy} だったと言っています。",
+"q2": "{It says it was happy} 今年も {everyone} と {wonderful trip} できて。",
+"q3": "{It says it was happy to take a wonderful trip with everyone again} 今年。"
+},
+{
+"q1": "ポストによると、{next trip} は {graduation trip} です。",
+"q2": "{According to} ポスト、{the next trip} は {graduation trip}。",
+"q3": "{According to the} ポスト、{the next trip will be a graduation trip.}"
+},
+{
+"q1": "{The post} は、「{movie theater} でお会いしましょう」とも言っています。",
+"q2": "{The post} は、「お会いしましょう {at the movie theater}」とも言っています。",
+"q3": "{The post also says,} お会いしましょう {at the movie theater.}"
+},
+{
+"q1": "この {post} は、16,000以上の {likes} を集めています。",
+"q2": "{The post} は、{more than 16,000 likes} を 集めています。",
+"q3": "{The post has} 集めた {more than 16,000 likes.}"
+}
+],
+"grammar": {
+"body": "情報のもとを言うときは According to の後ろに人やポストなどを置きます。「〜によると」の形で、文の最初によく使います。",
+"ex": [
+{
+"en": "According to the news, the movie will open in March.",
+"ja": "ニュースによると、その映画は3月に公開されます。"
+},
+{
+"en": "According to my friend, the cafe is very good.",
+"ja": "友だちによると、そのカフェはとてもよいそうです。"
+}
+],
+"title": "According to 〜「〜によると」"
+},
+"id": "20261228-shugaku-drama-thanks",
+"level": 3,
+"lines": [
+{
+"en": "The drama's official account thanked its fans for their support.",
+"ja": "ドラマの公式アカウントが、ファンの応援に感謝しました。",
+"mix": "ドラマの公式 {account} が、ファンの {support} に感謝しました。"
+},
+{
+"en": "It says it was happy to take a wonderful trip with everyone again this year.",
+"ja": "ポストは、今年もみんなと素敵な旅ができて幸せだったと言っています。",
+"mix": "ポストは、今年もみんなと素敵な {trip} ができて、{happy} だったと言っています。"
+},
+{
+"en": "According to the post, the next trip will be a graduation trip.",
+"ja": "ポストによると、次の旅は卒業旅行です。",
+"mix": "ポストによると、次の旅は {graduation trip} です。"
+},
+{
+"en": "The post also says, See you at the movie theater.",
+"ja": "ポストは、「映画館でお会いしましょう」とも言っています。",
+"mix": "ポストは、「{movie theater} でお会いしましょう」とも言っています。"
+},
+{
+"en": "The post has received more than 16,000 likes.",
+"ja": "このポストは、16,000以上のいいねを集めています。",
+"mix": "このポストは、16,000以上の {likes} を集めています。"
+}
+],
+"post": {
+"account": "dramal_abc",
+"date": "2026-12-28",
+"likes": 16779,
+"name": "「修学旅行で仲良くないグループに入りました２」【公式】",
+"url": "https://x.com/dramal_abc/status/2137203320272069016"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"卒業旅行",
+"夏の旅行",
+"海外ロケ"
+],
+"q": "ポストによると、次の旅は？",
+"why": "3文目に the next trip will be a graduation trip とあります。"
+},
+{
+"a": 0,
+"choices": [
+"応援",
+"文句",
+"注文"
+],
+"q": "support の意味は？",
+"why": "support は「応援・支え」です。"
+},
+{
+"a": 1,
+"choices": [
+"Because of",
+"According to",
+"Thank you for"
+],
+"q": "___ the post, the next trip will be a graduation trip.",
+"why": "「〜によると」は According to です。"
+}
+],
+"summary": "ドラマ『修学旅行で仲良くないグループに入りました２』の公式アカウントが、ファンの応援に感謝を伝えました。ポストによると、次の旅は卒業旅行で、「映画館でお会いしましょう」とも書かれています。16,000以上のいいねがつきました。",
+"talk": {
+"hint": "I want to see it because ___.",
+"ja": "その映画を見たいですか？ それはなぜですか？",
+"q": "Do you want to see the movie? Why?"
+},
+"title": "ドラマ『修学旅行で仲良くないグループに入りました２』、次は卒業旅行＆映画館で",
+"words": [
+{
+"ja": "応援・支え",
+"note": "ポストの「ご声援」は their support。",
+"w": "support"
+},
+{
+"ja": "公式の",
+"note": "official account ＝ 公式アカウント。",
+"w": "official"
+},
+{
+"ja": "すばらしい・素敵な",
+"note": "ポストの「素敵な旅」は a wonderful trip。",
+"w": "wonderful"
+},
+{
+"ja": "卒業",
+"note": "ポストの「卒業旅行」は a graduation trip。",
+"w": "graduation"
+},
+{
+"ja": "受け取る・集める",
+"note": "has received likes ＝ いいねを集めている。",
+"w": "receive"
+}
+]
+},
+{
 "added": "2026-12-28T00:05",
 "addedAt": "2026-12-28T08:03",
 "cat": "anime",
@@ -476,6 +876,425 @@ window.LESSONS = [
 "ja": "〜かどうか",
 "note": "ポストの「〜かどうか関係なく」は whether ... or not で言えます。",
 "w": "whether"
+}
+]
+},
+{
+"added": "2026-12-27T21:26",
+"addedAt": "2026-12-28T14:46",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"all": "すべて",
+"at": "〜で・〜に",
+"but": "でも",
+"but the person went to": "でも、その人は〜へ行った",
+"chiikawa": "ちいかわ（作品名）",
+"did": "〜した（doの過去形）",
+"did not know": "知らなかった",
+"drawing": "絵",
+"drawing in it": "その中の絵",
+"film": "映画・作品",
+"gave": "あげた（giveの過去形）",
+"great": "すばらしい",
+"has": "持っている",
+"in": "〜の中に",
+"it": "それ",
+"know": "知る",
+"like": "いいね",
+"more": "もっと・より多く",
+"more than 4 000 people gave": "4,000人以上が〜をあげた",
+"more than 4 000 people gave the post": "4,000人以上がそのポストに〜をあげた",
+"movie": "映画",
+"not": "〜ない",
+"people": "人々",
+"person": "人",
+"post": "ポスト・投稿",
+"say": "言う（書いてある）",
+"see": "見る",
+"small": "小さな",
+"than": "〜より",
+"the": "その",
+"the chiikawa movie": "ちいかわの映画",
+"the person went": "その人は行った",
+"the post": "そのポスト",
+"the post has": "そのポストは〜を持っている",
+"the post has a": "そのポストには〜がある",
+"the words in the drawing": "絵の中の文字",
+"the words in the drawing say it was a": "絵の中の文字は〜だったと言っている",
+"this": "この・これ",
+"this person did not know chiikawa": "この人はちいかわを知らなかった",
+"to": "〜へ・〜するために",
+"was": "〜だった",
+"went": "行った（goの過去形）",
+"words": "文字・ことば"
+},
+"grad": [
+{
+"q1": "この {person} は、{Chiikawa} のことを全然知りませんでした。",
+"q2": "この {person} は、{Chiikawa} を {did not know} 全然。",
+"q3": "{This person did not know Chiikawa} 全然。"
+},
+{
+"q1": "でも、その人は {Chiikawa} の {movie} を観に行きました。",
+"q2": "でも、{the person went} 観に、{Chiikawa} の {movie}。",
+"q3": "{But the person went to} 観る {the Chiikawa movie.}"
+},
+{
+"q1": "{The post} には、小さな {drawing} がついています。",
+"q2": "{The post has} 小さな {drawing}。",
+"q3": "{The post has a} 小さな {drawing in it.}"
+},
+{
+"q1": "絵の中の {words} は、すばらしい {film} だったと言っています。",
+"q2": "{The words in the drawing} は、すばらしい {film} だったと {say}。",
+"q3": "{The words in the drawing say it was a} すばらしい {film.}"
+},
+{
+"q1": "4,000人以上の {people} が、この {post} にいいねしました。",
+"q2": "{More than 4,000 people gave} この {post} にいいね。",
+"q3": "{More than 4,000 people gave the post} いいね。"
+}
+],
+"grammar": {
+"body": "過去のことを「〜しなかった」と言うときは did not の後ろに動詞のもとの形を置きます。know は knew にしません。",
+"ex": [
+{
+"en": "I did not watch the movie.",
+"ja": "わたしはその映画を見ませんでした。"
+},
+{
+"en": "He did not read the manga.",
+"ja": "彼はそのマンガを読みませんでした。"
+}
+],
+"title": "did not ＋ 動詞の原形「〜しませんでした」"
+},
+"id": "20261227-chiikawa-movie-drawing",
+"level": 1,
+"lines": [
+{
+"en": "This person did not know Chiikawa at all.",
+"ja": "この人は、ちいかわのことを全然知りませんでした。",
+"mix": "この {person} は、ちいかわのことを全然知りませんでした。"
+},
+{
+"en": "But the person went to see the Chiikawa movie.",
+"ja": "でも、その人はちいかわの映画を観に行きました。",
+"mix": "でも、その人はちいかわの {movie} を観に行きました。"
+},
+{
+"en": "The post has a small drawing in it.",
+"ja": "ポストには、小さな絵がついています。",
+"mix": "ポストには、小さな {drawing} がついています。"
+},
+{
+"en": "The words in the drawing say it was a great film.",
+"ja": "絵の中の文字は、すばらしい作品だったと言っています。",
+"mix": "絵の中の {words} は、すばらしい作品だったと言っています。"
+},
+{
+"en": "More than 4,000 people gave the post a like.",
+"ja": "4,000人以上の人が、このポストにいいねしました。",
+"mix": "4,000人以上の {people} が、このポストにいいねしました。"
+}
+],
+"post": {
+"account": "vinegarSU",
+"date": "2026-12-27",
+"likes": 4909,
+"name": "酢",
+"url": "https://x.com/vinegarSU/status/2137163166895509558"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"知らなかった",
+"少し知っていた",
+"よく知っていた"
+],
+"q": "この人はちいかわを知っていた？",
+"why": "1文目に did not know Chiikawa at all とあります。"
+},
+{
+"a": 1,
+"choices": [
+"音楽",
+"絵",
+"お店"
+],
+"q": "drawing の意味は？",
+"why": "drawing は手でかいた「絵」です。"
+},
+{
+"a": 2,
+"choices": [
+"knew",
+"knows",
+"know"
+],
+"q": "He did not ___ Chiikawa.（彼はちいかわを知りませんでした）",
+"why": "did not の後ろは動詞のもとの形 know です。"
+}
+],
+"summary": "ちいかわのことを全然知らなかった人が、ちいかわの映画を観に行きました。映画のあと、手書きの絵と「すごくいい作品だった」という言葉を投稿し、4,000以上のいいねを集めました。",
+"talk": {
+"hint": "Yes, I do. / No, I do not.",
+"ja": "ちいかわを知っていますか？",
+"q": "Do you know Chiikawa?"
+},
+"title": "ちいかわを知らない人が、ちいかわの映画を観てきた",
+"words": [
+{
+"ja": "まったく・全然",
+"note": "ポストの「全然知らない」は did not know ... at all。",
+"w": "at all"
+},
+{
+"ja": "映画",
+"note": "ポストの「映画」。film でも同じ意味です。",
+"w": "movie"
+},
+{
+"ja": "絵（手でかいもの）",
+"note": "ポストの「絵」。picture は写真や絵全体のこと。",
+"w": "drawing"
+},
+{
+"ja": "文字・ことば",
+"note": "絵の中に書かれた「すごくいい作品だった」の部分です。",
+"w": "words"
+},
+{
+"ja": "いいね",
+"note": "a like ＝ 1つのいいね。動詞の like は「好き」。",
+"w": "like"
+}
+]
+},
+{
+"added": "2026-12-27T19:55",
+"addedAt": "2026-12-28T14:46",
+"cat": "art",
+"gloss": {
+"a": "ひとつの",
+"a reservation": "予約",
+"a reservation for two or more people": "2人以上の予約",
+"are": "〜です",
+"because": "なぜなら",
+"best": "いちばんよい",
+"by": "〜に（によって）",
+"by the clotted cream": "クロテッドクリームに",
+"cafe1894": "Cafe1894（カフェの名前）",
+"cafe1894 is": "Cafe1894は〜です",
+"cafe1894 is inside the mitsubishi ichigokan": "Cafe1894は三菱一号館の中にある",
+"can": "〜できる",
+"clotted": "クロテッド（濃厚な）",
+"clotted cream": "クロテッドクリーム",
+"cream": "クリーム",
+"event": "催し物",
+"for": "〜に対して・〜のための",
+"free": "自由な・無料の",
+"free refills of tea": "紅茶のおかわり自由",
+"get": "手に入れる",
+"hard": "むずかしい",
+"have": "持つ・飲む",
+"holiday": "休日・休み",
+"holiday reservations": "休日の予約",
+"ichigokan": "一号館",
+"inside": "〜の中に",
+"is": "〜です",
+"it": "それ",
+"it opens for a limited time": "期間限定で開いている",
+"limited": "限られた",
+"limited time": "期間限定",
+"mitsubishi": "三菱",
+"mitsubishi ichigokan": "三菱一号館",
+"more": "もっと・より多く",
+"moved": "感動した",
+"museum": "美術館",
+"need": "必要とする",
+"no": "〜がない",
+"no event": "催し物がない",
+"of": "〜の",
+"opens": "開く",
+"or": "または",
+"people": "人々",
+"person": "人",
+"refills": "おかわり",
+"reservation": "予約",
+"reservations": "予約",
+"tea": "紅茶",
+"the": "その",
+"the mitsubishi ichigokan": "三菱一号館",
+"the person was": "その人は〜だった",
+"there": "そこに（there is〜）",
+"there is no event": "催し物がない",
+"time": "期間・時間",
+"to": "〜へ・〜するために",
+"to get": "取ること",
+"two": "2つの",
+"two or more people": "2人以上",
+"was": "〜だった",
+"weekdays": "平日",
+"weekdays are best": "平日がいちばんよい",
+"weekdays are best because holiday reservations are": "休日の予約は〜なので平日がいちばんよい",
+"when": "〜のとき",
+"you": "あなた",
+"you can": "〜できる"
+},
+"grad": [
+{
+"q1": "{Cafe1894} は、{Mitsubishi Ichigokan} 美術館の中にあります。",
+"q2": "{Cafe1894 is} 中に {the Mitsubishi Ichigokan} 美術館。",
+"q3": "{Cafe1894 is inside the Mitsubishi Ichigokan} 美術館。"
+},
+{
+"q1": "{event} がない間の {limited time} だけ開いています。",
+"q2": "{It opens for a limited time}、{no event} のとき。",
+"q3": "{It opens for a limited time} ときに {there is no event.}"
+},
+{
+"q1": "{reservation} が必要で、{two} 人以上で利用できます。",
+"q2": "{You} は {a reservation} が必要で、{two or more people}。",
+"q3": "{You} 必要 {a reservation for two or more people.}"
+},
+{
+"q1": "{holiday} は {reservations} が取りにくいので、{weekdays} がおすすめです。",
+"q2": "{Weekdays are best} {holiday reservations} は 取りにくい。",
+"q3": "{Weekdays are best because holiday reservations are} 難しい {to get.}"
+},
+{
+"q1": "{tea} の {refills} は、自由です。",
+"q2": "{free refills of tea} が飲めます。",
+"q3": "{You can} 飲む {free refills of tea.}"
+},
+{
+"q1": "その {person} は、{clotted cream} に感動しました。",
+"q2": "{The person was} {clotted cream} に感動。",
+"q3": "{The person was} 感動した {by the clotted cream.}"
+}
+],
+"grammar": {
+"body": "理由を言うときは because を使います。結果の文のあとに because ＋ 理由の文をつなぎます。",
+"ex": [
+{
+"en": "I stayed home because it rained.",
+"ja": "雨が降ったので、家にいました。"
+},
+{
+"en": "She likes this cafe because the tea is good.",
+"ja": "紅茶がおいしいので、彼女はこのカフェが好きです。"
+}
+],
+"title": "because「〜なので」"
+},
+"id": "20261227-art-cafe1894-ichigokan",
+"level": 2,
+"lines": [
+{
+"en": "Cafe1894 is inside the Mitsubishi Ichigokan Museum.",
+"ja": "Cafe1894は、三菱一号館美術館の中にあります。",
+"mix": "{Cafe1894} は、三菱一号館美術館の中にあります。"
+},
+{
+"en": "It opens for a limited time when there is no event.",
+"ja": "催し物がない間の、期間限定で開いています。",
+"mix": "催し物がない間の {limited time} だけ開いています。"
+},
+{
+"en": "You need a reservation for two or more people.",
+"ja": "予約が必要で、2人以上で利用できます。",
+"mix": "{reservation} が必要で、2人以上で利用できます。"
+},
+{
+"en": "Weekdays are best because holiday reservations are hard to get.",
+"ja": "休日は予約が取りにくいので、平日がおすすめです。",
+"mix": "休日は予約が取りにくいので、{weekdays} がおすすめです。"
+},
+{
+"en": "You can have free refills of tea.",
+"ja": "紅茶は、おかわり自由です。",
+"mix": "{tea} は、おかわり自由です。"
+},
+{
+"en": "The person was moved by the clotted cream.",
+"ja": "投稿した人は、クロテッドクリームに感動しました。",
+"mix": "投稿した人は、{clotted cream} に感動しました。"
+}
+],
+"post": {
+"account": "bambohc",
+"date": "2026-12-27",
+"likes": 779,
+"name": "はこ",
+"url": "https://x.com/bambohc/status/2137140205207634081"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"平日",
+"休日",
+"年末"
+],
+"q": "ポストによると、おすすめの日は？",
+"why": "4文目に Weekdays are best とあります。"
+},
+{
+"a": 0,
+"choices": [
+"おかわり",
+"予約",
+"注文"
+],
+"q": "refill の意味は？",
+"why": "refill は飲み物の「おかわり」です。"
+},
+{
+"a": 1,
+"choices": [
+"but",
+"because",
+"or"
+],
+"q": "Weekdays are best ___ holiday reservations are hard to get.",
+"why": "理由をつなぐのは because です。"
+}
+],
+"summary": "三菱一号館美術館の中にあるCafe1894が、催し物のない期間限定で営業しています。2人から予約制で、休日は予約が取りにくいので平日がおすすめだそうです。紅茶はおかわり自由で、クロテッドクリームに感動したと書かれています。",
+"talk": {
+"hint": "Yes, I do. I like ___.",
+"ja": "美術館のカフェは好きですか？",
+"q": "Do you like museum cafes?"
+},
+"title": "三菱一号館美術館のCafe1894、展覧会のない期間だけのアフタヌーンティー",
+"words": [
+{
+"ja": "期間限定",
+"note": "ポストの「期間限定」は for a limited time。",
+"w": "limited time"
+},
+{
+"ja": "予約",
+"note": "ポストの「予約制」は a reservation が必要、ということ。",
+"w": "reservation"
+},
+{
+"ja": "平日",
+"note": "ポストの「平日」。holiday は休日。",
+"w": "weekday"
+},
+{
+"ja": "おかわり",
+"note": "ポストの「ティーフリー」は free refills of tea（おかわり自由）。",
+"w": "refill"
+},
+{
+"ja": "感動した",
+"note": "ポストの「感動」は was moved（impressed でも可）。",
+"w": "moved"
 }
 ]
 },
@@ -4900,6 +5719,236 @@ window.LESSONS = [
 "ja": "終わる",
 "note": "ポストの「会期は〜6月20日」は It ends on June 20. と言えます。",
 "w": "end"
+}
+]
+},
+{
+"added": "2026-12-26T16:33",
+"addedAt": "2026-12-28T14:46",
+"cat": "art",
+"gloss": {
+"a": "ひとつの",
+"a new column on an art exhibition website": "美術展サイトの新しい連載記事",
+"a new column on an art exhibition website was": "美術展サイトの新しい連載記事が〜された",
+"after": "〜のあと",
+"after the new year holiday closure": "年末年始の休館のあと",
+"after the new year holiday closure the museum will": "休館のあと、美術館は〜する",
+"again": "また",
+"also": "〜も・さらに",
+"an": "ひとつの",
+"art": "アート・美術",
+"art exhibition": "美術展",
+"at": "〜で・〜に",
+"at the tokyo metropolitan art museum": "東京都美術館で",
+"closure": "休館",
+"column": "連載記事",
+"curator": "学芸員",
+"deep": "深い",
+"exhibition": "展覧会",
+"had": "した（haveの過去形）",
+"holiday": "休日・休み",
+"it": "それ",
+"it was the work": "それは作品だった",
+"it was the work that": "それは〜した作品だった",
+"january": "1月",
+"january 4": "1月4日",
+"kumi": "久美（人名）",
+"kumi sasaki": "佐々木久美",
+"kumi sasaki visited the orsay": "佐々木久美さんはオルセー〜を訪れた",
+"love": "愛・好き",
+"metropolitan": "都立の",
+"mr": "〜さん",
+"mr ohashi": "大橋さん",
+"museum": "美術館",
+"new": "新しい",
+"new year": "年末年始・新年",
+"night": "夜",
+"of": "〜の",
+"ohashi": "大橋（人名）",
+"on": "〜について・〜に",
+"on january 4": "1月4日に",
+"open": "開く",
+"orsay": "オルセー",
+"published": "公開された",
+"sasaki": "佐々木（人名）",
+"sasaki also had": "佐々木さんは〜もした",
+"sasaki also had a": "佐々木さんは〜もした",
+"saw": "見た・会った",
+"starry": "星月夜の（星のきらめく）",
+"starry night": "星月夜",
+"started": "始めた",
+"talk": "話",
+"talk with the curator mr ohashi": "学芸員の大橋さんとの話",
+"that": "〜した（関係代名詞）",
+"the": "その",
+"the museum": "美術館",
+"the orsay": "オルセー",
+"the starry night": "《星月夜》",
+"the starry night again": "《星月夜》にまた",
+"their": "彼らの",
+"their love of art": "アートへの愛",
+"tokyo": "東京",
+"tokyo metropolitan art museum": "東京都美術館",
+"visited": "訪れた",
+"was": "〜だった",
+"website": "ウェブサイト",
+"will": "〜するだろう",
+"with": "〜と一緒に",
+"with the curator": "学芸員と",
+"work": "作品",
+"year": "年"
+},
+"grad": [
+{
+"q1": "{art exhibition} の {website} に、新しい {column} が掲載されました。",
+"q2": "{A new column on an art exhibition website} が 掲載。",
+"q3": "{A new column on an art exhibition website was} 公開された。"
+},
+{
+"q1": "{Kumi Sasaki} さんは、東京都美術館の {Orsay} 展を訪れました。",
+"q2": "{Kumi Sasaki} さんは、{Tokyo Metropolitan Art Museum} の {the Orsay} 展を {visited}。",
+"q3": "{Kumi Sasaki visited the Orsay} 展覧会 {at the Tokyo Metropolitan Art Museum.}"
+},
+{
+"q1": "佐々木さんは、{The Starry Night} にまた会いました。",
+"q2": "{Sasaki} さんは、{The Starry Night} に {again}。",
+"q3": "{Sasaki} 会いました {The Starry Night again.}"
+},
+{
+"q1": "それは、{art} を好きになったきっかけの {work} でした。",
+"q2": "{It was the work} 好きになった {art} への {love}。",
+"q3": "{It was the work that} 始めた {their love of art.}"
+},
+{
+"q1": "{Sasaki} さんは、{curator} の {Mr. Ohashi} とも深い話をしました。",
+"q2": "{Sasaki also had} 深い {talk} {with the curator,} {Mr. Ohashi.}",
+"q3": "{Sasaki also had a} 深い {talk with the curator, Mr. Ohashi.}"
+},
+{
+"q1": "{New Year} の {closure} のあと、{the museum} は1月4日に開きます。",
+"q2": "{After the New Year holiday closure,} {the museum} は {January 4} に開きます。",
+"q3": "{After the New Year holiday closure, the museum will} 開く {on January 4.}"
+}
+],
+"grammar": {
+"body": "名詞のあとに that ＋ 動詞を置くと、その名詞を説明できます。the work that started 〜 ＝ 「〜を始めた作品」。人のときは who、ものには that や which を使います。",
+"ex": [
+{
+"en": "This is the movie that made me cry.",
+"ja": "これは、わたしを泣かせた映画です。"
+},
+{
+"en": "He is the artist that painted this picture.",
+"ja": "彼は、この絵をかいた画家です。"
+}
+],
+"title": "関係代名詞 that「〜した作品」"
+},
+"id": "20261226-art-orsay-sasaki-column",
+"level": 3,
+"lines": [
+{
+"en": "A new column on an art exhibition website was published.",
+"ja": "美術展のウェブサイトに、新しい連載記事が掲載されました。",
+"mix": "美術展のウェブサイトに、新しい {column} が掲載されました。"
+},
+{
+"en": "Kumi Sasaki visited the Orsay exhibition at the Tokyo Metropolitan Art Museum.",
+"ja": "佐々木久美さんは、東京都美術館のオルセー美術館展を訪れました。",
+"mix": "佐々木久美さんは、東京都美術館の {Orsay} 展を訪れました。"
+},
+{
+"en": "Sasaki saw The Starry Night again.",
+"ja": "佐々木さんは、《星月夜》にまた会いました。",
+"mix": "佐々木さんは、{Starry Night} にまた会いました。"
+},
+{
+"en": "It was the work that started their love of art.",
+"ja": "それは、アートを好きになったきっかけの作品でした。",
+"mix": "それは、アートを好きになったきっかけの {work} でした。"
+},
+{
+"en": "Sasaki also had a deep talk with the curator, Mr. Ohashi.",
+"ja": "佐々木さんは、学芸員の大橋さんとも深い話をしました。",
+"mix": "佐々木さんは、{curator} の大橋さんとも深い話をしました。"
+},
+{
+"en": "After the New Year holiday closure, the museum will open on January 4.",
+"ja": "年末年始の休館のあと、美術館は1月4日に開きます。",
+"mix": "{New Year} の休館のあと、美術館は1月4日に開きます。"
+}
+],
+"post": {
+"account": "kumi_staff",
+"date": "2026-12-26",
+"likes": 1045,
+"name": "kumi_staff",
+"url": "https://x.com/kumi_staff/status/2136727135410888707"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"《星月夜》",
+"《睡蓮》",
+"《叫び》"
+],
+"q": "佐々木さんが再会した作品は？",
+"why": "3文目に Sasaki saw The Starry Night again. とあります。"
+},
+{
+"a": 0,
+"choices": [
+"学芸員",
+"観光客",
+"警備員"
+],
+"q": "curator の意味は？",
+"why": "curator は美術館の「学芸員」です。"
+},
+{
+"a": 1,
+"choices": [
+"who",
+"that",
+"what"
+],
+"q": "It was the work ___ started their love of art.",
+"why": "ものを説明する関係代名詞は that（または which）。"
+}
+],
+"summary": "美術展ナビの連載「渦巻くアート」に、佐々木久美さんが東京都美術館の「オルセー美術館所蔵 いまを生きる歓び」を訪れた回が公開されました。アートにはまるきっかけだった《星月夜》と再会し、大橋学芸員と深い話をしています。年末年始の休館は1月4日に明けます。",
+"talk": {
+"hint": "I like ___ because ___.",
+"ja": "好きな作品はどれですか？ それはなぜですか？",
+"q": "Which artwork do you like? Why?"
+},
+"title": "東京都美術館「オルセー美術館所蔵 いまを生きる歓び」を訪れた連載記事",
+"words": [
+{
+"ja": "連載記事・コラム",
+"note": "ポストの「連載」。新聞や雑誌・サイトの決まったコーナーのこと。",
+"w": "column"
+},
+{
+"ja": "展覧会・展示",
+"note": "ポストの「展」。exhibit は動詞（展示する）でも使います。",
+"w": "exhibition"
+},
+{
+"ja": "学芸員",
+"note": "ポストの「学芸員」。美術館で作品を研究・管理する人。",
+"w": "curator"
+},
+{
+"ja": "閉まること・休館",
+"note": "ポストの「休館」は closure（museum is closed）。",
+"w": "closure"
+},
+{
+"ja": "深い",
+"note": "ポストの「深い話」は a deep talk。",
+"w": "deep"
 }
 ]
 },
