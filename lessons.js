@@ -1,5 +1,874 @@
 window.LESSONS = [
 {
+"added": "2026-12-29T12:00",
+"addedAt": "2026-12-29T14:50",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a video": "動画",
+"actors": "俳優・声優たち",
+"akaashi": "赤葦（名字）",
+"anime": "アニメ",
+"bakemono-tachi": "バケモノたち",
+"bokuto": "木兎（名字）",
+"both": "両方の",
+"both of the actors": "ふたりの俳優（声優）",
+"comments": "コメント",
+"haikyu": "ハイキュー",
+"haikyu bakemono-tachi no ikutokoro": "ハイキュー!! バケモノたちの行くところ",
+"ikutokoro": "行くところ",
+"in": "〜で・〜に",
+"in 2027": "2027年に",
+"includes": "含んでいる",
+"keiji": "京治（名前）",
+"keiji akaashi": "赤葦京治",
+"kimura": "木村（名字）",
+"kotaro": "光太郎（名前）",
+"kotaro bokuto": "木兎光太郎",
+"no": "の（日本語の「の」）",
+"of": "〜の",
+"official": "公式の",
+"osaka": "逢坂（名字）",
+"plays": "演じる",
+"post": "ポスト・投稿",
+"role": "役",
+"ryohei": "良平（名前）",
+"ryohei kimura": "木村良平",
+"ryohei kimura plays the role of kotaro bokuto in the": "木村良平は、〜のアニメで木兎光太郎の役を演じる",
+"ryota": "良太（名前）",
+"ryota osaka": "逢坂良太",
+"ryota osaka plays the role of keiji akaashi in the": "逢坂良太は、〜のアニメで赤葦京治の役を演じる",
+"sent": "送った",
+"starts": "始まる",
+"the": "その",
+"the official post": "その公式ポスト",
+"their": "彼らの",
+"their comments": "彼らのコメント",
+"video": "動画"
+},
+"grad": [
+{
+"q1": "公式 {post} には、{video} がついています。",
+"q2": "{The official post} には、{video} がついています。",
+"q3": "{The official post} 含む {a video.}"
+},
+{
+"q1": "{Ryohei Kimura} さんは、アニメで、木兎光太郎の {role} を演じています。",
+"q2": "{Ryohei Kimura} さんは、アニメで、{Kotaro Bokuto} の {role} を演じています。",
+"q3": "{Ryohei Kimura plays the role of Kotaro Bokuto in the} アニメ。"
+},
+{
+"q1": "{Ryota Osaka} さんは、アニメで、赤葦京治の {role} を演じています。",
+"q2": "{Ryota Osaka} さんは、アニメで、{Keiji Akaashi} の {role} を演じています。",
+"q3": "{Ryota Osaka plays the role of Keiji Akaashi in the} アニメ。"
+},
+{
+"q1": "おふたりの {actors} から、{comments} が届きました。",
+"q2": "{Both of the actors} から、{comments} が届きました。",
+"q3": "{Both of the actors} 送った {their comments.}"
+},
+{
+"q1": "『{Haikyu!!} バケモノたちの行くところ』は、{2027} 年に「試合開始」です。",
+"q2": "『{Haikyu!! Bakemono-tachi no Ikutokoro}』は、{2027} 年に「試合開始」です。",
+"q3": "{Haikyu!! Bakemono-tachi no Ikutokoro} 始まる {in 2027.}"
+}
+],
+"grammar": {
+"body": "「〜の役を演じる」は play the role of 〜 と言います。of のあとに役の名前を置きます。アニメや映画の話でよく使います。",
+"ex": [
+{
+"en": "She plays the role of a teacher.",
+"ja": "彼女は先生の役を演じています。"
+},
+{
+"en": "He played the role of a king.",
+"ja": "彼は王様の役を演じました。"
+}
+],
+"title": "the role of 〜「〜の役」"
+},
+"id": "20261229-haikyu-bakemono-comment",
+"level": 2,
+"lines": [
+{
+"en": "The official post includes a video.",
+"ja": "公式ポストには、動画がついています。",
+"mix": "公式ポストには、{video} がついています。"
+},
+{
+"en": "Ryohei Kimura plays the role of Kotaro Bokuto in the anime.",
+"ja": "木村良平さんは、アニメで、木兎光太郎の役を演じています。",
+"mix": "木村良平さんは、アニメで、木兎光太郎の {role} を演じています。"
+},
+{
+"en": "Ryota Osaka plays the role of Keiji Akaashi in the anime.",
+"ja": "逢坂良太さんは、アニメで、赤葦京治の役を演じています。",
+"mix": "逢坂良太さんは、アニメで、赤葦京治の {role} を演じています。"
+},
+{
+"en": "Both of the actors sent their comments.",
+"ja": "おふたりの俳優から、コメントが届きました。",
+"mix": "おふたりの俳優から、{comments} が届きました。"
+},
+{
+"en": "Haikyu!! Bakemono-tachi no Ikutokoro starts in 2027.",
+"ja": "『ハイキュー!! バケモノたちの行くところ』は、2027年に「試合開始」です。",
+"mix": "『ハイキュー!! バケモノたちの行くところ』は、{2027} 年に「試合開始」です。"
+}
+],
+"post": {
+"account": "animehaikyu_com",
+"date": "2026-12-29",
+"likes": 8869,
+"name": "アニメ「ハイキュー!!」",
+"url": "https://x.com/animehaikyu_com/status/2137745443031290205"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"2027年",
+"2026年",
+"2028年"
+],
+"q": "「バケモノたちの行くところ」はいつ「試合開始」？",
+"why": "5文目に in 2027 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"静かにして",
+"もう帰って",
+"続報を待って"
+],
+"q": "「Stay tuned」の意味は？",
+"why": "Stay tuned は「続報をお楽しみに」という言い方です。"
+},
+{
+"a": 1,
+"choices": [
+"in",
+"of",
+"on"
+],
+"q": "She plays the role ___ a teacher.（先生の役）",
+"why": "「〜の役」は the role of 〜 と言います。"
+}
+],
+"series": "haikyu",
+"summary": "アニメ「ハイキュー!!」公式アカウントのポストです。木兎光太郎役の木村良平さんと、赤葦京治役の逢坂良太さんからコメントが届きました。「ハイキュー!! #バケモノたちの行くところ」は2027年に「試合開始」（始まる）とのことで、続報をお楽しみに、と書いています。動画つきのポストです。",
+"talk": {
+"hint": "My favorite is ___.",
+"ja": "好きなキャラクターはだれですか？",
+"q": "Who is your favorite character?"
+},
+"title": "ハイキュー!!『バケモノたちの行くところ』、2027年に「試合開始」",
+"words": [
+{
+"ja": "コメント・ひとこと",
+"note": "ポストの「コメント」は comment。声優さんのひとことのこと。",
+"w": "comment"
+},
+{
+"ja": "役",
+"note": "ポストの「木兎光太郎役」は、the role of Kotaro Bokuto。",
+"w": "role"
+},
+{
+"ja": "俳優・声優",
+"note": "ポストの「木村良平さん」など、役を演じる人は actor。",
+"w": "actor"
+},
+{
+"ja": "始まる",
+"note": "ポストの「試合開始」は、ここでは start（始まる）の意味。",
+"w": "start"
+},
+{
+"ja": "続報を待つ",
+"note": "ポストの「続報をお楽しみに」は Stay tuned（for more news）と言います。",
+"w": "stay tuned"
+}
+]
+},
+{
+"added": "2026-12-29T11:14",
+"addedAt": "2026-12-29T14:50",
+"cat": "movie",
+"gloss": {
+"across": "〜じゅうの",
+"by": "〜による",
+"february": "2月",
+"february 19 2027": "2027年2月19日",
+"for": "〜の",
+"goal": "目標・狙い",
+"gold": "金の",
+"gold medal": "金メダル",
+"hiko": "飛行（読み）",
+"in": "〜で・〜に",
+"in theaters across japan on february 19 2027": "2027年2月19日に全国の映画館で",
+"is": "〜です",
+"is yakan hiko by tatsuya kitani": "「夜間飛行」はキタニタツヤの曲だ",
+"its": "その",
+"its tagline": "そのキャッチコピー",
+"japan": "日本",
+"kitani": "キタニ（名字）",
+"main": "本〜・主な",
+"medal": "メダル",
+"medalist": "メダリスト",
+"movie": "映画",
+"now": "今",
+"on": "〜の上に・〜で",
+"on february 19 2027": "2027年2月19日に",
+"only": "ただひとつの",
+"opens": "公開される",
+"out": "出ている・公開中",
+"says": "言う",
+"song": "歌",
+"tagline": "キャッチコピー",
+"tatsuya": "タツヤ（名前）",
+"tatsuya kitani": "キタニタツヤ",
+"the": "その",
+"the gold medal": "金メダル",
+"the main trailer": "その本予告映像",
+"the main trailer is": "本予告映像は〜だ",
+"the medalist movie": "劇場版『メダリスト』",
+"the only goal": "ただひとつの目標",
+"the only goal is the gold medal": "ただひとつの狙いは金メダルだ",
+"the theme song": "その主題歌",
+"the theme song for the": "その映画の主題歌",
+"theaters": "映画館",
+"theme": "主題",
+"theme song": "主題歌",
+"trailer": "予告映像",
+"yakan": "夜間（読み）",
+"yakan hiko": "夜間飛行"
+},
+"grad": [
+{
+"q1": "{The main trailer} が、公開中です。",
+"q2": "{The main trailer is} 公開中です。",
+"q3": "{The main trailer is} 公開中 {now.}"
+},
+{
+"q1": "{tagline} は、「狙うは {the gold medal}、ただひとつ。」です。",
+"q2": "{Its tagline} は、「{the only goal} は {the gold medal.}」です。",
+"q3": "{Its tagline} 言う {the only goal is the gold medal.}"
+},
+{
+"q1": "劇場版『メダリスト』は、{February 19, 2027} に、全国の {theaters} で公開されます。",
+"q2": "{The Medalist movie} は、{on February 19, 2027} に、全国の {theaters} で公開されます。",
+"q3": "{The Medalist movie} 公開される {in theaters across Japan on February 19, 2027.}"
+},
+{
+"q1": "映画の {theme song} は、{Tatsuya Kitani} さんの「夜間飛行」です。",
+"q2": "{The theme song} は、{Tatsuya Kitani} さんの「{Yakan Hiko}」です。",
+"q3": "{The theme song for the} 映画 {is Yakan Hiko by Tatsuya Kitani.}"
+}
+],
+"grammar": {
+"body": "by のあとに人を置くと、「〜による」「〜が作った」と、作った人や歌う人を言えます。曲・絵・本の説明でよく使います。",
+"ex": [
+{
+"en": "This song is by my favorite singer.",
+"ja": "この曲は、私の好きな歌手の曲です。"
+},
+{
+"en": "The picture was drawn by my sister.",
+"ja": "その絵は、姉が描きました。"
+}
+],
+"title": "by 〜「〜による・〜が作った」"
+},
+"id": "20261229-medalist-movie-trailer",
+"level": 2,
+"lines": [
+{
+"en": "The main trailer is out now.",
+"ja": "本予告の映像が、公開中です。",
+"mix": "本予告の {trailer} が、公開中です。"
+},
+{
+"en": "Its tagline says the only goal is the gold medal.",
+"ja": "そのキャッチコピーは、「狙うは金メダル、ただひとつ。」です。",
+"mix": "そのキャッチコピーは、「狙うは {gold medal}、ただひとつ。」です。"
+},
+{
+"en": "The Medalist movie opens in theaters across Japan on February 19, 2027.",
+"ja": "劇場版『メダリスト』は、2027年2月19日に、全国の映画館で公開されます。",
+"mix": "劇場版『メダリスト』は、2027年2月19日に、全国の {theaters} で公開されます。"
+},
+{
+"en": "The theme song for the movie is Yakan Hiko by Tatsuya Kitani.",
+"ja": "映画の主題歌は、キタニタツヤさんの「夜間飛行」です。",
+"mix": "映画の主題歌は、{Tatsuya Kitani} さんの「夜間飛行」です。"
+}
+],
+"post": {
+"account": "medalist_PR",
+"date": "2026-12-29",
+"likes": 4882,
+"name": "劇場版『メダリスト』公式",
+"url": "https://x.com/medalist_PR/status/2137733962852343955"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"米津玄師",
+"キタニタツヤ",
+"Ado"
+],
+"q": "主題歌を歌うのはだれ？",
+"why": "4文目に by Tatsuya Kitani とあります。"
+},
+{
+"a": 2,
+"choices": [
+"2027年1月19日",
+"2026年2月19日",
+"2027年2月19日"
+],
+"q": "映画はいつ公開？",
+"why": "3文目に February 19, 2027 とあります。"
+},
+{
+"a": 0,
+"choices": [
+"in",
+"at",
+"on"
+],
+"q": "The movie opens ___ theaters.（映画館で公開される）",
+"why": "「映画館で」は in theaters と言います。"
+}
+],
+"series": "medalist",
+"summary": "劇場版『メダリスト』公式アカウントのポストです。本予告映像が公開中で、キャッチコピーは「狙うは金メダル、ただひとつ。」。2027年2月19日に全国ロードショーで、主題歌はキタニタツヤさんの「夜間飛行」と書いています。",
+"talk": {
+"hint": "Yes, I do. / No, I do not.",
+"ja": "フィギュアスケートは好きですか？",
+"q": "Do you like figure skating?"
+},
+"title": "劇場版『メダリスト』、本予告が公開。2027年2月19日ロードショー",
+"words": [
+{
+"ja": "予告編",
+"note": "ポストの「本予告映像」は main trailer。",
+"w": "trailer"
+},
+{
+"ja": "キャッチコピー",
+"note": "ポストの「キャッチコピー」は tagline。",
+"w": "tagline"
+},
+{
+"ja": "目標",
+"note": "ポストの「狙うは」は、the goal（目標）が〜、と言いかえられます。",
+"w": "goal"
+},
+{
+"ja": "主題歌",
+"note": "ポストの「主題歌」は theme song。",
+"w": "theme song"
+},
+{
+"ja": "映画館",
+"note": "ポストの「全国ロードショー」は、opens in theaters across Japan（全国の映画館で公開）。",
+"w": "theater"
+}
+]
+},
+{
+"added": "2026-12-29T08:04",
+"addedAt": "2026-12-29T14:50",
+"cat": "art",
+"gloss": {
+"a": "ひとつの",
+"all": "ぐるりと・すっかり",
+"all around": "まわりいっぱいに",
+"also": "〜も",
+"and": "そして・〜で",
+"around": "まわりに",
+"art": "美術",
+"big": "大きな",
+"bush": "茂み",
+"flowers": "花",
+"from": "〜の（年）",
+"from 1889": "1889年の",
+"gogh": "ゴッホ",
+"grass": "草",
+"green": "緑の",
+"green grass": "緑の草",
+"green grass is": "緑の草が〜にある",
+"green grass is all around the": "緑の草が〜のまわりいっぱいにある",
+"has": "ある・持っている",
+"in": "〜に",
+"in tokyo": "東京に",
+"is": "〜です",
+"it": "それは",
+"it has many white and pink": "それにはたくさんの白やピンクの",
+"it is from 1889": "それは1889年のものだ",
+"many": "たくさんの",
+"many white and pink": "たくさんの白とピンクの",
+"museum": "美術館",
+"museum of western art": "西洋美術館",
+"names": "名前を出す",
+"national": "国立の",
+"of": "〜の",
+"painted": "描いた",
+"picture": "絵",
+"pink": "ピンクの",
+"post": "ポスト",
+"rose": "ばら",
+"rose bush": "ばらの茂み",
+"roses": "ばら（複数）",
+"shows": "描いている・見せる",
+"the": "その",
+"the museum": "美術館は",
+"the picture shows": "絵は〜を描いている",
+"the picture shows a": "絵は〜を描いている",
+"the post": "ポストは",
+"the post also names": "ポストは〜の名前もあげている",
+"the post also names the": "ポストは〜の名前もあげている",
+"the title": "題は",
+"the title is": "題は〜です",
+"the title is roses": "題は『ばら』",
+"this": "この",
+"this picture": "この絵",
+"title": "題",
+"tokyo": "東京",
+"van": "ファン",
+"vincent": "フィンセント",
+"vincent van gogh": "フィンセント・ファン・ゴッホ",
+"western": "西洋の",
+"white": "白い"
+},
+"grad": [
+{
+"q1": "フィンセント・ファン・ゴッホが、この {picture} を描きました。",
+"q2": "{Vincent van Gogh} が、この {picture} を描きました。",
+"q3": "{Vincent van Gogh} 描いた {this picture.}"
+},
+{
+"q1": "{The title} は『ばら』で、{1889} 年の作品です。",
+"q2": "{The title is} 『ばら』、そして {from 1889}。",
+"q3": "{The title is Roses,} そして {it is from 1889.}"
+},
+{
+"q1": "{The post} は、国立西洋美術館の名前もあげています。",
+"q2": "{The post also names} 国立西洋美術館。",
+"q3": "{The post also names the} 国立 {Museum of Western Art.}"
+},
+{
+"q1": "美術館は、{Tokyo} にあります。",
+"q2": "{The museum} は、{Tokyo} にあります。",
+"q3": "{The museum} ある {in Tokyo.}"
+},
+{
+"q1": "絵には、大きな {rose bush} が描かれています。",
+"q2": "{The picture shows} 、大きな {rose bush}。",
+"q3": "{The picture shows a} 大きな {rose bush.}"
+},
+{
+"q1": "そこには、{white} や {pink} の花がたくさんあります。",
+"q2": "そこには、{many white and pink} の花があります。",
+"q3": "{It has many white and pink} 花。"
+},
+{
+"q1": "{Green grass} が、茂みのまわりにいっぱいあります。",
+"q2": "{Green grass is} 茂みの {all around}。",
+"q3": "{Green grass is all around the} 茂み。"
+}
+],
+"grammar": {
+"body": "with ＋ 名詞を名詞のうしろに置くと、「〜がある」「〜をもった」と説明できます。a bush with pink flowers は「ピンクの花がついた茂み」です。",
+"ex": [
+{
+"en": "I see a tree with red leaves.",
+"ja": "赤い葉をつけた木が見えます。"
+},
+{
+"en": "She has a bag with a big pocket.",
+"ja": "彼女は大きなポケットのついたかばんを持っています。"
+}
+],
+"title": "名詞 ＋ with ＋ 名詞「〜がある…・〜をもった…」"
+},
+"id": "20261229-art-nmwa-gogh-roses",
+"level": 1,
+"lines": [
+{
+"en": "Vincent van Gogh painted this picture.",
+"ja": "フィンセント・ファン・ゴッホが、この絵を描きました。",
+"mix": "フィンセント・ファン・ゴッホが、この {picture} を描きました。"
+},
+{
+"en": "The title is Roses, and it is from 1889.",
+"ja": "題は『ばら』で、1889年の作品です。",
+"mix": "{title} は『ばら』で、1889年の作品です。"
+},
+{
+"en": "The post also names the National Museum of Western Art.",
+"ja": "ポストは、国立西洋美術館の名前もあげています。",
+"mix": "{post} は、国立西洋美術館の名前もあげています。"
+},
+{
+"en": "The museum is in Tokyo.",
+"ja": "美術館は、東京にあります。",
+"mix": "美術館は、{Tokyo} にあります。"
+},
+{
+"en": "The picture shows a big rose bush.",
+"ja": "絵には、大きなばらの茂みが描かれています。",
+"mix": "絵には、大きなばらの {bush} が描かれています。"
+},
+{
+"en": "It has many white and pink flowers.",
+"ja": "そこには、白やピンクの花がたくさんあります。",
+"mix": "そこには、白や {pink} の花がたくさんあります。"
+},
+{
+"en": "Green grass is all around the bush.",
+"ja": "緑の草が、茂みのまわりにいっぱいあります。",
+"mix": "{Green} の草が、茂みのまわりにいっぱいあります。"
+}
+],
+"post": {
+"account": "bijutsufan",
+"date": "2026-12-29",
+"likes": 883,
+"name": "美術ファン@世界の名画",
+"url": "https://x.com/bijutsufan/status/2137686245434089701"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"ゴッホ",
+"モネ",
+"ルノワール"
+],
+"q": "この絵を描いた人はだれ？",
+"why": "1文目に Vincent van Gogh とあります。"
+},
+{
+"a": 1,
+"choices": [
+"草",
+"茂み・低木",
+"小道"
+],
+"q": "bush の意味は？",
+"why": "rose bush は「ばらの茂み」です。"
+},
+{
+"a": 2,
+"choices": [
+"on",
+"at",
+"with"
+],
+"q": "I see a house ___ a red door.（赤いドアのある家）",
+"why": "「〜がある」は名詞のあとに with をつけます。"
+}
+],
+"summary": "美術ファンのポストで、フィンセント・ファン・ゴッホの『ばら』（1889年）と、国立西洋美術館の名前が書かれています。画像には、白やピンクの花がたくさん咲くばらの茂みと、まわりの緑の草が描かれています。",
+"talk": {
+"hint": "Yes, I do. I like ___.",
+"ja": "花の絵は好きですか？",
+"q": "Do you like paintings of flowers?"
+},
+"title": "国立西洋美術館、ゴッホ『ばら』1889年",
+"words": [
+{
+"ja": "絵・絵画",
+"note": "ポストの「ゴッホ『ばら』」は a painting by Van Gogh と言えます。",
+"w": "painting"
+},
+{
+"ja": "ばら",
+"note": "ポストの題『ばら』は Roses（複数形）。",
+"w": "rose"
+},
+{
+"ja": "茂み・低木",
+"note": "画像の「ばらの茂み」は rose bush。",
+"w": "bush"
+},
+{
+"ja": "美術館・博物館",
+"note": "ポストの「国立西洋美術館」は National Museum of Western Art。",
+"w": "museum"
+},
+{
+"ja": "草",
+"note": "画像のまわりの緑の「草」は grass。数えない名詞なので a や -s は付けません。",
+"w": "grass"
+}
+]
+},
+{
+"added": "2026-12-29T07:20",
+"addedAt": "2026-12-29T14:50",
+"cat": "movie",
+"gloss": {
+"a": "ひとつの",
+"according": "〜によると",
+"according to the post the film recorded": "ポストによると映画は記録した",
+"according to the post the film recorded the": "ポストによると映画は〜を記録した",
+"also": "〜も・さらに",
+"among": "〜の中で",
+"an": "ひとつの",
+"an image": "画像",
+"announces": "知らせる",
+"at": "〜に（時刻）",
+"audiences": "観客",
+"box": "興行（box office）",
+"box office revenue ever among gundam theatrical releases": "ガンダム劇場公開作品の中で歴代の興行収入",
+"broadcast": "放送する",
+"can": "〜できる",
+"celebrate": "記念する・祝う",
+"comes": "ついてくる",
+"enjoy": "楽しむ・味わう",
+"ever": "歴代・これまで",
+"excited": "熱狂させた",
+"film": "映画",
+"film's": "映画の",
+"first": "初めて・最初の",
+"for": "〜で（初めて）",
+"freedom": "FREEDOM（作品名・機体名）",
+"friday": "金曜日",
+"fuji": "フジ（フジテレビの）",
+"fuji tv": "フジテレビ",
+"fuji tv will broadcast": "フジテレビが放送する",
+"fuji tv will broadcast mobile suit gundam seed freedom": "フジテレビが『機動戦士ガンダムSEED FREEDOM』を放送する",
+"gundam": "ガンダム",
+"highest": "最高の",
+"image": "画像",
+"in": "〜で・〜に",
+"january": "1月",
+"january 15 2027": "2027年1月15日",
+"kira": "キラ（名前）",
+"kira yamato freedom": "キラ・ヤマト、フリーダム",
+"launching": "発進する",
+"line": "せりふ",
+"m": "（午前を表すa.m.の一部）",
+"mobile": "機動",
+"nationwide": "全国ネットで",
+"office": "興行（box office）",
+"on": "〜で・〜に",
+"on terrestrial tv": "地上波で",
+"on terrestrial tv for the first time": "地上波で初めて",
+"on tv": "テレビで",
+"open": "公開される・始まる",
+"post": "ポスト",
+"program": "番組",
+"quotes": "引用する",
+"recorded": "記録した",
+"release": "公開",
+"releases": "公開作品",
+"revenue": "収入",
+"seed": "SEED（作品名）",
+"starts": "始まる",
+"suit": "戦士（スーツ）",
+"terrestrial": "地上波の",
+"terrestrial tv": "地上波",
+"that": "〜した（もの）",
+"the": "その",
+"the film": "この映画は",
+"the film's release in theaters": "映画の劇場公開",
+"the line": "せりふ",
+"the post": "ポストは",
+"the post also announces that": "ポストは〜とも知らせている",
+"the post also announces that mobile suit gundam seed freedom zero will open in theaters on": "ポストは『…ZERO』が〜に劇場公開されるとも知らせている",
+"the post quotes the line": "ポストはそのせりふを引用している",
+"the program": "番組は",
+"the program starts at 11 47 a m": "番組は午前11時47分に始まる",
+"theater": "劇場の",
+"theater audiences on tv": "劇場の観客をテレビで",
+"theaters": "劇場・映画館",
+"theatrical": "劇場の",
+"theatrical releases": "劇場公開作品",
+"thrill": "感動・わくわく",
+"time": "回・とき",
+"to": "〜するために・〜へ",
+"tv": "テレビ",
+"viewers": "視聴者",
+"viewers can enjoy the thrill": "視聴者は感動を味わえる",
+"viewers can enjoy the thrill that": "視聴者は〜した感動を味わえる",
+"will": "〜する予定だ",
+"will open in theaters": "劇場で公開される",
+"with": "〜つきで",
+"with an image": "画像つきで",
+"yamato": "ヤマト（名字）",
+"zero": "ZERO（作品名）"
+},
+"grad": [
+{
+"q1": "{Fuji TV} が、『機動戦士ガンダムSEED FREEDOM』を全国ネットの {terrestrial TV} で初めて放送します。",
+"q2": "{Fuji TV will broadcast} 『機動戦士ガンダムSEED FREEDOM』 {on terrestrial TV}、全国ネットで初めて。",
+"q3": "{Fuji TV will broadcast Mobile Suit Gundam SEED FREEDOM} 全国ネットで {on terrestrial TV for the first time.}"
+},
+{
+"q1": "{The program} は、映画の {release} を記念して、午前11時47分に始まります。",
+"q2": "{The program starts at 11:47 a.m.} 、映画の {release} を記念して。",
+"q3": "{The program starts at 11:47 a.m.} 記念して {the film's release in theaters.}"
+},
+{
+"q1": "ポストは、{the line}「キラ・ヤマト、フリーダム行きます！」を引用しています。",
+"q2": "{The post quotes the line} 「キラ・ヤマト、フリーダム行きます！」",
+"q3": "{The post quotes the line,} 「{Kira Yamato, Freedom,} 行きます！」"
+},
+{
+"q1": "ポストによると、{the film} は、ガンダムシリーズの {theatrical releases} の中で、歴代最高の興行収入を記録しました。",
+"q2": "{According to the post, the film recorded} 歴代最高の興行収入を、ガンダムシリーズの {theatrical releases} の中で。",
+"q3": "{According to the post, the film recorded the} 最高の {box office revenue ever among Gundam theatrical releases.}"
+},
+{
+"q1": "{Viewers} は、劇場の観客を熱狂させた {thrill} を、{TV} で味わえます。",
+"q2": "{Viewers can enjoy the thrill} 、劇場の観客を熱狂させた {on TV.}",
+"q3": "{Viewers can enjoy the thrill that} 熱狂させた {theater audiences on TV.}"
+},
+{
+"q1": "{The post} は、『機動戦士ガンダムSEED FREEDOM ZERO』が2027年1月15日（金）に {theaters} で公開されるとも知らせています。",
+"q2": "{The post also announces that} 『機動戦士ガンダムSEED FREEDOM ZERO』 {will open in theaters} 2027年1月15日（金）に。",
+"q3": "{The post also announces that Mobile Suit Gundam SEED FREEDOM ZERO will open in theaters on} 金曜日 {January 15, 2027.}"
+},
+{
+"q1": "ポストには {an image} がついています。",
+"q2": "{The post} には {an image} がついています。",
+"q3": "{The post} つく {with an image.}"
+}
+],
+"grammar": {
+"body": "among ＋ 3つ以上のものの複数名詞で「〜の中で」と言えます。ポストの「ガンダムの劇場公開作品の中で」は among Gundam theatrical releases です。2つのときは between を使います。",
+"ex": [
+{
+"en": "She is the best singer among my friends.",
+"ja": "彼女は友だちの中でいちばん歌がうまいです。"
+},
+{
+"en": "This book is popular among students.",
+"ja": "この本は学生のあいだで人気です。"
+}
+],
+"title": "among 〜「〜の中で」"
+},
+"id": "20261229-gundam-seed-freedom-tv",
+"level": 3,
+"lines": [
+{
+"en": "Fuji TV will broadcast Mobile Suit Gundam SEED FREEDOM nationwide on terrestrial TV for the first time.",
+"ja": "フジテレビが、『機動戦士ガンダムSEED FREEDOM』を全国ネットの地上波で初めて放送します。",
+"mix": "フジテレビが、『機動戦士ガンダムSEED FREEDOM』を全国ネットの {terrestrial TV} で初めて放送します。"
+},
+{
+"en": "The program starts at 11:47 a.m. to celebrate the film's release in theaters.",
+"ja": "番組は、映画の劇場公開を記念して、午前11時47分に始まります。",
+"mix": "番組は、映画の {release} を記念して、午前11時47分に始まります。"
+},
+{
+"en": "The post quotes the line, \"Kira Yamato, Freedom, launching!\"",
+"ja": "ポストは、「キラ・ヤマト、フリーダム行きます！」というせりふを引用しています。",
+"mix": "ポストは、{line}「キラ・ヤマト、フリーダム行きます！」を引用しています。"
+},
+{
+"en": "According to the post, the film recorded the highest box office revenue ever among Gundam theatrical releases.",
+"ja": "ポストによると、この映画はガンダムシリーズの劇場公開作品の中で、歴代最高の興行収入を記録しました。",
+"mix": "ポストによると、この映画はガンダムシリーズの {theatrical releases} の中で、歴代最高の興行収入を記録しました。"
+},
+{
+"en": "Viewers can enjoy the thrill that excited theater audiences on TV.",
+"ja": "視聴者は、劇場の観客を熱狂させた感動を、テレビで味わえます。",
+"mix": "視聴者は、劇場の観客を熱狂させた {thrill} を、テレビで味わえます。"
+},
+{
+"en": "The post also announces that Mobile Suit Gundam SEED FREEDOM ZERO will open in theaters on Friday, January 15, 2027.",
+"ja": "ポストは、『機動戦士ガンダムSEED FREEDOM ZERO』が2027年1月15日（金）に劇場で公開されるとも知らせています。",
+"mix": "ポストは、『機動戦士ガンダムSEED FREEDOM ZERO』が2027年1月15日（金）に {theaters} で公開されるとも知らせています。"
+},
+{
+"en": "The post comes with an image.",
+"ja": "ポストには画像がついています。",
+"mix": "ポストには {image} がついています。"
+}
+],
+"post": {
+"account": "fujitv",
+"date": "2026-12-29",
+"likes": 3088,
+"name": "フジテレビ",
+"url": "https://x.com/fujitv/status/2137674958570668190"
+},
+"quiz": [
+{
+"a": 1,
+"choices": [
+"2027年1月5日",
+"2027年1月15日",
+"2027年2月15日"
+],
+"q": "『SEED FREEDOM ZERO』の劇場公開日はいつ？",
+"why": "最後の文に January 15, 2027 とあります。"
+},
+{
+"a": 2,
+"choices": [
+"放送する",
+"公開する",
+"記録する"
+],
+"q": "record（動詞）の意味は？",
+"why": "recorded は「記録した」。4文目にあります。"
+},
+{
+"a": 0,
+"choices": [
+"among",
+"on",
+"to"
+],
+"q": "He is the tallest ___ the three boys.（3人の中で）",
+"why": "3つ以上のものの「中で」は among です。"
+}
+],
+"summary": "フジテレビ公式のポストです。劇場公開を記念して、『機動戦士ガンダムSEED FREEDOM』を全国ネットの地上波で初めて放送します。ガンダムシリーズの劇場公開作品で歴代最高の興行収入を記録した作品で、続編『SEED FREEDOM ZERO』は2027年1月15日（金）に公開されるとも知らせています。",
+"talk": {
+"hint": "Yes, I do. My favorite is ___.",
+"ja": "ガンダムは好きですか？",
+"q": "Do you like Gundam?"
+},
+"title": "フジテレビ、ガンダムSEED FREEDOMを地上波初放送",
+"words": [
+{
+"ja": "放送する",
+"note": "ポストの「放送」は broadcast。テレビやラジオで流すこと。",
+"w": "broadcast"
+},
+{
+"ja": "公開・公開する",
+"note": "ポストの「劇場公開」は release in theaters。",
+"w": "release"
+},
+{
+"ja": "記録する",
+"note": "ポストの「記録した」は recorded。数字などを記録として残すこと。",
+"w": "record"
+},
+{
+"ja": "地上波の",
+"note": "ポストの「地上波」は terrestrial TV。",
+"w": "terrestrial"
+},
+{
+"ja": "感動・わくわく",
+"note": "ポストの「感動」はここでは thrill（心が高ぶること）。",
+"w": "thrill"
+}
+]
+},
+{
 "added": "2026-12-28T23:42",
 "addedAt": "2026-12-29T08:06",
 "cat": "anime",
@@ -239,6 +1108,239 @@ window.LESSONS = [
 "ja": "作曲する",
 "note": "ポストの「音楽」担当。compose ＝ 曲をつくる。",
 "w": "composes"
+}
+]
+},
+{
+"added": "2026-12-28T21:17",
+"addedAt": "2026-12-29T14:50",
+"cat": "anime",
+"gloss": {
+"a": "ひとつの",
+"a hand on the chin": "あごに当てた手",
+"a picture": "絵",
+"ah-duo": "阿多",
+"and": "と・そして",
+"and pink": "そしてピンク",
+"background": "背景",
+"characters": "登場人物たち",
+"chin": "あご",
+"clothes": "服",
+"drew": "描いた（drawの過去形）",
+"green": "緑の",
+"green hair": "緑の髪",
+"hair": "髪",
+"hand": "手",
+"hands": "手",
+"has": "持っている",
+"her": "彼女の",
+"in": "〜で・〜に",
+"is": "〜です",
+"it": "それ・これ",
+"it is a picture of": "これは〜の絵だ",
+"it is a picture of the": "これは〜の登場人物の絵だ",
+"kusuriya": "薬屋のひとりごと",
+"left": "左",
+"maomao": "猫猫",
+"middle": "まん中",
+"movie": "映画",
+"of": "〜の",
+"on": "〜の上に・〜で",
+"on the right maomao has green hair": "右の猫猫は緑の髪をしている",
+"on the right maomao has green hair and": "右の猫猫は緑の髪で",
+"person": "人",
+"picture": "絵",
+"pink": "ピンク",
+"purple": "紫",
+"red": "赤い",
+"red clothes": "赤い服",
+"remember": "覚えておく・記念にする",
+"right": "右",
+"saw": "観た（seeの過去形）",
+"smiles": "微笑む",
+"suirei": "翠苓",
+"suirei maomao and ah-duo": "翠苓、猫猫、阿多",
+"talks": "話す",
+"the": "その",
+"the background": "背景",
+"the background is": "背景は〜だ",
+"the kusuriya movie": "『薬屋のひとりごと』の映画",
+"the movie": "その映画",
+"the person": "その人",
+"the person in the middle": "まん中の人",
+"the person in the middle wears red clothes and": "まん中の人は赤い服を着て",
+"the person on the left": "左の人",
+"thinks": "考える",
+"this": "この",
+"this person": "この人",
+"to": "〜するために",
+"to remember the movie the person": "映画の記念に、その人は",
+"wears": "着ている",
+"with": "〜を使って・〜で",
+"with a hand on the chin": "あごに手を当てて",
+"with her hands": "手ぶりで"
+},
+"grad": [
+{
+"q1": "{This person} は、『薬屋のひとりごと』の {movie} を観ました。",
+"q2": "{This person} は、『薬屋のひとりごと』の {the movie} を観ました。",
+"q3": "{This person} 観た {the Kusuriya movie.}"
+},
+{
+"q1": "映画の記念に、{the person} は {picture} を描きました。",
+"q2": "{the movie} の記念に、{the person} は {a picture} を描きました。",
+"q3": "{To remember the movie, the person} 描いた {a picture.}"
+},
+{
+"q1": "翠苓、{Maomao}、阿多という、登場人物の {picture} です。",
+"q2": "{It is a picture of} 登場人物の、翠苓、{Maomao}、{Ah-Duo} です。",
+"q3": "{It is a picture of the} 登場人物 {Suirei, Maomao, and Ah-Duo.}"
+},
+{
+"q1": "左の {person} は、{chin} に手を当てて考えています。",
+"q2": "{The person on the left} は、{a hand on the chin} で考えています。",
+"q3": "{The person on the left} 考える {with a hand on the chin.}"
+},
+{
+"q1": "{The person} は、{red clothes} を着て微笑んでいます。",
+"q2": "{The person in the middle} は、{red clothes} を着て、微笑んでいます。",
+"q3": "{The person in the middle wears red clothes and} 微笑む。"
+},
+{
+"q1": "右の {Maomao} は、{green hair} で、手ぶりを使って話しています。",
+"q2": "{On the right, Maomao has green hair} で、手ぶりを使って話しています。",
+"q3": "{On the right, Maomao has green hair and} 話す {with her hands.}"
+},
+{
+"q1": "{The background} は、紫とピンクです。",
+"q2": "{The background is} 紫とピンクです。",
+"q3": "{The background is} 紫 {and pink.}"
+}
+],
+"grammar": {
+"body": "picture や drawing のあとに of をつけて、絵や写真に写っているものを言います。a picture of my cat なら「私のねこの絵（写真）」です。",
+"ex": [
+{
+"en": "This is a picture of my family.",
+"ja": "これは私の家族の写真です。"
+},
+{
+"en": "He drew a picture of a dog.",
+"ja": "彼は犬の絵を描きました。"
+}
+],
+"title": "a picture of 〜「〜の絵・写真」"
+},
+"id": "20261229-kusuriya-fanart",
+"level": 1,
+"lines": [
+{
+"en": "This person saw the Kusuriya movie.",
+"ja": "この人は、『薬屋のひとりごと』の映画を観ました。",
+"mix": "この人は、『薬屋のひとりごと』の {movie} を観ました。"
+},
+{
+"en": "To remember the movie, the person drew a picture.",
+"ja": "映画の記念に、その人は絵を描きました。",
+"mix": "映画の記念に、その人は {picture} を描きました。"
+},
+{
+"en": "It is a picture of the characters Suirei, Maomao, and Ah-Duo.",
+"ja": "翠苓、猫猫、阿多という、登場人物たちの絵です。",
+"mix": "翠苓、猫猫、阿多という、登場人物たちの {picture} です。"
+},
+{
+"en": "The person on the left thinks with a hand on the chin.",
+"ja": "左の人は、あごに手を当てて考えています。",
+"mix": "左の人は、{chin} に手を当てて考えています。"
+},
+{
+"en": "The person in the middle wears red clothes and smiles.",
+"ja": "まん中の人は、赤い服を着て微笑んでいます。",
+"mix": "まん中の人は、{red clothes} を着て微笑んでいます。"
+},
+{
+"en": "On the right, Maomao has green hair and talks with her hands.",
+"ja": "右の猫猫は、緑の髪で、手ぶりを使って話しています。",
+"mix": "右の猫猫は、{green hair} で、手ぶりを使って話しています。"
+},
+{
+"en": "The background is purple and pink.",
+"ja": "背景は、紫とピンクです。",
+"mix": "{background} は、紫とピンクです。"
+}
+],
+"post": {
+"account": "ningukt",
+"date": "2026-12-28",
+"likes": 9541,
+"name": "あす",
+"url": "https://x.com/ningukt/status/2137523330072945105"
+},
+"quiz": [
+{
+"a": 0,
+"choices": [
+"翠苓・猫猫・阿多",
+"猫猫・壬氏・高順",
+"翠苓・壬氏・阿多"
+],
+"q": "絵に描かれているのはだれ？",
+"why": "3文目に Suirei, Maomao, and Ah-Duo とあります。"
+},
+{
+"a": 2,
+"choices": [
+"翠苓",
+"阿多",
+"猫猫"
+],
+"q": "右にいる人はだれ？",
+"why": "6文目に On the right, Maomao とあります。"
+},
+{
+"a": 1,
+"choices": [
+"to",
+"of",
+"in"
+],
+"q": "He drew a picture ___ a dog.（犬の絵）",
+"why": "「〜の絵」は picture of 〜 と言います。"
+}
+],
+"summary": "投稿者が『薬屋のひとりごと』の映画を観てきた記念に、翠苓・猫猫・阿多の3人のイラストを描いたポストです。左の人はあごに手を当てて考え、まん中の赤い服の人は微笑み、右の緑の髪の猫猫は手ぶりで話しています。背景は紫とピンクです。",
+"talk": {
+"hint": "Yes, I do. / No, I do not.",
+"ja": "絵を描くのは好きですか？",
+"q": "Do you like drawing pictures?"
+},
+"title": "『薬屋のひとりごと』映画の記念に、翠苓・猫猫・阿多のイラスト",
+"words": [
+{
+"ja": "思い出す・覚えておく",
+"note": "ポストの「記念」は、To remember 〜（〜を覚えておくために）と言いかえられます。",
+"w": "remember"
+},
+{
+"ja": "絵・写真",
+"note": "ポストの「イラスト」は picture（絵）で言えます。",
+"w": "picture"
+},
+{
+"ja": "あご",
+"note": "ポストの「あごに手を当てて」は a hand on the chin。",
+"w": "chin"
+},
+{
+"ja": "微笑む",
+"note": "ポストの「微笑む」は smile。",
+"w": "smile"
+},
+{
+"ja": "背景",
+"note": "ポストの「背景」は background。",
+"w": "background"
 }
 ]
 },
